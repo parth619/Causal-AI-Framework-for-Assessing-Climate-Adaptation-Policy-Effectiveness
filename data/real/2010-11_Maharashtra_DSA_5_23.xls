@@ -1,0 +1,500 @@
+
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<style>
+<!--
+.l {text-align: left }
+.c {text-align: center }
+.r {text-align: right }
+.d {text-align: right }
+.j {text-align: justify }
+.t {vertical-align: top }
+.m {vertical-align: middle }
+.b {vertical-align: bottom }
+TD, TH {vertical-align: top }
+.stacked_cell{padding: 0 }
+-->
+</style>
+<meta name="Generator" content="SAS Software Version 9.3, see www.sas.com">
+<meta http-equiv="Content-type" content="charset=iso-8859-1">
+<title>SAS Output</title>
+<style type="text/css">
+<!--
+body {
+  background-color: #FFFFFF;
+  color: #000000;
+}
+h1 {
+  font-family: calibri;
+  font-size: large;
+  font-weight: bold;
+}
+h2, h3, h4, h5, h6 {
+  color: #000000;
+  font-family: 'Thorndale AMT', 'Times Roman';
+  font-size: 12pt;
+  font-style: italic;
+  font-weight: bold;
+}
+table {
+  border: 1px solid #000000;
+  border-spacing: 0px;
+}
+pre {
+  border: 1px solid #000000;
+  border-collapse: separate;
+  border-spacing: 1px;
+  color: #000000;
+  font-family: 'SAS Monospace', 'Cumberland AMT', Courier;
+  font-size: 6.7pt;
+  font-style: normal;
+  font-weight: normal;
+  padding: 7px;
+}
+td {
+  color: #000000;
+  font-family: calibri;
+  font-size: x-small;
+}
+th {
+  background-color: #A9D0F5;
+  color: #000000;
+  font-family: calibri;
+  font-size: medium;
+  font-weight: bold;
+}
+.l {text-align: left }
+.c {text-align: center }
+.r {text-align: right }
+.d {text-align: right }
+.j {text-align: justify }
+.t {vertical-align: top }
+.m {vertical-align: middle }
+.b {vertical-align: bottom }
+TD, TH {vertical-align: top }
+.stacked_cell{padding: 0 }
+-->
+</style>
+<script language="javascript" type="text/javascript">
+<!-- 
+function startup(){
+
+}
+function shutdown(){
+
+}
+
+//-->
+</script>
+
+ <!--[if gte mso 9]><xml>
+ <x:ExcelWorkbook>
+ <x:ExcelWorksheets>
+ <x:ExcelWorksheet>
+ <x:Name>Sheet1</x:Name>
+ <x:WorksheetOptions>
+ <x:Zoom>100</x:Zoom>
+ <x:Selected/>
+ <x:Panes>
+ <x:Pane>
+ <x:Number>3</x:Number>
+ <x:ActiveCol>1</x:ActiveCol>
+ </x:Pane>
+ </x:Panes>
+ <x:ProtectContents>False</x:ProtectContents>
+ <x:ProtectObjects>False</x:ProtectObjects>
+ <x:ProtectScenarios>False</x:ProtectScenarios>
+ </x:WorksheetOptions>
+ </x:ExcelWorksheet> 
+ <x:WindowHeight>8070</x:WindowHeight> 
+ <x:WindowWidth>10380</x:WindowWidth> 
+ <x:WindowTopX>480</x:WindowTopX> 
+ <x:WindowTopY>120</x:WindowTopY> 
+ <x:ProtectStructure>False</x:ProtectStructure> 
+ <x:ProtectWindows>False</x:ProtectWindows>
+ </x:ExcelWorkbook>
+ </xml><![endif]--> 
+</head>
+<body onload="startup()" onunload="shutdown()">
+
+<script language="javascript" type="text/javascript">
+<!-- 
+var _info = navigator.userAgent
+var _ie = (_info.indexOf("MSIE") > 0
+          && _info.indexOf("Win") > 0
+          && _info.indexOf("Windows 3.1") < 0);
+var _ie64 = _info.indexOf("x64") > 0
+
+//-->
+</script>
+
+<div class="branch">
+<a name="IDX"></a>
+<h1 class="c">Information of Minor irrigation projects in district                                                                                                                                                    </h1>
+<h1 class="r">Report : Yearly</h1>
+<h1 class="l">State : Maharashtra</h1>
+<h1 class="r">Reporting Year : 2010-11</h1>
+<div>
+<div align="center">
+<table cellspacing="0" cellpadding="5" border="1" bordercolor="#000000" summary="Procedure Report: Detailed andor summarized report">
+<colgroup>
+<col>
+<col>
+<col>
+<col>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="c">&nbsp;</th>
+<th colspan="3" scope="colgroup" class="c"> Zilla Parishad Level (01 to 100 Hector)</th>
+<th colspan="3" scope="colgroup" class="c">Local Level (101 to 250 Hector)</th>
+</tr>
+<tr>
+<th scope="col" class="c">District Name</th>
+<th scope="col" class="c">Number</th>
+<th scope="col" class="c">Command Area</th>
+<th scope="col" class="c">Final Area</th>
+<th scope="col" class="c">Number</th>
+<th scope="col" class="c">Command Area</th>
+<th scope="col" class="c">Final Area</th>
+</tr>
+<tr>
+<th scope="col" class="c">1</th>
+<th scope="col" class="c">2</th>
+<th scope="col" class="c">3</th>
+<th scope="col" class="c">4</th>
+<th scope="col" class="c">5</th>
+<th scope="col" class="c">6</th>
+<th scope="col" class="c">7</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="l">Nandurbar</td>
+<td class="r">        44</td>
+<td class="r">    529.06</td>
+<td class="r">    529.06</td>
+<td class="r">         0</td>
+<td class="r">      0.00</td>
+<td class="r">      0.00</td>
+</tr>
+<tr>
+<td class="l">Dhule</td>
+<td class="r">      1481</td>
+<td class="r">  21339.00</td>
+<td class="r">  21339.00</td>
+<td class="r">         7</td>
+<td class="r">    815.00</td>
+<td class="r">    815.00</td>
+</tr>
+<tr>
+<td class="l">Jalgaon</td>
+<td class="r">        60</td>
+<td class="r">    712.50</td>
+<td class="r">    570.00</td>
+<td class="r">         3</td>
+<td class="r">    505.00</td>
+<td class="r">    404.00</td>
+</tr>
+<tr>
+<td class="l">Buldana</td>
+<td class="r">       302</td>
+<td class="r">   9023.00</td>
+<td class="r">   9023.00</td>
+<td class="r">        25</td>
+<td class="r">   4636.00</td>
+<td class="r">   4636.00</td>
+</tr>
+<tr>
+<td class="l">Akola</td>
+<td class="r">       141</td>
+<td class="r">   5857.00</td>
+<td class="r">   2470.00</td>
+<td class="r">        11</td>
+<td class="r">    739.00</td>
+<td class="r">    248.00</td>
+</tr>
+<tr>
+<td class="l">Washim</td>
+<td class="r">       365</td>
+<td class="r">  12496.00</td>
+<td class="r">  14926.00</td>
+<td class="r">        32</td>
+<td class="r">   5426.00</td>
+<td class="r">   5581.00</td>
+</tr>
+<tr>
+<td class="l">Amravati</td>
+<td class="r">       604</td>
+<td class="r">  15593.00</td>
+<td class="r">  15593.00</td>
+<td class="r">         0</td>
+<td class="r">      0.00</td>
+<td class="r">      0.00</td>
+</tr>
+<tr>
+<td class="l">Wardha</td>
+<td class="r">       363</td>
+<td class="r">   9493.42</td>
+<td class="r">   9493.42</td>
+<td class="r">         7</td>
+<td class="r">   2442.00</td>
+<td class="r">   1307.00</td>
+</tr>
+<tr>
+<td class="l">Nagpur</td>
+<td class="r">       119</td>
+<td class="r">   8581.00</td>
+<td class="r">   1110.00</td>
+<td class="r">         3</td>
+<td class="r">    578.00</td>
+<td class="r">    578.00</td>
+</tr>
+<tr>
+<td class="l">Bhandara</td>
+<td class="r">      1451</td>
+<td class="r">  39302.00</td>
+<td class="r">  39302.00</td>
+<td class="r">         0</td>
+<td class="r">      0.00</td>
+<td class="r">      0.00</td>
+</tr>
+<tr>
+<td class="l">Gondiya</td>
+<td class="r">      1682</td>
+<td class="r">  37790.00</td>
+<td class="r">  37790.00</td>
+<td class="r">        11</td>
+<td class="r">   2234.00</td>
+<td class="r">   2234.00</td>
+</tr>
+<tr>
+<td class="l">Gadchiroli</td>
+<td class="r">       438</td>
+<td class="r">  11027.57</td>
+<td class="r">  11027.57</td>
+<td class="r">        12</td>
+<td class="r">   1445.00</td>
+<td class="r">     28.02</td>
+</tr>
+<tr>
+<td class="l">Chandrapur</td>
+<td class="r">        98</td>
+<td class="r">   5272.00</td>
+<td class="r">   1768.15</td>
+<td class="r">        30</td>
+<td class="r">   4263.00</td>
+<td class="r">    635.95</td>
+</tr>
+<tr>
+<td class="l">Yavatmal</td>
+<td class="r">       692</td>
+<td class="r">  23893.00</td>
+<td class="r">  23893.00</td>
+<td class="r">        41</td>
+<td class="r">   6705.00</td>
+<td class="r">   6705.00</td>
+</tr>
+<tr>
+<td class="l">Nanded</td>
+<td class="r">       231</td>
+<td class="r">  11912.00</td>
+<td class="r">   6635.00</td>
+<td class="r">        63</td>
+<td class="r">   4123.00</td>
+<td class="r">   4123.00</td>
+</tr>
+<tr>
+<td class="l">Hingoli</td>
+<td class="r">       149</td>
+<td class="r">   1488.00</td>
+<td class="r">N.A.      </td>
+<td class="r">        28</td>
+<td class="r">   2731.00</td>
+<td class="r">      0.00</td>
+</tr>
+<tr>
+<td class="l">Parbhani</td>
+<td class="r">       295</td>
+<td class="r">   5537.00</td>
+<td class="r">   5537.00</td>
+<td class="r">         0</td>
+<td class="r">      0.00</td>
+<td class="r">      0.00</td>
+</tr>
+<tr>
+<td class="l">Jalna</td>
+<td class="r">        19</td>
+<td class="r">   1589.00</td>
+<td class="r">   1589.00</td>
+<td class="r">        20</td>
+<td class="r">   2930.00</td>
+<td class="r">   2930.00</td>
+</tr>
+<tr>
+<td class="l">Aurangabad</td>
+<td class="r">        43</td>
+<td class="r">   3510.00</td>
+<td class="r">      0.00</td>
+<td class="r">        17</td>
+<td class="r">   2914.00</td>
+<td class="r">      0.00</td>
+</tr>
+<tr>
+<td class="l">Nashik</td>
+<td class="r">       826</td>
+<td class="r">  27453.00</td>
+<td class="r">  21475.00</td>
+<td class="r">         0</td>
+<td class="r">      0.00</td>
+<td class="r">      0.00</td>
+</tr>
+<tr>
+<td class="l">Thane</td>
+<td class="r">      1066</td>
+<td class="r">   9722.00</td>
+<td class="r">      0.00</td>
+<td class="r">         9</td>
+<td class="r">   1273.00</td>
+<td class="r">     82.72</td>
+</tr>
+<tr>
+<td class="l">Raigarh</td>
+<td class="r">       139</td>
+<td class="r">   4586.00</td>
+<td class="r">      0.00</td>
+<td class="r">        34</td>
+<td class="r">   5648.00</td>
+<td class="r">   5487.00</td>
+</tr>
+<tr>
+<td class="l">Pune</td>
+<td class="r">       736</td>
+<td class="r">  21414.00</td>
+<td class="r">  21414.00</td>
+<td class="r">        31</td>
+<td class="r">   4632.00</td>
+<td class="r">   4632.00</td>
+</tr>
+<tr>
+<td class="l">Ahmadnagar</td>
+<td class="r">         0</td>
+<td class="r">      0.00</td>
+<td class="r">      0.00</td>
+<td class="r">      1624</td>
+<td class="r">  44900.00</td>
+<td class="r">  44900.00</td>
+</tr>
+<tr>
+<td class="l">Beed</td>
+<td class="r">      1197</td>
+<td class="r">  30616.00</td>
+<td class="r">  30616.00</td>
+<td class="r">        16</td>
+<td class="r">   2234.00</td>
+<td class="r">   1530.00</td>
+</tr>
+<tr>
+<td class="l">Latur</td>
+<td class="r">       645</td>
+<td class="r">  17283.47</td>
+<td class="r">  17283.47</td>
+<td class="r">        15</td>
+<td class="r">   2393.00</td>
+<td class="r">   2393.00</td>
+</tr>
+<tr>
+<td class="l">Osmanabad</td>
+<td class="r">       458</td>
+<td class="r">  11572.00</td>
+<td class="r">   3038.00</td>
+<td class="r">        17</td>
+<td class="r">   2223.00</td>
+<td class="r">   2223.00</td>
+</tr>
+<tr>
+<td class="l">Solapur</td>
+<td class="r">      2097</td>
+<td class="r">  48129.00</td>
+<td class="r">  48129.00</td>
+<td class="r">N.A.      </td>
+<td class="r">N.A.      </td>
+<td class="r">N.A.      </td>
+</tr>
+<tr>
+<td class="l">Satara</td>
+<td class="r">      2910</td>
+<td class="r">  57728.00</td>
+<td class="r">  26377.00</td>
+<td class="r">        61</td>
+<td class="r">   9333.00</td>
+<td class="r">   8664.00</td>
+</tr>
+<tr>
+<td class="l">Ratnagiri</td>
+<td class="r">       907</td>
+<td class="r">   6835.00</td>
+<td class="r">   2485.00</td>
+<td class="r">         3</td>
+<td class="r">    348.00</td>
+<td class="r">     49.00</td>
+</tr>
+<tr>
+<td class="l">Sindhudurg</td>
+<td class="r">      2288</td>
+<td class="r">  10134.00</td>
+<td class="r">   7481.00</td>
+<td class="r">         4</td>
+<td class="r">    586.00</td>
+<td class="r">    586.00</td>
+</tr>
+<tr>
+<td class="l">Kolhapur</td>
+<td class="r">       142</td>
+<td class="r">   6351.00</td>
+<td class="r">   6351.00</td>
+<td class="r">        52</td>
+<td class="r">   7697.00</td>
+<td class="r">   5843.00</td>
+</tr>
+<tr>
+<td class="l">Sangli</td>
+<td class="r">     14158</td>
+<td class="r">  51328.00</td>
+<td class="r">  51328.00</td>
+<td class="r">        53</td>
+<td class="r">   9468.00</td>
+<td class="r">   6247.00</td>
+</tr>
+<tr>
+<td class="l">Total</td>
+<td class="r">     36146</td>
+<td class="r"> 528096.02</td>
+<td class="r"> 438572.67</td>
+<td class="r">      2229</td>
+<td class="r"> 133221.00</td>
+<td class="r"> 112861.69</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<br>
+<h1 class="l">Source :</h1>
+<h1 class="l">&#39;Executive Engineer, Minor Irrigation (Local Sector), Executive Engineer, Irrigation Department, Zilla Parishad&#39;</h1>
+<h1 class="c">&nbsp;</h1>
+<h1 class="l">Navigation Path :</h1>
+<h1 class="l">www.mahasdb.maharashtra.gov.in &gt; Home &gt; Maharashtra &gt; Irrigation And Flood Control &gt; Reports</h1>
+<h1 class="c">&nbsp;</h1>
+<h1 class="l">This report should be updated within 2 months after completion of Reporting period</h1>
+<h1 class="l">Data as on March 4, 2014 on SDB</h1>
+<h1 class="r">   </h1>
+</div>
+</body>
+</html>

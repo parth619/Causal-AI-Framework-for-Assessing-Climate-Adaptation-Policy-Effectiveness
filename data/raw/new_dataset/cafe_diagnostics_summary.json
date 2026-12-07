@@ -1,0 +1,99 @@
+{
+  "pre_treatment_balance_smd": [
+    {
+      "covariate": "annual_rain_mm",
+      "treated_pre_mean": 2278.151,
+      "control_pre_mean": 1449.965,
+      "pre_smd": 0.51
+    },
+    {
+      "covariate": "max_24h_rain_mm",
+      "treated_pre_mean": 148.948,
+      "control_pre_mean": 103.935,
+      "pre_smd": 0.67
+    },
+    {
+      "covariate": "heavy_rain_days",
+      "treated_pre_mean": 10.257,
+      "control_pre_mean": 1.891,
+      "pre_smd": 1.356
+    },
+    {
+      "covariate": "gw_m",
+      "treated_pre_mean": 4.682,
+      "control_pre_mean": 7.178,
+      "pre_smd": -1.479
+    },
+    {
+      "covariate": "DFSI",
+      "treated_pre_mean": 16.605,
+      "control_pre_mean": 15.047,
+      "pre_smd": 0.959
+    },
+    {
+      "covariate": "Corrected_Percent_Flooded_Area",
+      "treated_pre_mean": 0.559,
+      "control_pre_mean": 0.635,
+      "pre_smd": -0.13
+    }
+  ],
+  "top_5_cate_districts": [
+    {
+      "canon": "sangli",
+      "mean_cate_flood_days": -2.6391212730913685,
+      "dfsi": 15.438451271929043
+    },
+    {
+      "canon": "palghar",
+      "mean_cate_flood_days": -1.0598749351711196,
+      "dfsi": 14.821020652118024
+    },
+    {
+      "canon": "ahmednagar",
+      "mean_cate_flood_days": -0.9795602012573732,
+      "dfsi": 13.744180643719863
+    },
+    {
+      "canon": "satara",
+      "mean_cate_flood_days": -0.8535995838770608,
+      "dfsi": 14.196438317671806
+    },
+    {
+      "canon": "raigad",
+      "mean_cate_flood_days": -0.8332705018405605,
+      "dfsi": 16.071921038824858
+    }
+  ],
+  "highest_flood_burden_districts": [
+    {
+      "canon": "nagpur",
+      "total_flood_days_14_23": 171.0,
+      "post2020_observed_flood_days": 65.0,
+      "post2020_counterfactual_flood_days": 49.33238503660982
+    },
+    {
+      "canon": "washim",
+      "total_flood_days_14_23": 153.0,
+      "post2020_observed_flood_days": 67.0,
+      "post2020_counterfactual_flood_days": 67.0
+    },
+    {
+      "canon": "buldhana",
+      "total_flood_days_14_23": 82.0,
+      "post2020_observed_flood_days": 14.0,
+      "post2020_counterfactual_flood_days": 14.0
+    },
+    {
+      "canon": "pune",
+      "total_flood_days_14_23": 79.0,
+      "post2020_observed_flood_days": 35.0,
+      "post2020_counterfactual_flood_days": 35.43874597652615
+    },
+    {
+      "canon": "akola",
+      "total_flood_days_14_23": 79.0,
+      "post2020_observed_flood_days": 29.0,
+      "post2020_counterfactual_flood_days": 29.0
+    }
+  ]
+}

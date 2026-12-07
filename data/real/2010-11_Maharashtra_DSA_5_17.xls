@@ -1,0 +1,276 @@
+
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<style>
+<!--
+.l {text-align: left }
+.c {text-align: center }
+.r {text-align: right }
+.d {text-align: right }
+.j {text-align: justify }
+.t {vertical-align: top }
+.m {vertical-align: middle }
+.b {vertical-align: bottom }
+TD, TH {vertical-align: top }
+.stacked_cell{padding: 0 }
+-->
+</style>
+<meta name="Generator" content="SAS Software Version 9.3, see www.sas.com">
+<meta http-equiv="Content-type" content="charset=iso-8859-1">
+<title>SAS Output</title>
+<style type="text/css">
+<!--
+body {
+  background-color: #FFFFFF;
+  color: #000000;
+}
+h1 {
+  font-family: calibri;
+  font-size: large;
+  font-weight: bold;
+}
+h2, h3, h4, h5, h6 {
+  color: #000000;
+  font-family: 'Thorndale AMT', 'Times Roman';
+  font-size: 12pt;
+  font-style: italic;
+  font-weight: bold;
+}
+table {
+  border: 1px solid #000000;
+  border-spacing: 0px;
+}
+pre {
+  border: 1px solid #000000;
+  border-collapse: separate;
+  border-spacing: 1px;
+  color: #000000;
+  font-family: 'SAS Monospace', 'Cumberland AMT', Courier;
+  font-size: 6.7pt;
+  font-style: normal;
+  font-weight: normal;
+  padding: 7px;
+}
+td {
+  color: #000000;
+  font-family: calibri;
+  font-size: x-small;
+}
+th {
+  background-color: #A9D0F5;
+  color: #000000;
+  font-family: calibri;
+  font-size: medium;
+  font-weight: bold;
+}
+.l {text-align: left }
+.c {text-align: center }
+.r {text-align: right }
+.d {text-align: right }
+.j {text-align: justify }
+.t {vertical-align: top }
+.m {vertical-align: middle }
+.b {vertical-align: bottom }
+TD, TH {vertical-align: top }
+.stacked_cell{padding: 0 }
+-->
+</style>
+<script language="javascript" type="text/javascript">
+<!-- 
+function startup(){
+
+}
+function shutdown(){
+
+}
+
+//-->
+</script>
+
+ <!--[if gte mso 9]><xml>
+ <x:ExcelWorkbook>
+ <x:ExcelWorksheets>
+ <x:ExcelWorksheet>
+ <x:Name>Sheet1</x:Name>
+ <x:WorksheetOptions>
+ <x:Zoom>100</x:Zoom>
+ <x:Selected/>
+ <x:Panes>
+ <x:Pane>
+ <x:Number>3</x:Number>
+ <x:ActiveCol>1</x:ActiveCol>
+ </x:Pane>
+ </x:Panes>
+ <x:ProtectContents>False</x:ProtectContents>
+ <x:ProtectObjects>False</x:ProtectObjects>
+ <x:ProtectScenarios>False</x:ProtectScenarios>
+ </x:WorksheetOptions>
+ </x:ExcelWorksheet> 
+ <x:WindowHeight>8070</x:WindowHeight> 
+ <x:WindowWidth>10380</x:WindowWidth> 
+ <x:WindowTopX>480</x:WindowTopX> 
+ <x:WindowTopY>120</x:WindowTopY> 
+ <x:ProtectStructure>False</x:ProtectStructure> 
+ <x:ProtectWindows>False</x:ProtectWindows>
+ </x:ExcelWorkbook>
+ </xml><![endif]--> 
+</head>
+<body onload="startup()" onunload="shutdown()">
+
+<script language="javascript" type="text/javascript">
+<!-- 
+var _info = navigator.userAgent
+var _ie = (_info.indexOf("MSIE") > 0
+          && _info.indexOf("Win") > 0
+          && _info.indexOf("Windows 3.1") < 0);
+var _ie64 = _info.indexOf("x64") > 0
+
+//-->
+</script>
+
+<div class="branch">
+<a name="IDX"></a>
+<h1 class="c">Area Under Irrigation by various sources                                                                                                                                                                </h1>
+<h1 class="r">Report : Yearly</h1>
+<h1 class="l">State : Maharashtra</h1>
+<h1 class="r">Reporting Year : 2010-11</h1>
+<h1 class="r">Unit : (Area in Hectare)                                 </h1>
+<div>
+<div align="center">
+<table cellspacing="0" cellpadding="5" border="1" bordercolor="#000000" summary="Procedure Report: Detailed andor summarized report">
+<colgroup>
+<col>
+<col>
+<col>
+<col>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="c">&nbsp;</th>
+<th colspan="2" scope="colgroup" class="c">Area Under Irrigation</th>
+<th colspan="4" scope="colgroup" class="c">&nbsp;</th>
+</tr>
+<tr>
+<th scope="col" class="c">District</th>
+<th scope="col" class="c">Surface</th>
+<th scope="col" class="c">Well</th>
+<th scope="col" class="c">Net Area Irrigated</th>
+<th scope="col" class="c">Gross Area Under Irrigation</th>
+<th scope="col" class="c">Total Gross Cultivated Area</th>
+<th scope="col" class="c">Pecertange of Gross Irrigated Area <br> to Gross Cultivated Area</th>
+</tr>
+<tr>
+<th scope="col" class="c">1 </th>
+<th scope="col" class="c">2</th>
+<th scope="col" class="c">3</th>
+<th scope="col" class="c">4</th>
+<th scope="col" class="c">5</th>
+<th scope="col" class="c">6</th>
+<th scope="col" class="c">7</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="l">Dhule</td>
+<td class="r">      4000</td>
+<td class="r">     53372</td>
+<td class="r">     57372</td>
+<td class="r">     63867</td>
+<td class="r">    363007</td>
+<td class="r">      17.6</td>
+</tr>
+<tr>
+<td class="l">Gadchiroli</td>
+<td class="r">     17498</td>
+<td class="r">     38813</td>
+<td class="r">     56311</td>
+<td class="r">     60725</td>
+<td class="r">    196649</td>
+<td class="r">      30.9</td>
+</tr>
+<tr>
+<td class="l">Parbhani</td>
+<td class="r">    163449</td>
+<td class="r">     44133</td>
+<td class="r">    207582</td>
+<td class="r">    224989</td>
+<td class="r">   1347242</td>
+<td class="r">      16.7</td>
+</tr>
+<tr>
+<td class="l">Aurangabad</td>
+<td class="r">     31082</td>
+<td class="r">    119381</td>
+<td class="r">    150463</td>
+<td class="r">    199452</td>
+<td class="r">    759077</td>
+<td class="r">      26.3</td>
+</tr>
+<tr>
+<td class="l">Beed</td>
+<td class="r">     35765</td>
+<td class="r">      5594</td>
+<td class="r">     41359</td>
+<td class="r">     32591</td>
+<td class="r">     22522</td>
+<td class="r">     144.7</td>
+</tr>
+<tr>
+<td class="l">Latur</td>
+<td class="r">     73399</td>
+<td class="r">     50153</td>
+<td class="r">    123552</td>
+<td class="r">    123552</td>
+<td class="r">    708869</td>
+<td class="r">      17.4</td>
+</tr>
+<tr>
+<td class="l">Ratnagiri</td>
+<td class="r">      6273</td>
+<td class="r">      2263</td>
+<td class="r">      8536</td>
+<td class="r">     14603</td>
+<td class="r">    271685</td>
+<td class="r">       5.4</td>
+</tr>
+<tr>
+<td class="l">Sindhudurg</td>
+<td class="r">      7674</td>
+<td class="r">      9202</td>
+<td class="r">     16876</td>
+<td class="r">     20157</td>
+<td class="r">    148366</td>
+<td class="r">      13.6</td>
+</tr>
+<tr>
+<td class="l">Total</td>
+<td class="r">    339140</td>
+<td class="r">    322911</td>
+<td class="r">    662051</td>
+<td class="r">    739936</td>
+<td class="r">   3817417</td>
+<td class="r">      19.4</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<br>
+<h1 class="l">Source :</h1>
+<h1 class="l">&#39;Superintendent Of Land Record Office,District Superintendent, Agricultural Office&#39;</h1>
+<h1 class="c">&nbsp;</h1>
+<h1 class="l">Navigation Path :</h1>
+<h1 class="l">www.mahasdb.maharashtra.gov.in &gt; Home &gt; Maharashtra &gt; Irrigation And Flood Control &gt; Reports</h1>
+<h1 class="c">&nbsp;</h1>
+<h1 class="l">This report should be updated within 2 months after completion of Reporting period</h1>
+<h1 class="l">Data as on September 6, 2014 on SDB</h1>
+<h1 class="r">   </h1>
+</div>
+</body>
+</html>

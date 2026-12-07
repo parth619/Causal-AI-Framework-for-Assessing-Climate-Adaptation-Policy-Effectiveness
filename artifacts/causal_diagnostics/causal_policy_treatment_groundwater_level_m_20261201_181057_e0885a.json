@@ -1,0 +1,183 @@
+{
+  "run_id": "causal_policy_treatment_groundwater_level_m_20261201_181057_e0885a",
+  "overlap_diagnostics": {
+    "has_sufficient_overlap": true,
+    "treated_min_ps": 0.1414,
+    "treated_max_ps": 0.7489,
+    "control_min_ps": 0.1414,
+    "control_max_ps": 0.7489,
+    "common_support_min": 0.1414,
+    "common_support_max": 0.7489,
+    "violations_count": 0,
+    "treated_count": 237,
+    "control_count": 273,
+    "max_smd_before": 0.5486,
+    "max_smd_after": 0.0422,
+    "balance_status": "EXCELLENT",
+    "warning_message": null,
+    "propensity_histogram": {
+      "bin_edges": [
+        0.0,
+        0.05,
+        0.1,
+        0.15000000000000002,
+        0.2,
+        0.25,
+        0.30000000000000004,
+        0.35000000000000003,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6000000000000001,
+        0.65,
+        0.7000000000000001,
+        0.75,
+        0.8,
+        0.8500000000000001,
+        0.9,
+        0.9500000000000001,
+        1.0
+      ],
+      "treated_density": [
+        0.0,
+        0.0,
+        0.08438818565400841,
+        0.0,
+        0.3375527426160338,
+        1.3502109704641339,
+        0.8438818565400846,
+        1.7721518987341778,
+        0.8438818565400846,
+        1.4345991561181437,
+        2.5316455696202507,
+        4.810126582278477,
+        2.5316455696202564,
+        0.8438818565400836,
+        2.616033755274265,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "control_density": [
+        0.0,
+        0.0,
+        1.0256410256410253,
+        0.0,
+        4.102564102564103,
+        4.3223443223443185,
+        0.3663003663003664,
+        1.7582417582417587,
+        0.3663003663003664,
+        0.9523809523809526,
+        1.0989010989010979,
+        2.4175824175824157,
+        1.0989010989011003,
+        0.366300366300366,
+        2.1245421245421277,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "smd_before": {
+        "area_sq_km": 0.1161,
+        "mean_elevation_m": 0.5486,
+        "coastal": 0.4352,
+        "coastal_distance_km": 0.1941,
+        "corrected_pct_flooded_area": 0.248,
+        "census_2011_population": 0.0121
+      },
+      "smd_after": {
+        "area_sq_km": 0.0025,
+        "mean_elevation_m": 0.0202,
+        "coastal": 0.0422,
+        "coastal_distance_km": 0.0018,
+        "corrected_pct_flooded_area": 0.0391,
+        "census_2011_population": 0.0072
+      }
+    }
+  },
+  "refutations": [
+    {
+      "test_name": "Placebo Treatment Refutation",
+      "test_type": "placebo_treatment",
+      "passed": true,
+      "status": "PASS",
+      "original_effect": 0.1098,
+      "refuted_effect": -0.0071,
+      "p_value": 0.0,
+      "e_value": null,
+      "interpretation": "Placebo treatment test PASS: When treatment assignments are randomly permuted, the estimated effect drops from 0.110 to -0.007 (expected near zero). Model does not pick up spurious correlations.",
+      "details": {
+        "placebo_samples": [
+          -0.0414,
+          -0.08,
+          0.1086,
+          -0.0318,
+          0.009
+        ]
+      }
+    },
+    {
+      "test_name": "Random Common Cause Addition",
+      "test_type": "random_common_cause",
+      "passed": false,
+      "status": "WARNING",
+      "original_effect": 0.1098,
+      "refuted_effect": 0.2128,
+      "p_value": null,
+      "e_value": null,
+      "interpretation": "Random Common Cause test WARNING: Adding an uninformative random confounder changed the estimate from 0.110 to 0.213 (93.7% shift). Estimate exhibits mild sensitivity to adjustment set size.",
+      "details": {
+        "relative_change_pct": 93.72
+      }
+    },
+    {
+      "test_name": "Data Subset Sensitivity",
+      "test_type": "data_subset",
+      "passed": true,
+      "status": "PASS",
+      "original_effect": 0.1098,
+      "refuted_effect": 0.1071,
+      "p_value": null,
+      "e_value": null,
+      "interpretation": "Data Subset Sensitivity test PASS: Across 4 random 80% subsets, mean estimated effect is 0.107 (vs full-sample 0.110). Results are not driven by outlier subsets.",
+      "details": {
+        "subsample_ratio": 0.8,
+        "subset_estimates": [
+          0.1379,
+          0.0768,
+          0.0304,
+          0.1833
+        ]
+      }
+    },
+    {
+      "test_name": "Unobserved Confounding E-Value",
+      "test_type": "unobserved_confounding_e_value",
+      "passed": false,
+      "status": "FAIL",
+      "original_effect": 0.1098,
+      "refuted_effect": null,
+      "p_value": null,
+      "e_value": 1.28,
+      "interpretation": "Unobserved Confounding Sensitivity (E-Value): E = 1.28. An unmeasured confounder would need an association of at least RR=1.28 with both policy assignment and outcome to nullify the estimated effect. Sensitive to plausible unmeasured confounding.",
+      "details": {
+        "approximate_risk_ratio": 1.05,
+        "standardized_d": 0.054
+      }
+    }
+  ],
+  "adjustment_set": [
+    "area_sq_km",
+    "mean_elevation_m",
+    "coastal",
+    "coastal_distance_km",
+    "corrected_pct_flooded_area",
+    "census_2011_population"
+  ]
+}

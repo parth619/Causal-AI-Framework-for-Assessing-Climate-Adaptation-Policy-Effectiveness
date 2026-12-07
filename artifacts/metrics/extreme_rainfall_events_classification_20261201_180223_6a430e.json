@@ -1,0 +1,278 @@
+{
+  "run_id": "extreme_rainfall_events_classification_20261201_180223_6a430e",
+  "target_col": "extreme_rainfall_events",
+  "task_type": "classification",
+  "dataset_version": "2.0.0",
+  "random_seed": 42,
+  "validation_strategy": "Temporal holdout (year >= 2022) + 5-Fold GroupKFold(district_id)",
+  "sample_counts": {
+    "total_valid": 238,
+    "train": 108,
+    "test": 130
+  },
+  "features_used": [
+    "year",
+    "area_sq_km",
+    "mean_elevation_m",
+    "coastal",
+    "coastal_distance_km",
+    "center_lat",
+    "center_lon",
+    "wris_actual_rainfall_mm",
+    "wris_normal_rainfall_mm",
+    "wris_rainfall_deviation_mm",
+    "groundwater_level_m",
+    "groundwater_obs_count",
+    "river_discharge_mean_m3s_v2",
+    "river_discharge_max_m3s_v2",
+    "river_discharge_obs_count",
+    "pct_flooded_area",
+    "permanent_water_pct",
+    "corrected_pct_flooded_area",
+    "census_2011_population",
+    "census_2011_households",
+    "census_2011_literacy_rate",
+    "census_2011_worker_ratio",
+    "policy_treatment",
+    "policy_count",
+    "policy_expenditure_crore"
+  ],
+  "best_model": "random_forest_classifier",
+  "models": {
+    "logistic_regression": {
+      "metrics": {
+        "train_accuracy": 0.9259,
+        "test_accuracy": 0.5385,
+        "precision": 0.9167,
+        "recall": 0.1571,
+        "f1_score": 0.2683,
+        "specificity": 0.9833,
+        "roc_auc": 0.5486,
+        "pr_auc": 0.6713,
+        "confusion_matrix": {
+          "tn": 59,
+          "fp": 1,
+          "fn": 59,
+          "tp": 11
+        },
+        "classification_report": {
+          "0": {
+            "precision": 0.5,
+            "recall": 0.9833333333333333,
+            "f1-score": 0.6629213483146067,
+            "support": 60.0
+          },
+          "1": {
+            "precision": 0.9166666666666666,
+            "recall": 0.15714285714285714,
+            "f1-score": 0.2682926829268293,
+            "support": 70.0
+          },
+          "accuracy": 0.5384615384615384,
+          "macro avg": {
+            "precision": 0.7083333333333333,
+            "recall": 0.5702380952380952,
+            "f1-score": 0.465607015620718,
+            "support": 130.0
+          },
+          "weighted avg": {
+            "precision": 0.7243589743589743,
+            "recall": 0.5384615384615384,
+            "f1-score": 0.4504289900288804,
+            "support": 130.0
+          }
+        },
+        "group_cv_roc_auc_mean": 0.6623,
+        "group_cv_roc_auc_std": 0.1042
+      },
+      "overfitting_analysis": {
+        "generalization_gap": 0.3875,
+        "status": "Overfitting risk"
+      },
+      "feature_importance": {
+        "coastal": 1.10863,
+        "policy_treatment": 1.10435,
+        "center_lon": 0.79418,
+        "coastal_distance_km": 0.79035,
+        "groundwater_obs_count": 0.71047,
+        "wris_normal_rainfall_mm": 0.52199,
+        "river_discharge_mean_m3s_v2": 0.45442,
+        "policy_count": 0.4339,
+        "permanent_water_pct": 0.40297,
+        "river_discharge_obs_count": 0.39886,
+        "wris_actual_rainfall_mm": 0.35688,
+        "year": 0.26172,
+        "groundwater_level_m": 0.24224,
+        "census_2011_population": 0.22042,
+        "policy_expenditure_crore": 0.17693,
+        "corrected_pct_flooded_area": 0.16093,
+        "pct_flooded_area": 0.115,
+        "census_2011_worker_ratio": 0.10785,
+        "census_2011_households": 0.10416,
+        "wris_rainfall_deviation_mm": 0.04943,
+        "river_discharge_max_m3s_v2": 0.04019,
+        "mean_elevation_m": 0.03727,
+        "center_lat": 0.03153,
+        "area_sq_km": 0.0139,
+        "census_2011_literacy_rate": 0.01383
+      }
+    },
+    "random_forest_classifier": {
+      "metrics": {
+        "train_accuracy": 0.9259,
+        "test_accuracy": 0.6154,
+        "precision": 0.8571,
+        "recall": 0.3429,
+        "f1_score": 0.4898,
+        "specificity": 0.9333,
+        "roc_auc": 0.6386,
+        "pr_auc": 0.7386,
+        "confusion_matrix": {
+          "tn": 56,
+          "fp": 4,
+          "fn": 46,
+          "tp": 24
+        },
+        "classification_report": {
+          "0": {
+            "precision": 0.5490196078431373,
+            "recall": 0.9333333333333333,
+            "f1-score": 0.691358024691358,
+            "support": 60.0
+          },
+          "1": {
+            "precision": 0.8571428571428571,
+            "recall": 0.34285714285714286,
+            "f1-score": 0.4897959183673469,
+            "support": 70.0
+          },
+          "accuracy": 0.6153846153846154,
+          "macro avg": {
+            "precision": 0.7030812324929971,
+            "recall": 0.638095238095238,
+            "f1-score": 0.5905769715293525,
+            "support": 130.0
+          },
+          "weighted avg": {
+            "precision": 0.7149321266968326,
+            "recall": 0.6153846153846154,
+            "f1-score": 0.5828245828245828,
+            "support": 130.0
+          }
+        },
+        "group_cv_roc_auc_mean": 0.7797,
+        "group_cv_roc_auc_std": 0.1339
+      },
+      "overfitting_analysis": {
+        "generalization_gap": 0.3105,
+        "status": "Overfitting risk"
+      },
+      "feature_importance": {
+        "coastal_distance_km": 0.2023,
+        "center_lon": 0.18354,
+        "mean_elevation_m": 0.18151,
+        "coastal": 0.08972,
+        "wris_normal_rainfall_mm": 0.03652,
+        "corrected_pct_flooded_area": 0.03264,
+        "pct_flooded_area": 0.02836,
+        "groundwater_level_m": 0.02186,
+        "permanent_water_pct": 0.02184,
+        "center_lat": 0.02133,
+        "year": 0.02132,
+        "policy_count": 0.01715,
+        "wris_rainfall_deviation_mm": 0.0171,
+        "policy_expenditure_crore": 0.01678,
+        "census_2011_literacy_rate": 0.01618,
+        "river_discharge_mean_m3s_v2": 0.01355,
+        "wris_actual_rainfall_mm": 0.01328,
+        "census_2011_households": 0.01298,
+        "census_2011_worker_ratio": 0.01218,
+        "area_sq_km": 0.01069,
+        "policy_treatment": 0.00899,
+        "census_2011_population": 0.00763,
+        "river_discharge_max_m3s_v2": 0.00699,
+        "river_discharge_obs_count": 0.00426,
+        "groundwater_obs_count": 0.00131
+      }
+    },
+    "lightgbm_classifier": {
+      "metrics": {
+        "train_accuracy": 1.0,
+        "test_accuracy": 0.6,
+        "precision": 0.875,
+        "recall": 0.3,
+        "f1_score": 0.4468,
+        "specificity": 0.95,
+        "roc_auc": 0.6142,
+        "pr_auc": 0.7234,
+        "confusion_matrix": {
+          "tn": 57,
+          "fp": 3,
+          "fn": 49,
+          "tp": 21
+        },
+        "classification_report": {
+          "0": {
+            "precision": 0.5377358490566038,
+            "recall": 0.95,
+            "f1-score": 0.6867469879518072,
+            "support": 60.0
+          },
+          "1": {
+            "precision": 0.875,
+            "recall": 0.3,
+            "f1-score": 0.44680851063829785,
+            "support": 70.0
+          },
+          "accuracy": 0.6,
+          "macro avg": {
+            "precision": 0.7063679245283019,
+            "recall": 0.625,
+            "f1-score": 0.5667777492950525,
+            "support": 130.0
+          },
+          "weighted avg": {
+            "precision": 0.7193396226415095,
+            "recall": 0.6,
+            "f1-score": 0.557549346321456,
+            "support": 130.0
+          }
+        },
+        "group_cv_roc_auc_mean": 0.7543,
+        "group_cv_roc_auc_std": 0.1125
+      },
+      "overfitting_analysis": {
+        "generalization_gap": 0.4,
+        "status": "Overfitting risk"
+      },
+      "feature_importance": {
+        "mean_elevation_m": 86.0,
+        "groundwater_level_m": 86.0,
+        "wris_rainfall_deviation_mm": 74.0,
+        "year": 66.0,
+        "wris_actual_rainfall_mm": 66.0,
+        "center_lon": 56.0,
+        "area_sq_km": 52.0,
+        "coastal_distance_km": 42.0,
+        "wris_normal_rainfall_mm": 30.0,
+        "river_discharge_max_m3s_v2": 28.0,
+        "river_discharge_mean_m3s_v2": 26.0,
+        "policy_expenditure_crore": 26.0,
+        "permanent_water_pct": 23.0,
+        "census_2011_literacy_rate": 20.0,
+        "pct_flooded_area": 18.0,
+        "census_2011_population": 17.0,
+        "center_lat": 13.0,
+        "corrected_pct_flooded_area": 11.0,
+        "coastal": 10.0,
+        "groundwater_obs_count": 8.0,
+        "policy_count": 4.0,
+        "census_2011_worker_ratio": 2.0,
+        "policy_treatment": 1.0,
+        "river_discharge_obs_count": 0.0,
+        "census_2011_households": 0.0
+      }
+    }
+  },
+  "timestamp_utc": "2026-12-01T18:02:30.736635+00:00"
+}

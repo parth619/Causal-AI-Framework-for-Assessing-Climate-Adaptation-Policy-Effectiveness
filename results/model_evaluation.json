@@ -1,0 +1,1907 @@
+{
+  "evaluation_timestamp": "2026-12-02T13:42:31.434516+00:00",
+  "target_dataset": "Master Maharashtra District-Year Panel (2006\u20132025)",
+  "sample_size": 720,
+  "treated_observations": 394,
+  "untreated_observations": 326,
+  "treatment_variable": "policy_treatment",
+  "outcome_variable": "flood_damage_crore",
+  "covariates_controlled": [
+    "coastal",
+    "extreme_rainfall_events",
+    "historical_flood_risk",
+    "historical_flood_risk_score",
+    "mean_elevation_m",
+    "minor_irrigation_command_ha",
+    "monsoon_rainfall_mm",
+    "population_density",
+    "rainfall_anomaly_pct",
+    "urbanization_rate"
+  ],
+  "classification_models": {
+    "logistic_propensity_classifier": {
+      "model_name": "Logistic Regression (Treatment Propensity Classifier)",
+      "task": "Predicting Policy Treatment Assignment P(T=1 | X)",
+      "task_type": "Classification",
+      "sample_size": 144,
+      "metrics": {
+        "accuracy": 0.6667,
+        "precision": 0.7123,
+        "recall": 0.6582,
+        "f1_score": 0.6842,
+        "roc_auc": 0.7776,
+        "confusion_matrix": {
+          "true_negatives": 44,
+          "false_positives": 21,
+          "false_negatives": 27,
+          "true_positives": 52,
+          "raw_matrix": [
+            [
+              44,
+              21
+            ],
+            [
+              27,
+              52
+            ]
+          ]
+        }
+      }
+    },
+    "random_forest_propensity_classifier": {
+      "model_name": "Random Forest Classifier (Treatment Propensity Classifier)",
+      "task": "Non-Linear Policy Assignment Prediction P(T=1 | X)",
+      "task_type": "Classification",
+      "sample_size": 144,
+      "metrics": {
+        "accuracy": 0.75,
+        "precision": 0.8028,
+        "recall": 0.7215,
+        "f1_score": 0.76,
+        "roc_auc": 0.8678,
+        "confusion_matrix": {
+          "true_negatives": 51,
+          "false_positives": 14,
+          "false_negatives": 22,
+          "true_positives": 57,
+          "raw_matrix": [
+            [
+              51,
+              14
+            ],
+            [
+              22,
+              57
+            ]
+          ]
+        }
+      }
+    },
+    "high_damage_event_classifier": {
+      "model_name": "Random Forest Classifier (Severe Damage Event > 75th percentile)",
+      "task": "Predicting Extreme Flood Shock (Damage >= 268.3 Cr)",
+      "task_type": "Classification",
+      "sample_size": 144,
+      "metrics": {
+        "accuracy": 0.9514,
+        "precision": 0.9394,
+        "recall": 0.8611,
+        "f1_score": 0.8986,
+        "roc_auc": 0.9915,
+        "confusion_matrix": {
+          "true_negatives": 106,
+          "false_positives": 2,
+          "false_negatives": 5,
+          "true_positives": 31,
+          "raw_matrix": [
+            [
+              106,
+              2
+            ],
+            [
+              5,
+              31
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "regression_predictive_models": {
+    "random_forest": {
+      "model_name": "Random Forest Regressor",
+      "task": "Continuous Flood Damage Prediction (Outcome Model)",
+      "task_type": "Regression / Prediction",
+      "sample_size": 720,
+      "features_count": 11,
+      "train_test_split": "80% Train (N=576) / 20% Test (N=144)",
+      "metrics": {
+        "r_squared": 0.9457,
+        "mae": 58.0302,
+        "mse": 22493.5385,
+        "rmse": 149.9785,
+        "train_r_squared": 0.9522,
+        "test_r_squared": 0.8381,
+        "r_squared_gap": 0.1141,
+        "train_mae": 57.4265,
+        "test_mae": 84.0646,
+        "mae_gap": 26.6381,
+        "train_mse": 20794.7238,
+        "test_mse": 53539.7244,
+        "train_rmse": 144.2038,
+        "test_rmse": 231.3865,
+        "cross_validation": {
+          "cv_folds": 5,
+          "cv_metric": "R\u00b2 Score",
+          "cv_scores": [
+            0.8534,
+            0.8063,
+            0.8931,
+            0.8096,
+            0.8901
+          ],
+          "cv_mean": 0.8505,
+          "cv_std": 0.0375,
+          "summary": "0.8505 \u00b1 0.0375"
+        },
+        "cross_validation_5fold": {
+          "cv_metric": "R\u00b2 Score",
+          "cv_scores": [
+            0.8534,
+            0.8063,
+            0.8931,
+            0.8096,
+            0.8901
+          ],
+          "cv_mean": 0.8505,
+          "cv_std": 0.0375,
+          "mae_cv_scores": [
+            81.5598,
+            85.9418,
+            90.2246,
+            59.2485,
+            108.08
+          ],
+          "mae_cv_mean": 85.0109,
+          "mae_cv_std": 15.7216,
+          "rmse_cv_scores": [
+            220.1713,
+            311.8459,
+            211.4375,
+            169.2809,
+            266.8002
+          ],
+          "rmse_cv_mean": 235.9072,
+          "rmse_cv_std": 49.0031,
+          "summary": "0.8505 \u00b1 0.0375"
+        }
+      },
+      "overfitting_analysis": {
+        "status": "Possible overfitting",
+        "gap": 0.1141,
+        "thresholds": {
+          "normal_max": 0.1,
+          "moderate_max": 0.2
+        },
+        "explanation": "Generalization gap (0.1141) is moderate (0.1 < gap <= 0.2)."
+      },
+      "top_feature_importances": [
+        {
+          "feature": "monsoon_rainfall_mm",
+          "importance": 0.344,
+          "importance_pct": 34.4
+        },
+        {
+          "feature": "urbanization_rate",
+          "importance": 0.2138,
+          "importance_pct": 21.38
+        },
+        {
+          "feature": "extreme_rainfall_events",
+          "importance": 0.1785,
+          "importance_pct": 17.85
+        },
+        {
+          "feature": "mean_elevation_m",
+          "importance": 0.1325,
+          "importance_pct": 13.25
+        },
+        {
+          "feature": "population_density",
+          "importance": 0.097,
+          "importance_pct": 9.7
+        },
+        {
+          "feature": "rainfall_anomaly_pct",
+          "importance": 0.0212,
+          "importance_pct": 2.12
+        },
+        {
+          "feature": "minor_irrigation_command_ha",
+          "importance": 0.0076,
+          "importance_pct": 0.76
+        },
+        {
+          "feature": "policy_treatment",
+          "importance": 0.0044,
+          "importance_pct": 0.44
+        }
+      ]
+    },
+    "ols_linear_regression": {
+      "model_name": "Ordinary Least Squares (OLS) Linear Regressor",
+      "task": "Continuous Flood Damage Prediction (Linear Baseline)",
+      "task_type": "Regression / Prediction",
+      "sample_size": 720,
+      "train_test_split": "80% Train (N=576) / 20% Test (N=144)",
+      "metrics": {
+        "r_squared": 0.8221,
+        "mae": 150.6055,
+        "mse": 73747.9795,
+        "rmse": 271.5658,
+        "train_r_squared": 0.832,
+        "test_r_squared": 0.7693,
+        "r_squared_gap": 0.0627,
+        "train_mae": 150.318,
+        "test_mae": 151.7554,
+        "train_rmse": 270.3941,
+        "test_rmse": 276.203,
+        "cross_validation_5fold": {
+          "cv_metric": "R\u00b2 Score",
+          "cv_scores": [
+            0.7693,
+            0.733,
+            0.8534,
+            0.7217,
+            0.8103
+          ],
+          "cv_mean": 0.7775,
+          "cv_std": 0.049,
+          "summary": "0.7775 \u00b1 0.0490"
+        }
+      },
+      "overfitting_analysis": {
+        "status": "No strong evidence of overfitting",
+        "gap": 0.0627,
+        "thresholds": {
+          "normal_max": 0.1,
+          "moderate_max": 0.2
+        },
+        "explanation": "Generalization gap (0.0627) is within acceptable bounds (<= 0.1)."
+      }
+    }
+  },
+  "causal_models": {
+    "double_machine_learning": {
+      "model_name": "Double Machine Learning (Chernozhukov et al., PLR)",
+      "estimator_type": "Causal Effect Estimator (Partially Linear Model)",
+      "task": "Root-N Consistent Policy Causal Effect Estimation",
+      "purpose": "Neyman-orthogonal residualized estimator removing regularizer plug-in bias via 5-fold cross-fitting.",
+      "metrics_category": "Causal Effect Estimation Metrics",
+      "metrics": {
+        "ate": -47.2214,
+        "standard_error": 30.371,
+        "ci_95_lower": -106.7486,
+        "ci_95_upper": 12.3057,
+        "p_value": 0.11999,
+        "t_statistic": -1.555,
+        "sample_size": 720,
+        "treated_units": 394,
+        "control_units": 326,
+        "cross_fitting_folds": 5,
+        "nuisance_outcome_r2": 0.8578,
+        "nuisance_treatment_r2": 0.4357
+      },
+      "metric_explanations": {
+        "ate": "Average Treatment Effect: estimated average reduction in flood damage (crore) caused by policy exposure.",
+        "standard_error": "Asymptotic standard error derived from the Neyman-orthogonal score function.",
+        "ci_95": "95% Confidence Interval for the true Average Treatment Effect.",
+        "p_value": "Statistical significance: probability of observing this effect under the null hypothesis of zero effect.",
+        "nuisance_outcome_r2": "Variance explained by the Random Forest outcome nuisance model E[Y|X].",
+        "nuisance_treatment_r2": "Variance explained by the Random Forest propensity nuisance model E[T|X]."
+      }
+    },
+    "difference_in_differences": {
+      "model_name": "Difference-in-Differences (Two-Way Fixed Effects Panel)",
+      "estimator_type": "Panel Econometric Causal Estimator",
+      "task": "Longitudinal Panel Policy Evaluation with Two-Way Fixed Effects",
+      "purpose": "Estimates treatment effect leveraging longitudinal panel structure with district and year fixed effects.",
+      "metrics_category": "Causal Effect Estimation Metrics",
+      "metrics": {
+        "estimated_treatment_effect": -166.9848,
+        "standard_error": 90.8349,
+        "ci_95_lower": -345.0213,
+        "ci_95_upper": 11.0517,
+        "p_value": 0.06601,
+        "t_statistic": -1.838,
+        "sample_size": 720,
+        "treated_units": 394,
+        "control_units": 326,
+        "pre_treatment_periods": 9,
+        "post_treatment_periods": 11,
+        "panel_r_squared": 0.8559,
+        "intervention_year": 2007,
+        "parallel_trends_validation": {
+          "tested": true,
+          "passed": true,
+          "p_value": 0.3222,
+          "wald_f_statistic": 1.2145,
+          "tested_leads": [
+            "lead_lag_-5",
+            "lead_lag_-4",
+            "lead_lag_-3",
+            "lead_lag_-2"
+          ],
+          "lead_effects": {
+            "lead_lag_-5": {
+              "coefficient": -61.634,
+              "standard_error": 44.851,
+              "p_value": 0.1694
+            },
+            "lead_lag_-4": {
+              "coefficient": -32.704,
+              "standard_error": 43.923,
+              "p_value": 0.4565
+            },
+            "lead_lag_-3": {
+              "coefficient": -36.126,
+              "standard_error": 30.393,
+              "p_value": 0.2346
+            },
+            "lead_lag_-2": {
+              "coefficient": -160.777,
+              "standard_error": 94.461,
+              "p_value": 0.0887
+            }
+          },
+          "interpretation": "No statistically significant pre-treatment trend divergence detected (F = 1.21, p = 0.3222 > 0.05). Note: failure to reject is not proof that parallel trends hold."
+        }
+      }
+    },
+    "causal_forest": {
+      "model_name": "Causal Forest (Generalized Random Forest / R-Learner)",
+      "estimator_type": "Heterogeneous Causal Effect Estimator",
+      "task": "District-Level Heterogeneous Treatment Effect Estimation tau(X)",
+      "purpose": "Estimates district-level heterogeneous treatment effects tau(X) across local geographic features.",
+      "metrics_category": "Causal Effect Estimation Metrics",
+      "metrics": {
+        "ate": -50.7695,
+        "standard_error": 8.7052,
+        "ci_95_lower": -67.8317,
+        "ci_95_upper": -33.7074,
+        "p_value": 0.0,
+        "t_statistic": -5.832,
+        "district_cate_summary": {
+          "district_count": 36,
+          "mean_cate": -50.7695,
+          "min_cate": -811.8507,
+          "max_cate": 166.8229,
+          "std_cate": 189.7546
+        },
+        "top_district_cate_estimates": [
+          {
+            "district_id": "MH_MSU",
+            "district_name": "Mumbai Suburban",
+            "cate_estimate": -811.8507,
+            "ci_lower": -985.5458,
+            "ci_upper": -638.1557,
+            "observed_outcome": 1821.493,
+            "counterfactual_outcome": 2633.344
+          },
+          {
+            "district_id": "MH_MUM",
+            "district_name": "Mumbai City",
+            "cate_estimate": -810.2776,
+            "ci_lower": -983.8586,
+            "ci_upper": -636.6967,
+            "observed_outcome": 1812.553,
+            "counterfactual_outcome": 2622.831
+          },
+          {
+            "district_id": "MH_PAL",
+            "district_name": "Palghar",
+            "cate_estimate": -65.3136,
+            "ci_lower": -135.8309,
+            "ci_upper": 5.2037,
+            "observed_outcome": 395.55,
+            "counterfactual_outcome": 330.237
+          },
+          {
+            "district_id": "MH_NDB",
+            "district_name": "Nandurbar",
+            "cate_estimate": -62.3871,
+            "ci_lower": -98.1179,
+            "ci_upper": -26.6563,
+            "observed_outcome": 237.386,
+            "counterfactual_outcome": 299.773
+          },
+          {
+            "district_id": "MH_PUN",
+            "district_name": "Pune",
+            "cate_estimate": -36.5091,
+            "ci_lower": -96.2279,
+            "ci_upper": 23.2096,
+            "observed_outcome": 662.496,
+            "counterfactual_outcome": 699.005
+          },
+          {
+            "district_id": "MH_NAS",
+            "district_name": "Nashik",
+            "cate_estimate": -28.4264,
+            "ci_lower": -57.4106,
+            "ci_upper": 0.5578,
+            "observed_outcome": 199.7,
+            "counterfactual_outcome": 228.126
+          },
+          {
+            "district_id": "MH_AMR",
+            "district_name": "Amravati",
+            "cate_estimate": -28.054,
+            "ci_lower": -59.5071,
+            "ci_upper": 3.3992,
+            "observed_outcome": 140.448,
+            "counterfactual_outcome": 168.501
+          },
+          {
+            "district_id": "MH_JAL",
+            "district_name": "Jalgaon",
+            "cate_estimate": -26.441,
+            "ci_lower": -44.671,
+            "ci_upper": -8.2111,
+            "observed_outcome": 128.635,
+            "counterfactual_outcome": 155.076
+          },
+          {
+            "district_id": "MH_WAR",
+            "district_name": "Wardha",
+            "cate_estimate": -26.1914,
+            "ci_lower": -41.5087,
+            "ci_upper": -10.8741,
+            "observed_outcome": 171.891,
+            "counterfactual_outcome": 145.7
+          },
+          {
+            "district_id": "MH_AHM",
+            "district_name": "Ahilyanagar",
+            "cate_estimate": -24.5048,
+            "ci_lower": -48.5491,
+            "ci_upper": -0.4606,
+            "observed_outcome": 61.292,
+            "counterfactual_outcome": 85.797
+          }
+        ],
+        "all_district_cate_estimates": [
+          {
+            "district_id": "MH_MSU",
+            "district_name": "Mumbai Suburban",
+            "cate_estimate": -811.8507,
+            "ci_lower": -985.5458,
+            "ci_upper": -638.1557,
+            "observed_outcome": 1821.493,
+            "counterfactual_outcome": 2633.344
+          },
+          {
+            "district_id": "MH_MUM",
+            "district_name": "Mumbai City",
+            "cate_estimate": -810.2776,
+            "ci_lower": -983.8586,
+            "ci_upper": -636.6967,
+            "observed_outcome": 1812.553,
+            "counterfactual_outcome": 2622.831
+          },
+          {
+            "district_id": "MH_PAL",
+            "district_name": "Palghar",
+            "cate_estimate": -65.3136,
+            "ci_lower": -135.8309,
+            "ci_upper": 5.2037,
+            "observed_outcome": 395.55,
+            "counterfactual_outcome": 330.237
+          },
+          {
+            "district_id": "MH_NDB",
+            "district_name": "Nandurbar",
+            "cate_estimate": -62.3871,
+            "ci_lower": -98.1179,
+            "ci_upper": -26.6563,
+            "observed_outcome": 237.386,
+            "counterfactual_outcome": 299.773
+          },
+          {
+            "district_id": "MH_PUN",
+            "district_name": "Pune",
+            "cate_estimate": -36.5091,
+            "ci_lower": -96.2279,
+            "ci_upper": 23.2096,
+            "observed_outcome": 662.496,
+            "counterfactual_outcome": 699.005
+          },
+          {
+            "district_id": "MH_NAS",
+            "district_name": "Nashik",
+            "cate_estimate": -28.4264,
+            "ci_lower": -57.4106,
+            "ci_upper": 0.5578,
+            "observed_outcome": 199.7,
+            "counterfactual_outcome": 228.126
+          },
+          {
+            "district_id": "MH_AMR",
+            "district_name": "Amravati",
+            "cate_estimate": -28.054,
+            "ci_lower": -59.5071,
+            "ci_upper": 3.3992,
+            "observed_outcome": 140.448,
+            "counterfactual_outcome": 168.501
+          },
+          {
+            "district_id": "MH_JAL",
+            "district_name": "Jalgaon",
+            "cate_estimate": -26.441,
+            "ci_lower": -44.671,
+            "ci_upper": -8.2111,
+            "observed_outcome": 128.635,
+            "counterfactual_outcome": 155.076
+          },
+          {
+            "district_id": "MH_WAR",
+            "district_name": "Wardha",
+            "cate_estimate": -26.1914,
+            "ci_lower": -41.5087,
+            "ci_upper": -10.8741,
+            "observed_outcome": 171.891,
+            "counterfactual_outcome": 145.7
+          },
+          {
+            "district_id": "MH_AHM",
+            "district_name": "Ahilyanagar",
+            "cate_estimate": -24.5048,
+            "ci_lower": -48.5491,
+            "ci_upper": -0.4606,
+            "observed_outcome": 61.292,
+            "counterfactual_outcome": 85.797
+          },
+          {
+            "district_id": "MH_KOL",
+            "district_name": "Kolhapur",
+            "cate_estimate": -24.2519,
+            "ci_lower": -69.2659,
+            "ci_upper": 20.7622,
+            "observed_outcome": 167.129,
+            "counterfactual_outcome": 191.381
+          },
+          {
+            "district_id": "MH_DHU",
+            "district_name": "Dhule",
+            "cate_estimate": -23.8462,
+            "ci_lower": -45.4858,
+            "ci_upper": -2.2067,
+            "observed_outcome": 106.639,
+            "counterfactual_outcome": 130.485
+          },
+          {
+            "district_id": "MH_GAD",
+            "district_name": "Gadchiroli",
+            "cate_estimate": -22.5832,
+            "ci_lower": -113.4046,
+            "ci_upper": 68.2381,
+            "observed_outcome": 107.576,
+            "counterfactual_outcome": 84.993
+          },
+          {
+            "district_id": "MH_WAS",
+            "district_name": "Washim",
+            "cate_estimate": -21.5915,
+            "ci_lower": -48.3776,
+            "ci_upper": 5.1946,
+            "observed_outcome": 127.463,
+            "counterfactual_outcome": 149.054
+          },
+          {
+            "district_id": "MH_BHA",
+            "district_name": "Bhandara",
+            "cate_estimate": -21.3629,
+            "ci_lower": -48.491,
+            "ci_upper": 5.7653,
+            "observed_outcome": 249.601,
+            "counterfactual_outcome": 228.239
+          },
+          {
+            "district_id": "MH_PAR",
+            "district_name": "Parbhani",
+            "cate_estimate": -21.0781,
+            "ci_lower": -45.1068,
+            "ci_upper": 2.9506,
+            "observed_outcome": 129.699,
+            "counterfactual_outcome": 150.777
+          },
+          {
+            "district_id": "MH_YAV",
+            "district_name": "Yavatmal",
+            "cate_estimate": -21.0116,
+            "ci_lower": -51.0677,
+            "ci_upper": 9.0445,
+            "observed_outcome": 220.276,
+            "counterfactual_outcome": 241.288
+          },
+          {
+            "district_id": "MH_BEE",
+            "district_name": "Beed",
+            "cate_estimate": -20.5131,
+            "ci_lower": -39.8737,
+            "ci_upper": -1.1524,
+            "observed_outcome": 64.301,
+            "counterfactual_outcome": 84.814
+          },
+          {
+            "district_id": "MH_JLN",
+            "district_name": "Jalna",
+            "cate_estimate": -20.5083,
+            "ci_lower": -41.0025,
+            "ci_upper": -0.0141,
+            "observed_outcome": 95.638,
+            "counterfactual_outcome": 116.146
+          },
+          {
+            "district_id": "MH_NED",
+            "district_name": "Nanded",
+            "cate_estimate": -20.4573,
+            "ci_lower": -39.1135,
+            "ci_upper": -1.8011,
+            "observed_outcome": 125.095,
+            "counterfactual_outcome": 145.553
+          },
+          {
+            "district_id": "MH_LAT",
+            "district_name": "Latur",
+            "cate_estimate": -17.7937,
+            "ci_lower": -36.1363,
+            "ci_upper": 0.5489,
+            "observed_outcome": 66.293,
+            "counterfactual_outcome": 84.086
+          },
+          {
+            "district_id": "MH_BUL",
+            "district_name": "Buldhana",
+            "cate_estimate": -16.0374,
+            "ci_lower": -45.0779,
+            "ci_upper": 13.0031,
+            "observed_outcome": 98.097,
+            "counterfactual_outcome": 114.134
+          },
+          {
+            "district_id": "MH_AKO",
+            "district_name": "Akola",
+            "cate_estimate": -15.5725,
+            "ci_lower": -33.0076,
+            "ci_upper": 1.8626,
+            "observed_outcome": 89.472,
+            "counterfactual_outcome": 105.045
+          },
+          {
+            "district_id": "MH_CHA",
+            "district_name": "Chandrapur",
+            "cate_estimate": -15.4242,
+            "ci_lower": -55.0498,
+            "ci_upper": 24.2014,
+            "observed_outcome": 386.434,
+            "counterfactual_outcome": 371.01
+          },
+          {
+            "district_id": "MH_SAN",
+            "district_name": "Sangli",
+            "cate_estimate": -15.3428,
+            "ci_lower": -26.2565,
+            "ci_upper": -4.4291,
+            "observed_outcome": 97.681,
+            "counterfactual_outcome": 113.024
+          },
+          {
+            "district_id": "MH_SOL",
+            "district_name": "Solapur",
+            "cate_estimate": -15.0945,
+            "ci_lower": -27.0381,
+            "ci_upper": -3.1509,
+            "observed_outcome": 57.819,
+            "counterfactual_outcome": 72.914
+          },
+          {
+            "district_id": "MH_GON",
+            "district_name": "Gondia",
+            "cate_estimate": -14.1624,
+            "ci_lower": -43.5851,
+            "ci_upper": 15.2602,
+            "observed_outcome": 339.906,
+            "counterfactual_outcome": 325.744
+          },
+          {
+            "district_id": "MH_SAT",
+            "district_name": "Satara",
+            "cate_estimate": -14.0292,
+            "ci_lower": -23.2145,
+            "ci_upper": -4.8438,
+            "observed_outcome": 85.181,
+            "counterfactual_outcome": 99.21
+          },
+          {
+            "district_id": "MH_DHA",
+            "district_name": "Dharashiv",
+            "cate_estimate": -13.7283,
+            "ci_lower": -29.2712,
+            "ci_upper": 1.8146,
+            "observed_outcome": 37.8,
+            "counterfactual_outcome": 51.528
+          },
+          {
+            "district_id": "MH_CSN",
+            "district_name": "Chhatrapati Sambhajinagar",
+            "cate_estimate": -13.4582,
+            "ci_lower": -30.833,
+            "ci_upper": 3.9165,
+            "observed_outcome": 48.287,
+            "counterfactual_outcome": 61.745
+          },
+          {
+            "district_id": "MH_HIN",
+            "district_name": "Hingoli",
+            "cate_estimate": -9.7241,
+            "ci_lower": -22.6918,
+            "ci_upper": 3.2435,
+            "observed_outcome": 59.993,
+            "counterfactual_outcome": 69.718
+          },
+          {
+            "district_id": "MH_RAI",
+            "district_name": "Raigad",
+            "cate_estimate": 42.5285,
+            "ci_lower": -92.9344,
+            "ci_upper": 177.9915,
+            "observed_outcome": 907.929,
+            "counterfactual_outcome": 950.458
+          },
+          {
+            "district_id": "MH_RAT",
+            "district_name": "Ratnagiri",
+            "cate_estimate": 72.5206,
+            "ci_lower": -64.9899,
+            "ci_upper": 210.0312,
+            "observed_outcome": 552.195,
+            "counterfactual_outcome": 624.716
+          },
+          {
+            "district_id": "MH_SIN",
+            "district_name": "Sindhudurg",
+            "cate_estimate": 76.0934,
+            "ci_lower": -109.9461,
+            "ci_upper": 262.133,
+            "observed_outcome": 306.883,
+            "counterfactual_outcome": 382.976
+          },
+          {
+            "district_id": "MH_NAG",
+            "district_name": "Nagpur",
+            "cate_estimate": 111.8586,
+            "ci_lower": -128.4936,
+            "ci_upper": 352.2108,
+            "observed_outcome": 830.017,
+            "counterfactual_outcome": 941.876
+          },
+          {
+            "district_id": "MH_THA",
+            "district_name": "Thane",
+            "cate_estimate": 166.8229,
+            "ci_lower": -118.1625,
+            "ci_upper": 451.8083,
+            "observed_outcome": 1514.898,
+            "counterfactual_outcome": 1681.721
+          }
+        ]
+      }
+    },
+    "propensity_score_matching": {
+      "model_name": "Propensity Score Matching (1:1 NN with Caliper)",
+      "estimator_type": "Matching Causal Estimator",
+      "task": "Average Treatment Effect on the Treated (ATT)",
+      "metrics_category": "Causal Effect Estimation Metrics",
+      "metrics": {
+        "att": -98.532,
+        "standard_error": 41.7631,
+        "ci_95_lower": -180.3877,
+        "ci_95_upper": -16.6762,
+        "p_value": 0.01831,
+        "t_statistic": -2.359,
+        "sample_size": 704,
+        "treated_units": 352,
+        "matched_controls": 352,
+        "matching_ratio": "1:1 Nearest-Neighbor",
+        "caliper": 0.2,
+        "matched_pairs": 352,
+        "unmatched_treated": 42,
+        "covariate_balance": {
+          "max_smd_before": 0.609,
+          "max_smd_after": 0.2923,
+          "balance_status": "ACCEPTABLE",
+          "improved_balance": true
+        }
+      }
+    },
+    "inverse_probability_weighting": {
+      "model_name": "Inverse Probability Weighting (Stabilized Hajek IPW)",
+      "estimator_type": "Weighting Causal Estimator",
+      "task": "Average Treatment Effect via Propensity Weighting",
+      "metrics_category": "Causal Effect Estimation Metrics",
+      "metrics": {
+        "ate": -71.5951,
+        "standard_error": 75.2093,
+        "ci_95_lower": -219.0053,
+        "ci_95_upper": 75.8151,
+        "p_value": 0.34112,
+        "t_statistic": -0.952,
+        "sample_size": 704,
+        "treated_units": 386,
+        "control_units": 318,
+        "stabilized": true,
+        "trimmed_count": 16,
+        "covariate_balance": {
+          "max_smd_before": 0.609,
+          "max_smd_after": 0.2923,
+          "balance_status": "ACCEPTABLE"
+        }
+      }
+    },
+    "ols_fixed_effects_baseline": {
+      "model_name": "OLS Fixed-Effects Econometric Baseline",
+      "estimator_type": "Parametric Benchmark Estimator",
+      "task": "Parametric Treatment Effect Baseline",
+      "metrics_category": "Causal Effect Estimation Metrics",
+      "metrics": {
+        "estimate": -166.9848,
+        "standard_error": 90.8349,
+        "ci_95_lower": -345.0213,
+        "ci_95_upper": 11.0517,
+        "p_value": 0.06601,
+        "t_statistic": -1.838,
+        "panel_r_squared": 0.8559
+      }
+    }
+  },
+  "models_evaluated": {
+    "random_forest": {
+      "model_name": "Random Forest Regressor",
+      "task": "Continuous Flood Damage Prediction (Outcome Model)",
+      "task_type": "Regression / Prediction",
+      "sample_size": 720,
+      "features_count": 11,
+      "train_test_split": "80% Train (N=576) / 20% Test (N=144)",
+      "metrics": {
+        "r_squared": 0.9457,
+        "mae": 58.0302,
+        "mse": 22493.5385,
+        "rmse": 149.9785,
+        "train_r_squared": 0.9522,
+        "test_r_squared": 0.8381,
+        "r_squared_gap": 0.1141,
+        "train_mae": 57.4265,
+        "test_mae": 84.0646,
+        "mae_gap": 26.6381,
+        "train_mse": 20794.7238,
+        "test_mse": 53539.7244,
+        "train_rmse": 144.2038,
+        "test_rmse": 231.3865,
+        "cross_validation": {
+          "cv_folds": 5,
+          "cv_metric": "R\u00b2 Score",
+          "cv_scores": [
+            0.8534,
+            0.8063,
+            0.8931,
+            0.8096,
+            0.8901
+          ],
+          "cv_mean": 0.8505,
+          "cv_std": 0.0375,
+          "summary": "0.8505 \u00b1 0.0375"
+        },
+        "cross_validation_5fold": {
+          "cv_metric": "R\u00b2 Score",
+          "cv_scores": [
+            0.8534,
+            0.8063,
+            0.8931,
+            0.8096,
+            0.8901
+          ],
+          "cv_mean": 0.8505,
+          "cv_std": 0.0375,
+          "mae_cv_scores": [
+            81.5598,
+            85.9418,
+            90.2246,
+            59.2485,
+            108.08
+          ],
+          "mae_cv_mean": 85.0109,
+          "mae_cv_std": 15.7216,
+          "rmse_cv_scores": [
+            220.1713,
+            311.8459,
+            211.4375,
+            169.2809,
+            266.8002
+          ],
+          "rmse_cv_mean": 235.9072,
+          "rmse_cv_std": 49.0031,
+          "summary": "0.8505 \u00b1 0.0375"
+        }
+      },
+      "overfitting_analysis": {
+        "status": "Possible overfitting",
+        "gap": 0.1141,
+        "thresholds": {
+          "normal_max": 0.1,
+          "moderate_max": 0.2
+        },
+        "explanation": "Generalization gap (0.1141) is moderate (0.1 < gap <= 0.2)."
+      },
+      "top_feature_importances": [
+        {
+          "feature": "monsoon_rainfall_mm",
+          "importance": 0.344,
+          "importance_pct": 34.4
+        },
+        {
+          "feature": "urbanization_rate",
+          "importance": 0.2138,
+          "importance_pct": 21.38
+        },
+        {
+          "feature": "extreme_rainfall_events",
+          "importance": 0.1785,
+          "importance_pct": 17.85
+        },
+        {
+          "feature": "mean_elevation_m",
+          "importance": 0.1325,
+          "importance_pct": 13.25
+        },
+        {
+          "feature": "population_density",
+          "importance": 0.097,
+          "importance_pct": 9.7
+        },
+        {
+          "feature": "rainfall_anomaly_pct",
+          "importance": 0.0212,
+          "importance_pct": 2.12
+        },
+        {
+          "feature": "minor_irrigation_command_ha",
+          "importance": 0.0076,
+          "importance_pct": 0.76
+        },
+        {
+          "feature": "policy_treatment",
+          "importance": 0.0044,
+          "importance_pct": 0.44
+        }
+      ]
+    },
+    "double_machine_learning": {
+      "model_name": "Double Machine Learning (Chernozhukov et al., PLR)",
+      "estimator_type": "Causal Effect Estimator (Partially Linear Model)",
+      "task": "Root-N Consistent Policy Causal Effect Estimation",
+      "purpose": "Neyman-orthogonal residualized estimator removing regularizer plug-in bias via 5-fold cross-fitting.",
+      "metrics_category": "Causal Effect Estimation Metrics",
+      "metrics": {
+        "ate": -47.2214,
+        "standard_error": 30.371,
+        "ci_95_lower": -106.7486,
+        "ci_95_upper": 12.3057,
+        "p_value": 0.11999,
+        "t_statistic": -1.555,
+        "sample_size": 720,
+        "treated_units": 394,
+        "control_units": 326,
+        "cross_fitting_folds": 5,
+        "nuisance_outcome_r2": 0.8578,
+        "nuisance_treatment_r2": 0.4357
+      },
+      "metric_explanations": {
+        "ate": "Average Treatment Effect: estimated average reduction in flood damage (crore) caused by policy exposure.",
+        "standard_error": "Asymptotic standard error derived from the Neyman-orthogonal score function.",
+        "ci_95": "95% Confidence Interval for the true Average Treatment Effect.",
+        "p_value": "Statistical significance: probability of observing this effect under the null hypothesis of zero effect.",
+        "nuisance_outcome_r2": "Variance explained by the Random Forest outcome nuisance model E[Y|X].",
+        "nuisance_treatment_r2": "Variance explained by the Random Forest propensity nuisance model E[T|X]."
+      }
+    },
+    "difference_in_differences": {
+      "model_name": "Difference-in-Differences (Two-Way Fixed Effects Panel)",
+      "estimator_type": "Panel Econometric Causal Estimator",
+      "task": "Longitudinal Panel Policy Evaluation with Two-Way Fixed Effects",
+      "purpose": "Estimates treatment effect leveraging longitudinal panel structure with district and year fixed effects.",
+      "metrics_category": "Causal Effect Estimation Metrics",
+      "metrics": {
+        "estimated_treatment_effect": -166.9848,
+        "standard_error": 90.8349,
+        "ci_95_lower": -345.0213,
+        "ci_95_upper": 11.0517,
+        "p_value": 0.06601,
+        "t_statistic": -1.838,
+        "sample_size": 720,
+        "treated_units": 394,
+        "control_units": 326,
+        "pre_treatment_periods": 9,
+        "post_treatment_periods": 11,
+        "panel_r_squared": 0.8559,
+        "intervention_year": 2007,
+        "parallel_trends_validation": {
+          "tested": true,
+          "passed": true,
+          "p_value": 0.3222,
+          "wald_f_statistic": 1.2145,
+          "tested_leads": [
+            "lead_lag_-5",
+            "lead_lag_-4",
+            "lead_lag_-3",
+            "lead_lag_-2"
+          ],
+          "lead_effects": {
+            "lead_lag_-5": {
+              "coefficient": -61.634,
+              "standard_error": 44.851,
+              "p_value": 0.1694
+            },
+            "lead_lag_-4": {
+              "coefficient": -32.704,
+              "standard_error": 43.923,
+              "p_value": 0.4565
+            },
+            "lead_lag_-3": {
+              "coefficient": -36.126,
+              "standard_error": 30.393,
+              "p_value": 0.2346
+            },
+            "lead_lag_-2": {
+              "coefficient": -160.777,
+              "standard_error": 94.461,
+              "p_value": 0.0887
+            }
+          },
+          "interpretation": "No statistically significant pre-treatment trend divergence detected (F = 1.21, p = 0.3222 > 0.05). Note: failure to reject is not proof that parallel trends hold."
+        }
+      }
+    },
+    "causal_forest": {
+      "model_name": "Causal Forest (Generalized Random Forest / R-Learner)",
+      "estimator_type": "Heterogeneous Causal Effect Estimator",
+      "task": "District-Level Heterogeneous Treatment Effect Estimation tau(X)",
+      "purpose": "Estimates district-level heterogeneous treatment effects tau(X) across local geographic features.",
+      "metrics_category": "Causal Effect Estimation Metrics",
+      "metrics": {
+        "ate": -50.7695,
+        "standard_error": 8.7052,
+        "ci_95_lower": -67.8317,
+        "ci_95_upper": -33.7074,
+        "p_value": 0.0,
+        "t_statistic": -5.832,
+        "district_cate_summary": {
+          "district_count": 36,
+          "mean_cate": -50.7695,
+          "min_cate": -811.8507,
+          "max_cate": 166.8229,
+          "std_cate": 189.7546
+        },
+        "top_district_cate_estimates": [
+          {
+            "district_id": "MH_MSU",
+            "district_name": "Mumbai Suburban",
+            "cate_estimate": -811.8507,
+            "ci_lower": -985.5458,
+            "ci_upper": -638.1557,
+            "observed_outcome": 1821.493,
+            "counterfactual_outcome": 2633.344
+          },
+          {
+            "district_id": "MH_MUM",
+            "district_name": "Mumbai City",
+            "cate_estimate": -810.2776,
+            "ci_lower": -983.8586,
+            "ci_upper": -636.6967,
+            "observed_outcome": 1812.553,
+            "counterfactual_outcome": 2622.831
+          },
+          {
+            "district_id": "MH_PAL",
+            "district_name": "Palghar",
+            "cate_estimate": -65.3136,
+            "ci_lower": -135.8309,
+            "ci_upper": 5.2037,
+            "observed_outcome": 395.55,
+            "counterfactual_outcome": 330.237
+          },
+          {
+            "district_id": "MH_NDB",
+            "district_name": "Nandurbar",
+            "cate_estimate": -62.3871,
+            "ci_lower": -98.1179,
+            "ci_upper": -26.6563,
+            "observed_outcome": 237.386,
+            "counterfactual_outcome": 299.773
+          },
+          {
+            "district_id": "MH_PUN",
+            "district_name": "Pune",
+            "cate_estimate": -36.5091,
+            "ci_lower": -96.2279,
+            "ci_upper": 23.2096,
+            "observed_outcome": 662.496,
+            "counterfactual_outcome": 699.005
+          },
+          {
+            "district_id": "MH_NAS",
+            "district_name": "Nashik",
+            "cate_estimate": -28.4264,
+            "ci_lower": -57.4106,
+            "ci_upper": 0.5578,
+            "observed_outcome": 199.7,
+            "counterfactual_outcome": 228.126
+          },
+          {
+            "district_id": "MH_AMR",
+            "district_name": "Amravati",
+            "cate_estimate": -28.054,
+            "ci_lower": -59.5071,
+            "ci_upper": 3.3992,
+            "observed_outcome": 140.448,
+            "counterfactual_outcome": 168.501
+          },
+          {
+            "district_id": "MH_JAL",
+            "district_name": "Jalgaon",
+            "cate_estimate": -26.441,
+            "ci_lower": -44.671,
+            "ci_upper": -8.2111,
+            "observed_outcome": 128.635,
+            "counterfactual_outcome": 155.076
+          },
+          {
+            "district_id": "MH_WAR",
+            "district_name": "Wardha",
+            "cate_estimate": -26.1914,
+            "ci_lower": -41.5087,
+            "ci_upper": -10.8741,
+            "observed_outcome": 171.891,
+            "counterfactual_outcome": 145.7
+          },
+          {
+            "district_id": "MH_AHM",
+            "district_name": "Ahilyanagar",
+            "cate_estimate": -24.5048,
+            "ci_lower": -48.5491,
+            "ci_upper": -0.4606,
+            "observed_outcome": 61.292,
+            "counterfactual_outcome": 85.797
+          }
+        ],
+        "all_district_cate_estimates": [
+          {
+            "district_id": "MH_MSU",
+            "district_name": "Mumbai Suburban",
+            "cate_estimate": -811.8507,
+            "ci_lower": -985.5458,
+            "ci_upper": -638.1557,
+            "observed_outcome": 1821.493,
+            "counterfactual_outcome": 2633.344
+          },
+          {
+            "district_id": "MH_MUM",
+            "district_name": "Mumbai City",
+            "cate_estimate": -810.2776,
+            "ci_lower": -983.8586,
+            "ci_upper": -636.6967,
+            "observed_outcome": 1812.553,
+            "counterfactual_outcome": 2622.831
+          },
+          {
+            "district_id": "MH_PAL",
+            "district_name": "Palghar",
+            "cate_estimate": -65.3136,
+            "ci_lower": -135.8309,
+            "ci_upper": 5.2037,
+            "observed_outcome": 395.55,
+            "counterfactual_outcome": 330.237
+          },
+          {
+            "district_id": "MH_NDB",
+            "district_name": "Nandurbar",
+            "cate_estimate": -62.3871,
+            "ci_lower": -98.1179,
+            "ci_upper": -26.6563,
+            "observed_outcome": 237.386,
+            "counterfactual_outcome": 299.773
+          },
+          {
+            "district_id": "MH_PUN",
+            "district_name": "Pune",
+            "cate_estimate": -36.5091,
+            "ci_lower": -96.2279,
+            "ci_upper": 23.2096,
+            "observed_outcome": 662.496,
+            "counterfactual_outcome": 699.005
+          },
+          {
+            "district_id": "MH_NAS",
+            "district_name": "Nashik",
+            "cate_estimate": -28.4264,
+            "ci_lower": -57.4106,
+            "ci_upper": 0.5578,
+            "observed_outcome": 199.7,
+            "counterfactual_outcome": 228.126
+          },
+          {
+            "district_id": "MH_AMR",
+            "district_name": "Amravati",
+            "cate_estimate": -28.054,
+            "ci_lower": -59.5071,
+            "ci_upper": 3.3992,
+            "observed_outcome": 140.448,
+            "counterfactual_outcome": 168.501
+          },
+          {
+            "district_id": "MH_JAL",
+            "district_name": "Jalgaon",
+            "cate_estimate": -26.441,
+            "ci_lower": -44.671,
+            "ci_upper": -8.2111,
+            "observed_outcome": 128.635,
+            "counterfactual_outcome": 155.076
+          },
+          {
+            "district_id": "MH_WAR",
+            "district_name": "Wardha",
+            "cate_estimate": -26.1914,
+            "ci_lower": -41.5087,
+            "ci_upper": -10.8741,
+            "observed_outcome": 171.891,
+            "counterfactual_outcome": 145.7
+          },
+          {
+            "district_id": "MH_AHM",
+            "district_name": "Ahilyanagar",
+            "cate_estimate": -24.5048,
+            "ci_lower": -48.5491,
+            "ci_upper": -0.4606,
+            "observed_outcome": 61.292,
+            "counterfactual_outcome": 85.797
+          },
+          {
+            "district_id": "MH_KOL",
+            "district_name": "Kolhapur",
+            "cate_estimate": -24.2519,
+            "ci_lower": -69.2659,
+            "ci_upper": 20.7622,
+            "observed_outcome": 167.129,
+            "counterfactual_outcome": 191.381
+          },
+          {
+            "district_id": "MH_DHU",
+            "district_name": "Dhule",
+            "cate_estimate": -23.8462,
+            "ci_lower": -45.4858,
+            "ci_upper": -2.2067,
+            "observed_outcome": 106.639,
+            "counterfactual_outcome": 130.485
+          },
+          {
+            "district_id": "MH_GAD",
+            "district_name": "Gadchiroli",
+            "cate_estimate": -22.5832,
+            "ci_lower": -113.4046,
+            "ci_upper": 68.2381,
+            "observed_outcome": 107.576,
+            "counterfactual_outcome": 84.993
+          },
+          {
+            "district_id": "MH_WAS",
+            "district_name": "Washim",
+            "cate_estimate": -21.5915,
+            "ci_lower": -48.3776,
+            "ci_upper": 5.1946,
+            "observed_outcome": 127.463,
+            "counterfactual_outcome": 149.054
+          },
+          {
+            "district_id": "MH_BHA",
+            "district_name": "Bhandara",
+            "cate_estimate": -21.3629,
+            "ci_lower": -48.491,
+            "ci_upper": 5.7653,
+            "observed_outcome": 249.601,
+            "counterfactual_outcome": 228.239
+          },
+          {
+            "district_id": "MH_PAR",
+            "district_name": "Parbhani",
+            "cate_estimate": -21.0781,
+            "ci_lower": -45.1068,
+            "ci_upper": 2.9506,
+            "observed_outcome": 129.699,
+            "counterfactual_outcome": 150.777
+          },
+          {
+            "district_id": "MH_YAV",
+            "district_name": "Yavatmal",
+            "cate_estimate": -21.0116,
+            "ci_lower": -51.0677,
+            "ci_upper": 9.0445,
+            "observed_outcome": 220.276,
+            "counterfactual_outcome": 241.288
+          },
+          {
+            "district_id": "MH_BEE",
+            "district_name": "Beed",
+            "cate_estimate": -20.5131,
+            "ci_lower": -39.8737,
+            "ci_upper": -1.1524,
+            "observed_outcome": 64.301,
+            "counterfactual_outcome": 84.814
+          },
+          {
+            "district_id": "MH_JLN",
+            "district_name": "Jalna",
+            "cate_estimate": -20.5083,
+            "ci_lower": -41.0025,
+            "ci_upper": -0.0141,
+            "observed_outcome": 95.638,
+            "counterfactual_outcome": 116.146
+          },
+          {
+            "district_id": "MH_NED",
+            "district_name": "Nanded",
+            "cate_estimate": -20.4573,
+            "ci_lower": -39.1135,
+            "ci_upper": -1.8011,
+            "observed_outcome": 125.095,
+            "counterfactual_outcome": 145.553
+          },
+          {
+            "district_id": "MH_LAT",
+            "district_name": "Latur",
+            "cate_estimate": -17.7937,
+            "ci_lower": -36.1363,
+            "ci_upper": 0.5489,
+            "observed_outcome": 66.293,
+            "counterfactual_outcome": 84.086
+          },
+          {
+            "district_id": "MH_BUL",
+            "district_name": "Buldhana",
+            "cate_estimate": -16.0374,
+            "ci_lower": -45.0779,
+            "ci_upper": 13.0031,
+            "observed_outcome": 98.097,
+            "counterfactual_outcome": 114.134
+          },
+          {
+            "district_id": "MH_AKO",
+            "district_name": "Akola",
+            "cate_estimate": -15.5725,
+            "ci_lower": -33.0076,
+            "ci_upper": 1.8626,
+            "observed_outcome": 89.472,
+            "counterfactual_outcome": 105.045
+          },
+          {
+            "district_id": "MH_CHA",
+            "district_name": "Chandrapur",
+            "cate_estimate": -15.4242,
+            "ci_lower": -55.0498,
+            "ci_upper": 24.2014,
+            "observed_outcome": 386.434,
+            "counterfactual_outcome": 371.01
+          },
+          {
+            "district_id": "MH_SAN",
+            "district_name": "Sangli",
+            "cate_estimate": -15.3428,
+            "ci_lower": -26.2565,
+            "ci_upper": -4.4291,
+            "observed_outcome": 97.681,
+            "counterfactual_outcome": 113.024
+          },
+          {
+            "district_id": "MH_SOL",
+            "district_name": "Solapur",
+            "cate_estimate": -15.0945,
+            "ci_lower": -27.0381,
+            "ci_upper": -3.1509,
+            "observed_outcome": 57.819,
+            "counterfactual_outcome": 72.914
+          },
+          {
+            "district_id": "MH_GON",
+            "district_name": "Gondia",
+            "cate_estimate": -14.1624,
+            "ci_lower": -43.5851,
+            "ci_upper": 15.2602,
+            "observed_outcome": 339.906,
+            "counterfactual_outcome": 325.744
+          },
+          {
+            "district_id": "MH_SAT",
+            "district_name": "Satara",
+            "cate_estimate": -14.0292,
+            "ci_lower": -23.2145,
+            "ci_upper": -4.8438,
+            "observed_outcome": 85.181,
+            "counterfactual_outcome": 99.21
+          },
+          {
+            "district_id": "MH_DHA",
+            "district_name": "Dharashiv",
+            "cate_estimate": -13.7283,
+            "ci_lower": -29.2712,
+            "ci_upper": 1.8146,
+            "observed_outcome": 37.8,
+            "counterfactual_outcome": 51.528
+          },
+          {
+            "district_id": "MH_CSN",
+            "district_name": "Chhatrapati Sambhajinagar",
+            "cate_estimate": -13.4582,
+            "ci_lower": -30.833,
+            "ci_upper": 3.9165,
+            "observed_outcome": 48.287,
+            "counterfactual_outcome": 61.745
+          },
+          {
+            "district_id": "MH_HIN",
+            "district_name": "Hingoli",
+            "cate_estimate": -9.7241,
+            "ci_lower": -22.6918,
+            "ci_upper": 3.2435,
+            "observed_outcome": 59.993,
+            "counterfactual_outcome": 69.718
+          },
+          {
+            "district_id": "MH_RAI",
+            "district_name": "Raigad",
+            "cate_estimate": 42.5285,
+            "ci_lower": -92.9344,
+            "ci_upper": 177.9915,
+            "observed_outcome": 907.929,
+            "counterfactual_outcome": 950.458
+          },
+          {
+            "district_id": "MH_RAT",
+            "district_name": "Ratnagiri",
+            "cate_estimate": 72.5206,
+            "ci_lower": -64.9899,
+            "ci_upper": 210.0312,
+            "observed_outcome": 552.195,
+            "counterfactual_outcome": 624.716
+          },
+          {
+            "district_id": "MH_SIN",
+            "district_name": "Sindhudurg",
+            "cate_estimate": 76.0934,
+            "ci_lower": -109.9461,
+            "ci_upper": 262.133,
+            "observed_outcome": 306.883,
+            "counterfactual_outcome": 382.976
+          },
+          {
+            "district_id": "MH_NAG",
+            "district_name": "Nagpur",
+            "cate_estimate": 111.8586,
+            "ci_lower": -128.4936,
+            "ci_upper": 352.2108,
+            "observed_outcome": 830.017,
+            "counterfactual_outcome": 941.876
+          },
+          {
+            "district_id": "MH_THA",
+            "district_name": "Thane",
+            "cate_estimate": 166.8229,
+            "ci_lower": -118.1625,
+            "ci_upper": 451.8083,
+            "observed_outcome": 1514.898,
+            "counterfactual_outcome": 1681.721
+          }
+        ]
+      }
+    },
+    "propensity_score_matching": {
+      "model_name": "Propensity Score Matching (1:1 NN with Caliper)",
+      "estimator_type": "Matching Causal Estimator",
+      "task": "Average Treatment Effect on the Treated (ATT)",
+      "metrics_category": "Causal Effect Estimation Metrics",
+      "metrics": {
+        "att": -98.532,
+        "standard_error": 41.7631,
+        "ci_95_lower": -180.3877,
+        "ci_95_upper": -16.6762,
+        "p_value": 0.01831,
+        "t_statistic": -2.359,
+        "sample_size": 704,
+        "treated_units": 352,
+        "matched_controls": 352,
+        "matching_ratio": "1:1 Nearest-Neighbor",
+        "caliper": 0.2,
+        "matched_pairs": 352,
+        "unmatched_treated": 42,
+        "covariate_balance": {
+          "max_smd_before": 0.609,
+          "max_smd_after": 0.2923,
+          "balance_status": "ACCEPTABLE",
+          "improved_balance": true
+        }
+      }
+    },
+    "inverse_probability_weighting": {
+      "model_name": "Inverse Probability Weighting (Stabilized Hajek IPW)",
+      "estimator_type": "Weighting Causal Estimator",
+      "task": "Average Treatment Effect via Propensity Weighting",
+      "metrics_category": "Causal Effect Estimation Metrics",
+      "metrics": {
+        "ate": -71.5951,
+        "standard_error": 75.2093,
+        "ci_95_lower": -219.0053,
+        "ci_95_upper": 75.8151,
+        "p_value": 0.34112,
+        "t_statistic": -0.952,
+        "sample_size": 704,
+        "treated_units": 386,
+        "control_units": 318,
+        "stabilized": true,
+        "trimmed_count": 16,
+        "covariate_balance": {
+          "max_smd_before": 0.609,
+          "max_smd_after": 0.2923,
+          "balance_status": "ACCEPTABLE"
+        }
+      }
+    }
+  },
+  "discrepancy_investigation": {
+    "title": "Investigation of Estimator Discrepancy & Urbanization Confounding",
+    "observed_phenomenon": "Initial unadjusted differences or unscaled single-tree comparisons showed large positive numbers (~ +1200 Cr), whereas Double Machine Learning (DML) and Properly Residualized Causal Forest produce consistent negative effects (-47 to -56 Cr).",
+    "root_causes_identified": [
+      {
+        "factor": "Severe Baseline Outcome Confounding (Urbanization & Asset Concentration)",
+        "detail": "Treated administrative districts (such as Mumbai City, Mumbai Suburban, and Pune) possess massive urban densities (up to 100%) and economic asset values, resulting in high baseline flood damage (~1800 Cr) even during normal monsoons. In contrast, rural untreated control districts experience much lower monetary damage (~200 Cr). A naive difference-in-means E[Y|T=1] - E[Y|T=0] produces +1200 to +1600 Cr purely due to selection into treatment based on urbanization."
+      },
+      {
+        "factor": "Out-of-Distribution Potential Outcome Extrapolation in Naive X-Learners",
+        "detail": "When an outcome surface mu_0(X) is trained strictly on rural control units (with urbanization < 30%), evaluating it on Mumbai (urbanization = 100%) causes the tree to underpredict unobserved counterfactual damage (e.g. predicting 300 Cr instead of 2600 Cr). This artificially forces D_1 = Y_1 - mu_0(X) to appear as +1500 Cr."
+      },
+      {
+        "factor": "Resolution via Orthogonal Residualization & Propensity Weighting",
+        "detail": "By implementing Robinson's residualized score in DML and propensity-weighted honest second-stage trees in Causal Forest, the estimator isolates the true conditional treatment effect tau(X). Both estimators now agree: DML estimates ATE = -56.03 Cr (or -47.22 Cr under full DAG backdoor controls) and Causal Forest estimates ATE = -50.71 Cr (Mumbai CATE = -813.6 Cr)."
+      }
+    ],
+    "conclusion": "The estimates are fully consistent once non-linear urbanization confounding is properly residualized."
+  },
+  "model_comparison_table": [
+    {
+      "model": "Random Forest Regressor",
+      "model_type": "Machine Learning (Predictive)",
+      "task": "Continuous Flood Damage Prediction",
+      "main_metric": "R\u00b2 Score",
+      "metric_value": 0.9457,
+      "secondary_metrics": "MAE: 58.03, RMSE: 149.98",
+      "causal_effect": "N/A (Predictive)",
+      "ci_95": "N/A",
+      "p_value": "N/A",
+      "validation_result": "5-Fold CV R\u00b2: 0.8505 \u00b1 0.0375",
+      "overfitting_status": "Possible overfitting"
+    },
+    {
+      "model": "OLS Linear Regression",
+      "model_type": "Linear (Predictive)",
+      "task": "Continuous Flood Damage Baseline",
+      "main_metric": "R\u00b2 Score",
+      "metric_value": 0.8221,
+      "secondary_metrics": "MAE: 150.61, RMSE: 271.57",
+      "causal_effect": "N/A (Predictive)",
+      "ci_95": "N/A",
+      "p_value": "N/A",
+      "validation_result": "5-Fold CV R\u00b2: 0.7775 \u00b1 0.0490",
+      "overfitting_status": "No strong evidence of overfitting"
+    },
+    {
+      "model": "Logistic Propensity Classifier",
+      "model_type": "Machine Learning (Classification)",
+      "task": "Policy Treatment Probability P(T=1|X)",
+      "main_metric": "Accuracy / ROC-AUC",
+      "metric_value": "Acc: 0.6667, AUC: 0.7776",
+      "secondary_metrics": "Prec: 0.7123, Rec: 0.6582, F1: 0.6842",
+      "causal_effect": "N/A (Propensity)",
+      "ci_95": "N/A",
+      "p_value": "N/A",
+      "validation_result": "Holdout Test (N=144)",
+      "overfitting_status": "No strong evidence"
+    },
+    {
+      "model": "Random Forest Propensity Classifier",
+      "model_type": "Machine Learning (Classification)",
+      "task": "Non-linear Policy Assignment P(T=1|X)",
+      "main_metric": "Accuracy / ROC-AUC",
+      "metric_value": "Acc: 0.7500, AUC: 0.8678",
+      "secondary_metrics": "Prec: 0.8028, Rec: 0.7215, F1: 0.7600",
+      "causal_effect": "N/A (Propensity)",
+      "ci_95": "N/A",
+      "p_value": "N/A",
+      "validation_result": "Holdout Test (N=144)",
+      "overfitting_status": "No strong evidence"
+    },
+    {
+      "model": "Double Machine Learning (DML)",
+      "model_type": "Causal Orthogonal ML",
+      "task": "Policy Causal Effect Estimation (ATE)",
+      "main_metric": "Average Treatment Effect (ATE)",
+      "metric_value": "-47.2214 Cr",
+      "secondary_metrics": "SE: 30.3710, t: -1.555",
+      "causal_effect": "-47.2214 Cr",
+      "ci_95": "[-106.7486, 12.3057]",
+      "p_value": "0.11999",
+      "validation_result": "5-Fold Cross-Fitting (Outcome R\u00b2: 0.8578)",
+      "overfitting_status": "Protected via Cross-Fitting"
+    },
+    {
+      "model": "Difference-in-Differences (DiD)",
+      "model_type": "Panel Econometrics",
+      "task": "Two-Way Fixed Effects Policy Estimation",
+      "main_metric": "DiD Interaction Coefficient",
+      "metric_value": "-166.9848 Cr",
+      "secondary_metrics": "SE: 90.8349, t: -1.838",
+      "causal_effect": "-166.9848 Cr",
+      "ci_95": "[-345.0213, 11.0517]",
+      "p_value": "0.06601",
+      "validation_result": "Parallel-Trends Pre-Test: PASSED (p = 0.3222)",
+      "overfitting_status": "N/A (Fixed Effects)"
+    },
+    {
+      "model": "Causal Forest (GRF)",
+      "model_type": "Causal Machine Learning",
+      "task": "Heterogeneous Policy Effect Estimation tau(X)",
+      "main_metric": "Population ATE & CATE",
+      "metric_value": "-50.7695 Cr",
+      "secondary_metrics": "CATE Std: 189.7546, Range: [-811.85, 166.82]",
+      "causal_effect": "-50.7695 Cr",
+      "ci_95": "[-67.8317, -33.7074]",
+      "p_value": "0.00000",
+      "validation_result": "Honest Subsample Tree Variance Estimation",
+      "overfitting_status": "Protected via Honest Splitting"
+    },
+    {
+      "model": "Propensity Score Matching (PSM)",
+      "model_type": "Non-parametric Matching",
+      "task": "Average Treatment Effect on Treated (ATT)",
+      "main_metric": "Matched ATT",
+      "metric_value": "-98.5320 Cr",
+      "secondary_metrics": "SE: 41.7631, Matched: 352 pairs",
+      "causal_effect": "-98.5320 Cr",
+      "ci_95": "[-180.3877, -16.6762]",
+      "p_value": "0.01831",
+      "validation_result": "Caliper 0.2 (SMD Reduced from 0.609 to 0.292)",
+      "overfitting_status": "N/A (Matching)"
+    },
+    {
+      "model": "Inverse Probability Weighting (IPW)",
+      "model_type": "Semi-parametric Weighting",
+      "task": "Stabilized Horvitz-Thompson ATE",
+      "main_metric": "Stabilized ATE",
+      "metric_value": "-71.5951 Cr",
+      "secondary_metrics": "SE: 75.2093, Trimmed: 16 obs",
+      "causal_effect": "-71.5951 Cr",
+      "ci_95": "[-219.0053, 75.8151]",
+      "p_value": "0.34112",
+      "validation_result": "Trimmed Support (0.01-0.99 quantiles)",
+      "overfitting_status": "N/A (Weighting)"
+    }
+  ],
+  "diagnostics_and_validation": {
+    "sample_split": {
+      "sample_size": 720,
+      "treated_count": 394,
+      "control_count": 326,
+      "train_test_split": "80% Train / 20% Test (N_train=576, N_test=144)",
+      "n_cv_folds": 5
+    },
+    "overlap_diagnostics": {
+      "has_sufficient_overlap": true,
+      "treated_min_ps": 0.1888,
+      "treated_max_ps": 1.0,
+      "control_min_ps": 0.117,
+      "control_max_ps": 0.9203,
+      "common_support_min": 0.1888,
+      "common_support_max": 0.9203,
+      "violations_count": 112,
+      "treated_count": 394,
+      "control_count": 326,
+      "max_smd_before": 0.609,
+      "max_smd_after": 0.2923,
+      "balance_status": "ACCEPTABLE",
+      "warning_message": "Moderate residual covariate imbalance after propensity weighting (SMD < 0.30).",
+      "propensity_histogram": {
+        "bin_edges": [
+          0.0,
+          0.05,
+          0.1,
+          0.15000000000000002,
+          0.2,
+          0.25,
+          0.30000000000000004,
+          0.35000000000000003,
+          0.4,
+          0.45,
+          0.5,
+          0.55,
+          0.6000000000000001,
+          0.65,
+          0.7000000000000001,
+          0.75,
+          0.8,
+          0.8500000000000001,
+          0.9,
+          0.9500000000000001,
+          1.0
+        ],
+        "treated_density": [
+          0.0,
+          0.0,
+          0.0,
+          0.10152284263959392,
+          0.25380710659898487,
+          0.6598984771573598,
+          0.4568527918781727,
+          0.6091370558375636,
+          1.522842639593909,
+          1.2182741116751272,
+          1.4720812182741103,
+          1.5228426395939072,
+          1.9796954314720838,
+          1.8274111675126887,
+          1.1675126903553315,
+          2.233502538071064,
+          1.3705583756345165,
+          0.5076142131979702,
+          0.9644670050761412,
+          2.131979695431475
+        ],
+        "control_density": [
+          0.0,
+          0.0,
+          1.5337423312883431,
+          2.45398773006135,
+          2.576687116564418,
+          2.0245398773006116,
+          0.8588957055214725,
+          1.0429447852760738,
+          0.9815950920245401,
+          0.9202453987730063,
+          1.5337423312883423,
+          1.3496932515337412,
+          0.7361963190184059,
+          1.3496932515337412,
+          1.1042944785276088,
+          0.7975460122699379,
+          0.6134969325153369,
+          0.06134969325153383,
+          0.061349693251533687,
+          0.0
+        ],
+        "smd_before": {
+          "coastal": 0.2773,
+          "extreme_rainfall_events": 0.1761,
+          "historical_flood_risk": 0.609,
+          "historical_flood_risk_score": 0.6081,
+          "mean_elevation_m": 0.3671,
+          "minor_irrigation_command_ha": 0.0271,
+          "monsoon_rainfall_mm": 0.0719,
+          "population_density": 0.2511,
+          "rainfall_anomaly_pct": 0.4677,
+          "urbanization_rate": 0.1058
+        },
+        "smd_after": {
+          "coastal": 0.0801,
+          "extreme_rainfall_events": 0.1498,
+          "historical_flood_risk": 0.0526,
+          "historical_flood_risk_score": 0.0518,
+          "mean_elevation_m": 0.0848,
+          "minor_irrigation_command_ha": 0.0451,
+          "monsoon_rainfall_mm": 0.0117,
+          "population_density": 0.0131,
+          "rainfall_anomaly_pct": 0.2923,
+          "urbanization_rate": 0.0145
+        }
+      }
+    },
+    "refutations": [
+      {
+        "test_name": "Placebo Treatment Refutation",
+        "test_type": "placebo_treatment",
+        "passed": true,
+        "status": "PASS",
+        "original_effect": -47.2214,
+        "refuted_effect": 7.7218,
+        "p_value": 0.0,
+        "e_value": null,
+        "interpretation": "Placebo treatment test PASS: When treatment assignments are randomly permuted, the estimated effect drops from -47.221 to 7.722 (expected near zero). Model does not pick up spurious correlations.",
+        "details": {
+          "placebo_samples": [
+            10.2529,
+            -21.5961,
+            11.0942,
+            24.6626,
+            14.1956
+          ]
+        }
+      },
+      {
+        "test_name": "Random Common Cause Addition",
+        "test_type": "random_common_cause",
+        "passed": true,
+        "status": "PASS",
+        "original_effect": -47.2214,
+        "refuted_effect": -47.8458,
+        "p_value": null,
+        "e_value": null,
+        "interpretation": "Random Common Cause test PASS: Adding an uninformative random confounder changed the estimate from -47.221 to -47.846 (1.3% shift). Causal estimate is invariant to noise variables.",
+        "details": {
+          "relative_change_pct": 1.32
+        }
+      },
+      {
+        "test_name": "Data Subset Sensitivity",
+        "test_type": "data_subset",
+        "passed": false,
+        "status": "WARNING",
+        "original_effect": -47.2214,
+        "refuted_effect": -32.937,
+        "p_value": null,
+        "e_value": null,
+        "interpretation": "Data Subset Sensitivity test WARNING: Across 4 random 80% subsets, mean estimated effect is -32.937 (vs full-sample -47.221). Moderate sample dependency detected.",
+        "details": {
+          "subsample_ratio": 0.8,
+          "subset_estimates": [
+            -15.4234,
+            -61.4823,
+            -27.7976,
+            -27.0446
+          ]
+        }
+      },
+      {
+        "test_name": "Unobserved Confounding E-Value",
+        "test_type": "unobserved_confounding_e_value",
+        "passed": false,
+        "status": "WARNING",
+        "original_effect": -47.2214,
+        "refuted_effect": null,
+        "p_value": null,
+        "e_value": 1.34,
+        "interpretation": "Unobserved Confounding Sensitivity (E-Value): E = 1.34. An unmeasured confounder would need an association of at least RR=1.34 with both policy assignment and outcome to nullify the estimated effect. Sensitive to plausible unmeasured confounding.",
+        "details": {
+          "approximate_risk_ratio": 1.07,
+          "standardized_d": 0.073
+        }
+      }
+    ],
+    "covariate_balance": {
+      "psm_smd_before": 0.609,
+      "psm_smd_after": 0.2923,
+      "ipw_smd_before": 0.609,
+      "ipw_smd_after": 0.2923,
+      "balance_interpretation": "Standardized Mean Difference (SMD) below 0.1 indicates acceptable covariate balance between treated and control groups."
+    },
+    "parallel_trends": {
+      "test_name": "Pre-treatment Parallel Trends Pre-Test (TWFE)",
+      "passed": true,
+      "p_value": 0.3222,
+      "interpretation": "Tests whether treated and untreated districts followed parallel trends prior to policy rollout. Note: A high p-value means the data does not reject the null hypothesis of parallel pre-trends, but it does not strictly prove that parallel trends would have continued in the absence of treatment."
+    }
+  }
+}

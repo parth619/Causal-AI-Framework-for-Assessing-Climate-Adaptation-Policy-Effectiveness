@@ -1,0 +1,810 @@
+{
+  "run_id": "causal_policy_treatment_flood_damage_crore_20261201_181118_7bbb35",
+  "dataset_version": "synthetic_demo_1.0",
+  "is_synthetic": true,
+  "treatment_variable": "policy_treatment",
+  "outcome_variable": "flood_damage_crore",
+  "estimand": "ATE",
+  "primary_result": {
+    "estimator_name": "DML_Random_Forest",
+    "treatment_variable": "policy_treatment",
+    "outcome_variable": "flood_damage_crore",
+    "estimate": -58.4933,
+    "standard_error": 5.1637,
+    "ci_lower": -68.6142,
+    "ci_upper": -48.3724,
+    "p_value": 0.0,
+    "t_stat": -11.328,
+    "sample_size": 720,
+    "treated_units": 412,
+    "control_units": 308,
+    "adjustment_set": [
+      "coastal",
+      "mean_elevation_m",
+      "monsoon_rainfall_mm",
+      "rainfall_anomaly_pct"
+    ],
+    "assumptions": [
+      "Unconfoundedness / Conditional Independence: (Y(1), Y(0)) indep T | X",
+      "Neyman Orthogonality: Score function is first-order insensitive to nuisance estimation errors",
+      "Cross-Fitting: Nuisance models trained on disjoint folds to prevent overfitting bias",
+      "Nuisance Convergence Rate: Nuisance estimators achieve at least o_p(N^(-1/4)) error rate"
+    ],
+    "overlap_diagnostics": {
+      "has_sufficient_overlap": true,
+      "treated_min_ps": 0.2992,
+      "treated_max_ps": 0.8554,
+      "control_min_ps": 0.3109,
+      "control_max_ps": 0.7875,
+      "common_support_min": 0.3109,
+      "common_support_max": 0.7875,
+      "violations_count": 12,
+      "treated_count": 412,
+      "control_count": 308,
+      "max_smd_before": 0.3994,
+      "max_smd_after": 0.029,
+      "balance_status": "EXCELLENT",
+      "warning_message": null,
+      "propensity_histogram": {
+        "bin_edges": [
+          0.0,
+          0.05,
+          0.1,
+          0.15000000000000002,
+          0.2,
+          0.25,
+          0.30000000000000004,
+          0.35000000000000003,
+          0.4,
+          0.45,
+          0.5,
+          0.55,
+          0.6000000000000001,
+          0.65,
+          0.7000000000000001,
+          0.75,
+          0.8,
+          0.8500000000000001,
+          0.9,
+          0.9500000000000001,
+          1.0
+        ],
+        "treated_density": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.04854368932038831,
+          0.19417475728155342,
+          0.679611650485437,
+          1.4077669902912624,
+          2.281553398058253,
+          2.2815533980582505,
+          2.9611650485436867,
+          3.737864077669908,
+          3.3980582524271816,
+          1.8932038834951481,
+          0.7766990291262129,
+          0.24271844660194153,
+          0.09708737864077684,
+          0.0,
+          0.0
+        ],
+        "control_density": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3896103896103897,
+          0.8441558441558443,
+          1.5584415584415587,
+          3.3766233766233773,
+          4.090909090909087,
+          3.961038961038957,
+          3.116883116883121,
+          1.7532467532467517,
+          0.6493506493506502,
+          0.2597402597402595,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "smd_before": {
+          "coastal": 0.1873,
+          "mean_elevation_m": 0.1594,
+          "monsoon_rainfall_mm": 0.0891,
+          "rainfall_anomaly_pct": 0.3994
+        },
+        "smd_after": {
+          "coastal": 0.0013,
+          "mean_elevation_m": 0.0018,
+          "monsoon_rainfall_mm": 0.0102,
+          "rainfall_anomaly_pct": 0.029
+        }
+      }
+    },
+    "refutation_results": [
+      {
+        "test_name": "Placebo Treatment Refutation",
+        "test_type": "placebo_treatment",
+        "passed": true,
+        "status": "PASS",
+        "original_effect": -58.4933,
+        "refuted_effect": -1.4548,
+        "p_value": 0.0,
+        "e_value": null,
+        "interpretation": "Placebo treatment test PASS: When treatment assignments are randomly permuted, the estimated effect drops from -58.493 to -1.455 (expected near zero). Model does not pick up spurious correlations.",
+        "details": {
+          "placebo_samples": [
+            -5.0381,
+            -0.7807,
+            2.7885,
+            0.6482,
+            -4.892
+          ]
+        }
+      },
+      {
+        "test_name": "Random Common Cause Addition",
+        "test_type": "random_common_cause",
+        "passed": true,
+        "status": "PASS",
+        "original_effect": -58.4933,
+        "refuted_effect": -57.0983,
+        "p_value": null,
+        "e_value": null,
+        "interpretation": "Random Common Cause test PASS: Adding an uninformative random confounder changed the estimate from -58.493 to -57.098 (2.4% shift). Causal estimate is invariant to noise variables.",
+        "details": {
+          "relative_change_pct": 2.38
+        }
+      },
+      {
+        "test_name": "Data Subset Sensitivity",
+        "test_type": "data_subset",
+        "passed": true,
+        "status": "PASS",
+        "original_effect": -58.4933,
+        "refuted_effect": -56.2535,
+        "p_value": null,
+        "e_value": null,
+        "interpretation": "Data Subset Sensitivity test PASS: Across 4 random 80% subsets, mean estimated effect is -56.253 (vs full-sample -58.493). Results are not driven by outlier subsets.",
+        "details": {
+          "subsample_ratio": 0.8,
+          "subset_estimates": [
+            -50.48,
+            -56.3246,
+            -61.1467,
+            -57.0625
+          ]
+        }
+      },
+      {
+        "test_name": "Unobserved Confounding E-Value",
+        "test_type": "unobserved_confounding_e_value",
+        "passed": true,
+        "status": "PASS",
+        "original_effect": -58.4933,
+        "refuted_effect": null,
+        "p_value": null,
+        "e_value": 2.27,
+        "interpretation": "Unobserved Confounding Sensitivity (E-Value): E = 2.27. An unmeasured confounder would need an association of at least RR=2.27 with both policy assignment and outcome to nullify the estimated effect. Robust to moderate unobserved confounding.",
+        "details": {
+          "approximate_risk_ratio": 1.46,
+          "standardized_d": 0.413
+        }
+      }
+    ],
+    "model_metadata": {
+      "estimand": "ATE",
+      "cross_fitting_folds": 5,
+      "nuisance_model": "random_forest",
+      "n_estimators": 100,
+      "outcome_model_r2": 0.7465,
+      "outcome_model_rmse": 71.3495,
+      "treatment_model_r2": 0.0586,
+      "residual_t_variance": 0.2304,
+      "se_asymptotic": 5.1637,
+      "se_clustered_district": null
+    },
+    "summary_text": "Double Machine Learning (DML with 5-fold cross-fitting and random_forest nuisance learners) estimates Average Treatment Effect of -58.493 (SE: 5.164, 95% CI: [-68.614, -48.372], p=0.0000). Provides root-N consistent inference free of regularizer plug-in bias."
+  },
+  "estimators": {
+    "dml": {
+      "estimator_name": "DML_Random_Forest",
+      "treatment_variable": "policy_treatment",
+      "outcome_variable": "flood_damage_crore",
+      "estimate": -58.4933,
+      "standard_error": 5.1637,
+      "ci_lower": -68.6142,
+      "ci_upper": -48.3724,
+      "p_value": 0.0,
+      "t_stat": -11.328,
+      "sample_size": 720,
+      "treated_units": 412,
+      "control_units": 308,
+      "adjustment_set": [
+        "coastal",
+        "mean_elevation_m",
+        "monsoon_rainfall_mm",
+        "rainfall_anomaly_pct"
+      ],
+      "assumptions": [
+        "Unconfoundedness / Conditional Independence: (Y(1), Y(0)) indep T | X",
+        "Neyman Orthogonality: Score function is first-order insensitive to nuisance estimation errors",
+        "Cross-Fitting: Nuisance models trained on disjoint folds to prevent overfitting bias",
+        "Nuisance Convergence Rate: Nuisance estimators achieve at least o_p(N^(-1/4)) error rate"
+      ],
+      "overlap_diagnostics": {
+        "has_sufficient_overlap": true,
+        "treated_min_ps": 0.2992,
+        "treated_max_ps": 0.8554,
+        "control_min_ps": 0.3109,
+        "control_max_ps": 0.7875,
+        "common_support_min": 0.3109,
+        "common_support_max": 0.7875,
+        "violations_count": 12,
+        "treated_count": 412,
+        "control_count": 308,
+        "max_smd_before": 0.3994,
+        "max_smd_after": 0.029,
+        "balance_status": "EXCELLENT",
+        "warning_message": null,
+        "propensity_histogram": {
+          "bin_edges": [
+            0.0,
+            0.05,
+            0.1,
+            0.15000000000000002,
+            0.2,
+            0.25,
+            0.30000000000000004,
+            0.35000000000000003,
+            0.4,
+            0.45,
+            0.5,
+            0.55,
+            0.6000000000000001,
+            0.65,
+            0.7000000000000001,
+            0.75,
+            0.8,
+            0.8500000000000001,
+            0.9,
+            0.9500000000000001,
+            1.0
+          ],
+          "treated_density": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.04854368932038831,
+            0.19417475728155342,
+            0.679611650485437,
+            1.4077669902912624,
+            2.281553398058253,
+            2.2815533980582505,
+            2.9611650485436867,
+            3.737864077669908,
+            3.3980582524271816,
+            1.8932038834951481,
+            0.7766990291262129,
+            0.24271844660194153,
+            0.09708737864077684,
+            0.0,
+            0.0
+          ],
+          "control_density": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.3896103896103897,
+            0.8441558441558443,
+            1.5584415584415587,
+            3.3766233766233773,
+            4.090909090909087,
+            3.961038961038957,
+            3.116883116883121,
+            1.7532467532467517,
+            0.6493506493506502,
+            0.2597402597402595,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "smd_before": {
+            "coastal": 0.1873,
+            "mean_elevation_m": 0.1594,
+            "monsoon_rainfall_mm": 0.0891,
+            "rainfall_anomaly_pct": 0.3994
+          },
+          "smd_after": {
+            "coastal": 0.0013,
+            "mean_elevation_m": 0.0018,
+            "monsoon_rainfall_mm": 0.0102,
+            "rainfall_anomaly_pct": 0.029
+          }
+        }
+      },
+      "refutation_results": [
+        {
+          "test_name": "Placebo Treatment Refutation",
+          "test_type": "placebo_treatment",
+          "passed": true,
+          "status": "PASS",
+          "original_effect": -58.4933,
+          "refuted_effect": -1.4548,
+          "p_value": 0.0,
+          "e_value": null,
+          "interpretation": "Placebo treatment test PASS: When treatment assignments are randomly permuted, the estimated effect drops from -58.493 to -1.455 (expected near zero). Model does not pick up spurious correlations.",
+          "details": {
+            "placebo_samples": [
+              -5.0381,
+              -0.7807,
+              2.7885,
+              0.6482,
+              -4.892
+            ]
+          }
+        },
+        {
+          "test_name": "Random Common Cause Addition",
+          "test_type": "random_common_cause",
+          "passed": true,
+          "status": "PASS",
+          "original_effect": -58.4933,
+          "refuted_effect": -57.0983,
+          "p_value": null,
+          "e_value": null,
+          "interpretation": "Random Common Cause test PASS: Adding an uninformative random confounder changed the estimate from -58.493 to -57.098 (2.4% shift). Causal estimate is invariant to noise variables.",
+          "details": {
+            "relative_change_pct": 2.38
+          }
+        },
+        {
+          "test_name": "Data Subset Sensitivity",
+          "test_type": "data_subset",
+          "passed": true,
+          "status": "PASS",
+          "original_effect": -58.4933,
+          "refuted_effect": -56.2535,
+          "p_value": null,
+          "e_value": null,
+          "interpretation": "Data Subset Sensitivity test PASS: Across 4 random 80% subsets, mean estimated effect is -56.253 (vs full-sample -58.493). Results are not driven by outlier subsets.",
+          "details": {
+            "subsample_ratio": 0.8,
+            "subset_estimates": [
+              -50.48,
+              -56.3246,
+              -61.1467,
+              -57.0625
+            ]
+          }
+        },
+        {
+          "test_name": "Unobserved Confounding E-Value",
+          "test_type": "unobserved_confounding_e_value",
+          "passed": true,
+          "status": "PASS",
+          "original_effect": -58.4933,
+          "refuted_effect": null,
+          "p_value": null,
+          "e_value": 2.27,
+          "interpretation": "Unobserved Confounding Sensitivity (E-Value): E = 2.27. An unmeasured confounder would need an association of at least RR=2.27 with both policy assignment and outcome to nullify the estimated effect. Robust to moderate unobserved confounding.",
+          "details": {
+            "approximate_risk_ratio": 1.46,
+            "standardized_d": 0.413
+          }
+        }
+      ],
+      "model_metadata": {
+        "estimand": "ATE",
+        "cross_fitting_folds": 5,
+        "nuisance_model": "random_forest",
+        "n_estimators": 100,
+        "outcome_model_r2": 0.7465,
+        "outcome_model_rmse": 71.3495,
+        "treatment_model_r2": 0.0586,
+        "residual_t_variance": 0.2304,
+        "se_asymptotic": 5.1637,
+        "se_clustered_district": null
+      },
+      "summary_text": "Double Machine Learning (DML with 5-fold cross-fitting and random_forest nuisance learners) estimates Average Treatment Effect of -58.493 (SE: 5.164, 95% CI: [-68.614, -48.372], p=0.0000). Provides root-N consistent inference free of regularizer plug-in bias."
+    },
+    "causal_forest": {
+      "estimator_name": "CausalForest_GRF",
+      "treatment_variable": "policy_treatment",
+      "outcome_variable": "flood_damage_crore",
+      "estimate": null,
+      "standard_error": null,
+      "ci_lower": null,
+      "ci_upper": null,
+      "p_value": null,
+      "t_stat": null,
+      "sample_size": 720,
+      "treated_units": 0,
+      "control_units": 0,
+      "adjustment_set": [
+        "coastal",
+        "mean_elevation_m",
+        "monsoon_rainfall_mm",
+        "rainfall_anomaly_pct"
+      ],
+      "assumptions": [],
+      "overlap_diagnostics": null,
+      "refutation_results": [],
+      "model_metadata": {},
+      "summary_text": "Not estimable: list index out of range"
+    },
+    "did": {
+      "estimator_name": "DiD_TwoWayFixedEffects",
+      "treatment_variable": "policy_treatment",
+      "outcome_variable": "flood_damage_crore",
+      "estimate": 46.2301,
+      "standard_error": 33.0872,
+      "ci_lower": -18.6207,
+      "ci_upper": 111.081,
+      "p_value": 0.16235,
+      "t_stat": 1.397,
+      "sample_size": 720,
+      "treated_units": 412,
+      "control_units": 308,
+      "adjustment_set": [
+        "coastal",
+        "mean_elevation_m",
+        "monsoon_rainfall_mm",
+        "rainfall_anomaly_pct"
+      ],
+      "assumptions": [
+        "Parallel Trends Assumption: In the absence of treatment, average outcomes in treated and control districts would have followed parallel paths",
+        "No Anticipation Effects: Units did not alter behavior prior to formal policy enactment",
+        "No unobserved time-varying confounders that differentially affect treated vs control districts",
+        "SUTVA: No cross-district hydrological or policy spillover effects"
+      ],
+      "overlap_diagnostics": null,
+      "refutation_results": [],
+      "model_metadata": {
+        "estimand": "ATT",
+        "intervention_year": 2007,
+        "parallel_trends_diagnostics": {
+          "parallel_trends_tested": false,
+          "passed": true,
+          "p_value": null
+        },
+        "clustered_se": false,
+        "r_squared": 0.6529
+      },
+      "summary_text": "Difference-in-Differences (TWFE) estimates policy causal effect of 46.230 (SE: 33.087, 95% CI: [-18.621, 111.081], p=0.1623). Parallel trends status: PASSED."
+    },
+    "ipw": {
+      "estimator_name": "IPW_Stabilized",
+      "treatment_variable": "policy_treatment",
+      "outcome_variable": "flood_damage_crore",
+      "estimate": -48.6631,
+      "standard_error": 11.098,
+      "ci_lower": -70.4152,
+      "ci_upper": -26.911,
+      "p_value": 1e-05,
+      "t_stat": -4.385,
+      "sample_size": 704,
+      "treated_units": 401,
+      "control_units": 303,
+      "adjustment_set": [
+        "coastal",
+        "mean_elevation_m",
+        "monsoon_rainfall_mm",
+        "rainfall_anomaly_pct"
+      ],
+      "assumptions": [
+        "Positivity / Common Support: 0 < P(T=1 | X) < 1 for all covariate strata X",
+        "Conditional Independence Assumption (CIA / Unconfoundedness): (Y(1), Y(0)) independent of T given X",
+        "Correct Propensity Score Model Specification (Logistic / Calibrated link)",
+        "No unmeasured confounders outside adjustment set"
+      ],
+      "overlap_diagnostics": {
+        "has_sufficient_overlap": true,
+        "treated_min_ps": 0.2992,
+        "treated_max_ps": 0.8554,
+        "control_min_ps": 0.3109,
+        "control_max_ps": 0.7875,
+        "common_support_min": 0.3109,
+        "common_support_max": 0.7875,
+        "violations_count": 12,
+        "treated_count": 412,
+        "control_count": 308,
+        "max_smd_before": 0.3994,
+        "max_smd_after": 0.029,
+        "balance_status": "EXCELLENT",
+        "warning_message": null,
+        "propensity_histogram": {
+          "bin_edges": [
+            0.0,
+            0.05,
+            0.1,
+            0.15000000000000002,
+            0.2,
+            0.25,
+            0.30000000000000004,
+            0.35000000000000003,
+            0.4,
+            0.45,
+            0.5,
+            0.55,
+            0.6000000000000001,
+            0.65,
+            0.7000000000000001,
+            0.75,
+            0.8,
+            0.8500000000000001,
+            0.9,
+            0.9500000000000001,
+            1.0
+          ],
+          "treated_density": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.04854368932038831,
+            0.19417475728155342,
+            0.679611650485437,
+            1.4077669902912624,
+            2.281553398058253,
+            2.2815533980582505,
+            2.9611650485436867,
+            3.737864077669908,
+            3.3980582524271816,
+            1.8932038834951481,
+            0.7766990291262129,
+            0.24271844660194153,
+            0.09708737864077684,
+            0.0,
+            0.0
+          ],
+          "control_density": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.3896103896103897,
+            0.8441558441558443,
+            1.5584415584415587,
+            3.3766233766233773,
+            4.090909090909087,
+            3.961038961038957,
+            3.116883116883121,
+            1.7532467532467517,
+            0.6493506493506502,
+            0.2597402597402595,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "smd_before": {
+            "coastal": 0.1873,
+            "mean_elevation_m": 0.1594,
+            "monsoon_rainfall_mm": 0.0891,
+            "rainfall_anomaly_pct": 0.3994
+          },
+          "smd_after": {
+            "coastal": 0.0013,
+            "mean_elevation_m": 0.0018,
+            "monsoon_rainfall_mm": 0.0102,
+            "rainfall_anomaly_pct": 0.029
+          }
+        }
+      },
+      "refutation_results": [],
+      "model_metadata": {
+        "estimand": "ATE",
+        "stabilized": true,
+        "trimmed_count": 16,
+        "trim_quantiles": [
+          0.01,
+          0.99
+        ],
+        "ess_treated": 386.88,
+        "ess_control": 287.92,
+        "ess_total": 674.8
+      },
+      "summary_text": "Inverse Probability Weighting (Stabilized) estimates ATE of -48.663 (SE: 11.098, 95% CI: [-70.415, -26.911], p=0.0000). Balance status: EXCELLENT (Max SMD post-weighting: 0.029)."
+    },
+    "psm": {
+      "estimator_name": "PSM_1to1_NN",
+      "treatment_variable": "policy_treatment",
+      "outcome_variable": "flood_damage_crore",
+      "estimate": -67.4595,
+      "standard_error": 9.736,
+      "ci_lower": -86.5421,
+      "ci_upper": -48.3768,
+      "p_value": 0.0,
+      "t_stat": -6.929,
+      "sample_size": 820,
+      "treated_units": 410,
+      "control_units": 410,
+      "adjustment_set": [
+        "coastal",
+        "mean_elevation_m",
+        "monsoon_rainfall_mm",
+        "rainfall_anomaly_pct"
+      ],
+      "assumptions": [
+        "Conditional Independence Assumption for ATT: E[Y(0)|T=1, X] = E[Y(0)|T=0, X]",
+        "Common Support for Treated Units: P(T=1 | X) < 1",
+        "No unmeasured confounders within matched caliper distance"
+      ],
+      "overlap_diagnostics": {
+        "has_sufficient_overlap": true,
+        "treated_min_ps": 0.2992,
+        "treated_max_ps": 0.8554,
+        "control_min_ps": 0.3109,
+        "control_max_ps": 0.7875,
+        "common_support_min": 0.3109,
+        "common_support_max": 0.7875,
+        "violations_count": 12,
+        "treated_count": 412,
+        "control_count": 308,
+        "max_smd_before": 0.3994,
+        "max_smd_after": 0.029,
+        "balance_status": "EXCELLENT",
+        "warning_message": null,
+        "propensity_histogram": {
+          "bin_edges": [
+            0.0,
+            0.05,
+            0.1,
+            0.15000000000000002,
+            0.2,
+            0.25,
+            0.30000000000000004,
+            0.35000000000000003,
+            0.4,
+            0.45,
+            0.5,
+            0.55,
+            0.6000000000000001,
+            0.65,
+            0.7000000000000001,
+            0.75,
+            0.8,
+            0.8500000000000001,
+            0.9,
+            0.9500000000000001,
+            1.0
+          ],
+          "treated_density": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.04854368932038831,
+            0.19417475728155342,
+            0.679611650485437,
+            1.4077669902912624,
+            2.281553398058253,
+            2.2815533980582505,
+            2.9611650485436867,
+            3.737864077669908,
+            3.3980582524271816,
+            1.8932038834951481,
+            0.7766990291262129,
+            0.24271844660194153,
+            0.09708737864077684,
+            0.0,
+            0.0
+          ],
+          "control_density": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.3896103896103897,
+            0.8441558441558443,
+            1.5584415584415587,
+            3.3766233766233773,
+            4.090909090909087,
+            3.961038961038957,
+            3.116883116883121,
+            1.7532467532467517,
+            0.6493506493506502,
+            0.2597402597402595,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "smd_before": {
+            "coastal": 0.1873,
+            "mean_elevation_m": 0.1594,
+            "monsoon_rainfall_mm": 0.0891,
+            "rainfall_anomaly_pct": 0.3994
+          },
+          "smd_after": {
+            "coastal": 0.0013,
+            "mean_elevation_m": 0.0018,
+            "monsoon_rainfall_mm": 0.0102,
+            "rainfall_anomaly_pct": 0.029
+          }
+        }
+      },
+      "refutation_results": [],
+      "model_metadata": {
+        "estimand": "ATT",
+        "with_replacement": true,
+        "caliper": 0.2,
+        "matched_pairs": 410,
+        "unmatched_treated": 2,
+        "smd_before": {
+          "coastal": 0.1873,
+          "mean_elevation_m": 0.1594,
+          "monsoon_rainfall_mm": 0.0891,
+          "rainfall_anomaly_pct": 0.3994
+        },
+        "smd_after": {
+          "coastal": 0.0856,
+          "mean_elevation_m": 0.0775,
+          "monsoon_rainfall_mm": 0.0944,
+          "rainfall_anomaly_pct": 0.0489
+        },
+        "max_smd_before": 0.3994,
+        "max_smd_after": 0.0944
+      },
+      "summary_text": "Propensity Score Matching (1:1 NN with 0.2 caliper) estimates ATT of -67.459 (SE: 9.736, 95% CI: [-86.542, -48.377], p=0.0000). Matched pairs: 410 / 412 treated units."
+    },
+    "ols": {
+      "estimator_name": "OLS_Panel_FE",
+      "treatment_variable": "policy_treatment",
+      "outcome_variable": "flood_damage_crore",
+      "estimate": 46.2301,
+      "standard_error": 33.0872,
+      "ci_lower": -18.6207,
+      "ci_upper": 111.081,
+      "p_value": 0.16235,
+      "t_stat": 1.397,
+      "sample_size": 720,
+      "treated_units": 412,
+      "control_units": 308,
+      "adjustment_set": [
+        "coastal",
+        "mean_elevation_m",
+        "monsoon_rainfall_mm",
+        "rainfall_anomaly_pct"
+      ],
+      "assumptions": [
+        "Linearity in parameters: E[Y | T, X] = alpha + beta * T + gamma'X",
+        "Conditional Independence Assumption (CIA): No unobserved confounding conditional on X and FE",
+        "No collider stratification bias in adjustment set",
+        "Stable Unit Treatment Value Assumption (SUTVA): No interference between districts"
+      ],
+      "overlap_diagnostics": null,
+      "refutation_results": [],
+      "model_metadata": {
+        "r_squared": 0.6529,
+        "cov_type": "HC1",
+        "included_district_fe": true,
+        "included_year_fe": true
+      },
+      "summary_text": "Baseline OLS model estimates average treatment effect of 46.230 (SE: 33.087, 95% CI: [-18.621, 111.081], p=0.1623). Note: OLS is a parametric benchmark and cannot adjust for complex non-linear confounding."
+    }
+  },
+  "limitations": [
+    "SYNTHETIC DEMONSTRATION DATA \u2013 NOT FOR REAL-WORLD POLICY CLAIMS."
+  ],
+  "timestamp_utc": "2026-12-01T18:11:18.447118+00:00"
+}

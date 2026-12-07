@@ -1,0 +1,30 @@
+{
+  "cv_strategy": "5-Fold GroupKFold by District (canon)",
+  "target": "flood_days",
+  "models": {
+    "RandomForest": {
+      "R2": 0.1337,
+      "RMSE": 7.7
+    },
+    "GradientBoosting": {
+      "R2": -0.1201,
+      "RMSE": 8.76
+    },
+    "RidgeOLS": {
+      "R2": 0.107,
+      "RMSE": 7.82
+    }
+  },
+  "feature_importance_non_causal": {
+    "pop_2011": 0.02,
+    "heavy_rain_days": 0.0467,
+    "Corrected_Percent_Flooded_Area": 0.053,
+    "DFSI": 0.061,
+    "max_24h_rain_mm": 0.0641,
+    "literacy_rate": 0.0751,
+    "annual_rain_mm": 0.1097,
+    "mean_discharge_m3s": 0.1157,
+    "gw_m": 0.135,
+    "lag_flood_days": 0.3196
+  }
+}

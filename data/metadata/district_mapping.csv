@@ -1,0 +1,59 @@
+source_name,canonical_district_name,district_id,lgd_code,notes
+Mumbai City,Mumbai City,MH_MUM,485,Canonical name
+Mumbai Suburban,Mumbai Suburban,MH_MSU,486,Canonical name
+Thane,Thane,MH_THA,497,Canonical name
+Palghar,Palghar,MH_PAL,664,Canonical name
+Raigad,Raigad,MH_RAI,490,Canonical name
+Ratnagiri,Ratnagiri,MH_RAT,491,Canonical name
+Sindhudurg,Sindhudurg,MH_SIN,494,Canonical name
+Pune,Pune,MH_PUN,489,Canonical name
+Satara,Satara,MH_SAT,493,Canonical name
+Sangli,Sangli,MH_SAN,492,Canonical name
+Kolhapur,Kolhapur,MH_KOL,483,Canonical name
+Solapur,Solapur,MH_SOL,496,Canonical name
+Nashik,Nashik,MH_NAS,487,Canonical name
+Dhule,Dhule,MH_DHU,479,Canonical name
+Nandurbar,Nandurbar,MH_NDB,488,Canonical name
+Jalgaon,Jalgaon,MH_JAL,481,Canonical name
+Ahilyanagar,Ahilyanagar,MH_AHM,475,Canonical name
+Chhatrapati Sambhajinagar,Chhatrapati Sambhajinagar,MH_CSN,476,Canonical name
+Jalna,Jalna,MH_JLN,482,Canonical name
+Parbhani,Parbhani,MH_PAR,489,Canonical name
+Hingoli,Hingoli,MH_HIN,480,Canonical name
+Nanded,Nanded,MH_NED,486,Canonical name
+Beed,Beed,MH_BEE,477,Canonical name
+Latur,Latur,MH_LAT,484,Canonical name
+Dharashiv,Dharashiv,MH_DHA,490,Canonical name
+Amravati,Amravati,MH_AMR,474,Canonical name
+Akola,Akola,MH_AKO,473,Canonical name
+Washim,Washim,MH_WAS,498,Canonical name
+Buldhana,Buldhana,MH_BUL,478,Canonical name
+Yavatmal,Yavatmal,MH_YAV,499,Canonical name
+Nagpur,Nagpur,MH_NAG,485,Canonical name
+Wardha,Wardha,MH_WAR,500,Canonical name
+Bhandara,Bhandara,MH_BHA,476,Canonical name
+Gondia,Gondia,MH_GON,479,Canonical name
+Chandrapur,Chandrapur,MH_CHA,477,Canonical name
+Gadchiroli,Gadchiroli,MH_GAD,478,Canonical name
+Ahmadnagar,Ahilyanagar,MH_AHM,475,Variant 'Ahmadnagar' mapped to canonical 'Ahilyanagar'
+AHMADNAGAR,Ahilyanagar,MH_AHM,475,Variant 'AHMADNAGAR' mapped to canonical 'Ahilyanagar'
+Ahmednagar,Ahilyanagar,MH_AHM,475,Variant 'Ahmednagar' mapped to canonical 'Ahilyanagar'
+AHMEDNAGAR,Ahilyanagar,MH_AHM,475,Variant 'AHMEDNAGAR' mapped to canonical 'Ahilyanagar'
+Aurangabad,Chhatrapati Sambhajinagar,MH_CSN,476,Variant 'Aurangabad' mapped to canonical 'Chhatrapati Sambhajinagar'
+AURANGABAD,Chhatrapati Sambhajinagar,MH_CSN,476,Variant 'AURANGABAD' mapped to canonical 'Chhatrapati Sambhajinagar'
+Osmanabad,Dharashiv,MH_DHA,490,Variant 'Osmanabad' mapped to canonical 'Dharashiv'
+OSMANABAD,Dharashiv,MH_DHA,490,Variant 'OSMANABAD' mapped to canonical 'Dharashiv'
+Buldana,Buldhana,MH_BUL,478,Variant 'Buldana' mapped to canonical 'Buldhana'
+BULDANA,Buldhana,MH_BUL,478,Variant 'BULDANA' mapped to canonical 'Buldhana'
+Gondiya,Gondia,MH_GON,479,Variant 'Gondiya' mapped to canonical 'Gondia'
+GONDIYA,Gondia,MH_GON,479,Variant 'GONDIYA' mapped to canonical 'Gondia'
+Raigarh,Raigad,MH_RAI,490,Variant 'Raigarh' mapped to canonical 'Raigad'
+RAIGARH,Raigad,MH_RAI,490,Variant 'RAIGARH' mapped to canonical 'Raigad'
+Sindudurg,Sindhudurg,MH_SIN,494,Variant 'Sindudurg' mapped to canonical 'Sindhudurg'
+SINDUDURG,Sindhudurg,MH_SIN,494,Variant 'SINDUDURG' mapped to canonical 'Sindhudurg'
+Bid,Beed,MH_BEE,477,Variant 'Bid' mapped to canonical 'Beed'
+BID,Beed,MH_BEE,477,Variant 'BID' mapped to canonical 'Beed'
+Mumbai,Mumbai City,MH_MUM,485,Variant 'Mumbai' mapped to canonical 'Mumbai City'
+MUMBAI,Mumbai City,MH_MUM,485,Variant 'MUMBAI' mapped to canonical 'Mumbai City'
+Greater Mumbai,Mumbai City,MH_MUM,485,Variant 'Greater Mumbai' mapped to canonical 'Mumbai City'
+Mumbai Suburb,Mumbai Suburban,MH_MSU,486,Variant 'Mumbai Suburb' mapped to canonical 'Mumbai Suburban'

@@ -1,0 +1,23 @@
+field,description,type,use_in_CAFE_MH
+district,District identifier,categorical,Treatment unit; join key with existing district panel
+year,Calendar year,integer,Panel time variable
+policy_treatment,Any relevant adaptation intervention active,0/1,Primary binary treatment candidate
+policy_intensity,Synthetic standardized policy intensity,0-1,Alternative continuous treatment candidate
+total_policy_spend_crore,Synthetic district-year adaptation spending,₹ crore,Treatment intensity; NOT historical expenditure
+cumulative_policy_exposure_index,Synthetic accumulated policy exposure,numeric,Lagged/sustained treatment proxy
+annual_rainfall_mm,Annual rainfall,mm,Climate confounder
+monsoon_rainfall_mm,Monsoon rainfall,mm,Climate confounder
+rainfall_anomaly_pct,Departure from district baseline,%,Climate confounder
+extreme_rainfall_days,Days above extreme threshold,days,Weather shock
+very_extreme_rainfall_days,Days above very-extreme threshold,days,Weather shock
+max_24h_rainfall_mm,Maximum 24-hour rainfall,mm,Weather shock
+river_stage_index,Synthetic normalized river-stage indicator,index,Hydrological covariate
+river_exposure_index,Geographic river exposure,0-1,Baseline confounder
+water_stress_index,Water-stress vulnerability profile,0-1,Baseline confounder
+flood_vulnerability_index,Flood vulnerability profile,0-1,Baseline confounder
+flood_events,Flood-event count,count,Outcome-side indicator
+affected_area_pct,Estimated area affected,%,Secondary outcome
+flood_damage_crore,Flood-related economic damage,₹ crore,PRIMARY OUTCOME CANDIDATE
+crop_loss_crore,Agricultural loss,₹ crore,Secondary outcome
+households_affected,Households affected,count,Secondary outcome
+policy_effectiveness_pct_synthetic,Synthetic DGP effect vs no-policy counterfactual,%,Validation-only; do not present as real-world estimate

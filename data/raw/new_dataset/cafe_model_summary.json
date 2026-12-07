@@ -1,0 +1,33 @@
+{
+  "panel_rows": 350,
+  "districts": 35,
+  "years": [
+    2014,
+    2023
+  ],
+  "total_observed_flood_days": 1891.0,
+  "total_counterfactual_no_policy_days": 2810.65,
+  "estimated_net_days_averted": 919.65,
+  "top_flood_burden_districts": [
+    {
+      "canon": "nagpur",
+      "flood_days": 171.0
+    },
+    {
+      "canon": "washim",
+      "flood_days": 153.0
+    },
+    {
+      "canon": "buldhana",
+      "flood_days": 82.0
+    },
+    {
+      "canon": "akola",
+      "flood_days": 79.0
+    },
+    {
+      "canon": "pune",
+      "flood_days": 79.0
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "run_id": "wris_actual_rainfall_mm_regression_20261201_180158_1f0dce",
+  "target_col": "wris_actual_rainfall_mm",
+  "task_type": "regression",
+  "dataset_version": "2.0.0",
+  "random_seed": 42,
+  "validation_strategy": "Temporal holdout (year >= 2019) + 5-Fold GroupKFold(district_id)",
+  "sample_counts": {
+    "total_valid": 374,
+    "train": 272,
+    "test": 102
+  },
+  "features_used": [
+    "year",
+    "area_sq_km",
+    "mean_elevation_m",
+    "coastal",
+    "coastal_distance_km",
+    "center_lat",
+    "center_lon",
+    "extreme_rainfall_events",
+    "max_24h_rainfall_mm",
+    "groundwater_level_m",
+    "groundwater_obs_count",
+    "river_discharge_mean_m3s_v2",
+    "river_discharge_max_m3s_v2",
+    "river_discharge_obs_count",
+    "pct_flooded_area",
+    "permanent_water_pct",
+    "corrected_pct_flooded_area",
+    "census_2011_population",
+    "census_2011_households",
+    "census_2011_literacy_rate",
+    "census_2011_worker_ratio",
+    "policy_treatment",
+    "policy_count",
+    "policy_expenditure_crore"
+  ],
+  "best_model": "random_forest_regressor",
+  "timestamp_utc": "2026-12-01T18:02:10.207666+00:00"
+}

@@ -1,0 +1,656 @@
+SlNo,Station,Agency,State LGD Code,State,District LGD Code,District,Tehsil,Block,Village,River,Basin,Tributary,Subtributary,SubSubtributary,Local River,Latitude,Longitude,Is_DischargeDataAvailable,RL_of_zeroGauge,MeanSeaLevel,Data Acquisition Time,River Water Level Manual Hourly (meter)
+1,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,20-06-2021 08:30,0.9
+2,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,20-06-2021 17:30,0.9
+3,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,21-06-2021 08:30,0.5
+4,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,21-06-2021 17:30,0.5
+5,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,22-06-2021 08:30,0.2
+6,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,22-06-2021 17:30,0.2
+7,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,23-06-2021 08:30,0.3
+8,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,23-06-2021 17:30,0.3
+9,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,26-06-2021 08:30,0.9
+10,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,26-06-2021 17:30,0.9
+11,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,27-06-2021 08:30,1.2
+12,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,27-06-2021 17:30,1.2
+13,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,28-06-2021 08:30,1.2
+14,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,28-06-2021 17:30,1.2
+15,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,29-06-2021 08:30,1
+16,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,29-06-2021 17:30,1
+17,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,30-06-2021 08:30,0.5
+18,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,30-06-2021 17:30,0.5
+19,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,01-07-2021 08:30,0.3
+20,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,02-07-2021 08:30,5
+21,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,03-07-2021 08:30,0.9
+22,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,04-07-2021 08:30,1.02
+23,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,05-07-2021 08:30,0.9
+24,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,06-07-2021 08:30,1
+25,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,07-07-2021 08:30,0.5
+26,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,08-07-2021 08:30,0.7
+27,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,09-07-2021 08:30,1.6
+28,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,10-07-2021 08:30,1.8
+29,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,11-07-2021 08:30,1.3
+30,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,12-07-2021 08:30,1
+31,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,13-07-2021 08:30,0.7
+32,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,14-07-2021 08:30,0.5
+33,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,15-07-2021 08:30,0.3
+34,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,16-07-2021 08:30,0.7
+35,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,17-07-2021 08:30,0.3
+36,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,18-07-2021 08:30,0.5
+37,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,21-07-2021 08:30,0.2
+38,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,22-07-2021 08:30,0.4
+39,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,23-07-2021 08:30,0.76
+40,Armori,Maharashtra SW,27,Maharashtra,475,Gadchiroli,ARMORI,-,-,Godavari,Godavari,Wainganga,-,-,Gadavi,20.44416667,79.98861111,Yes,0,198.58,24-07-2021 08:30,0.5
+41,Bhamragad,Maharashtra SW,27,Maharashtra,475,Gadchiroli,Bhamaragad,-,-,Godavari,Godavari,Indravathi,-,-,Kotri,19.41638889,80.58611111,Yes,0,207.53,02-06-2023 08:30,0.28
+42,Bhamragad,Maharashtra SW,27,Maharashtra,475,Gadchiroli,Bhamaragad,-,-,Godavari,Godavari,Indravathi,-,-,Kotri,19.41638889,80.58611111,Yes,0,207.53,03-06-2023 08:30,0.27
+43,Bhamragad,Maharashtra SW,27,Maharashtra,475,Gadchiroli,Bhamaragad,-,-,Godavari,Godavari,Indravathi,-,-,Kotri,19.41638889,80.58611111,Yes,0,207.53,17-06-2023 08:30,0.17
+44,Bhamragad,Maharashtra SW,27,Maharashtra,475,Gadchiroli,Bhamaragad,-,-,Godavari,Godavari,Indravathi,-,-,Kotri,19.41638889,80.58611111,Yes,0,207.53,22-06-2023 08:30,0.15
+45,Bhamragad,Maharashtra SW,27,Maharashtra,475,Gadchiroli,Bhamaragad,-,-,Godavari,Godavari,Indravathi,-,-,Kotri,19.41638889,80.58611111,Yes,0,207.53,23-06-2023 08:30,0.18
+46,Chavela,Maharashtra SW,27,Maharashtra,475,Gadchiroli,DHANORA,-,-,Godavari,Godavari,Wainganga,-,-,Kathani,20.25166667,80.36527778,Yes,0,246.82,16-06-2021 08:30,0.2
+47,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,01-06-2021 08:30,264.5
+48,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,01-06-2021 17:30,264.5
+49,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,02-06-2021 08:30,264.5
+50,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,02-06-2021 17:30,264.5
+51,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,03-06-2021 08:30,264.5
+52,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,03-06-2021 17:30,264.5
+53,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,04-06-2021 08:30,264.5
+54,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,04-06-2021 17:30,264.5
+55,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,05-06-2021 08:30,264.5
+56,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,05-06-2021 17:30,264.5
+57,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,06-06-2021 08:30,264.5
+58,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,06-06-2021 17:30,264.5
+59,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,07-06-2021 08:30,264.5
+60,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,07-06-2021 17:30,264.5
+61,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,08-06-2021 08:30,264.5
+62,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,08-06-2021 17:30,264.5
+63,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,09-06-2021 08:30,264.5
+64,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,09-06-2021 17:30,264.5
+65,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,10-06-2021 08:30,264.5
+66,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,10-06-2021 17:30,264.5
+67,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,11-06-2021 08:30,264.5
+68,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,11-06-2021 17:30,264.5
+69,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,12-06-2021 08:30,264.7
+70,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,12-06-2021 17:30,265.3
+71,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,13-06-2021 08:30,265.22
+72,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,14-06-2021 08:30,265.1
+73,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,15-06-2021 08:30,265.02
+74,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,16-06-2021 08:30,264.13
+75,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,17-06-2021 08:30,265.07
+76,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,18-06-2021 08:30,265.03
+77,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,19-06-2021 08:30,265.43
+78,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,20-06-2021 08:30,265.75
+79,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,21-06-2021 08:30,265.87
+80,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,22-06-2021 08:30,265.81
+81,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,23-06-2021 08:30,266.27
+82,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,25-10-2022 08:30,265.64
+83,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,25-10-2022 17:30,265.62
+84,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,26-10-2022 08:30,265.76
+85,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,26-10-2022 17:30,265.73
+86,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,27-10-2022 08:30,265.64
+87,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,27-10-2022 17:30,265.6
+88,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,28-10-2022 08:30,265.59
+89,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,28-10-2022 17:30,265.57
+90,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,29-10-2022 08:30,265.55
+91,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,29-10-2022 17:30,265.54
+92,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,30-10-2022 08:30,265.54
+93,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,30-10-2022 17:30,265.53
+94,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,31-10-2022 08:30,265.52
+95,Deori Gond,Maharashtra SW,27,Maharashtra,476,Gondia,GONDIYA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.55722222,80.08888889,Yes,0,277.30,31-10-2022 17:30,265.54
+96,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,01-06-2021 08:30,241.72
+97,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,01-06-2021 17:30,241.72
+98,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,02-06-2021 08:30,241.72
+99,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,02-06-2021 17:30,241.7
+100,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,03-06-2021 08:30,241.7
+101,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,03-06-2021 17:30,241.65
+102,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,04-06-2021 08:30,241.65
+103,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,04-06-2021 17:30,241.62
+104,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,05-06-2021 08:30,241.52
+105,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,05-06-2021 17:30,241.52
+106,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,06-06-2021 08:30,241.5
+107,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,06-06-2021 17:30,241.5
+108,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,07-06-2021 08:30,241.48
+109,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,07-06-2021 17:30,241.45
+110,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,08-06-2021 08:30,241.45
+111,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,08-06-2021 17:30,241.4
+112,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,09-06-2021 08:30,241.35
+113,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,09-06-2021 17:30,241.3
+114,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,10-06-2021 08:30,241.3
+115,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,10-06-2021 17:30,241.3
+116,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,11-06-2021 08:30,241.22
+117,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,11-06-2021 17:30,241.22
+118,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,12-06-2021 08:30,241.18
+119,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,12-06-2021 17:30,241.19
+120,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,13-06-2021 08:30,241.2
+121,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,13-06-2021 17:30,241.22
+122,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,14-06-2021 08:30,241.3
+123,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,14-06-2021 17:30,241.34
+124,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,15-06-2021 08:30,241.36
+125,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,15-06-2021 17:30,241.41
+126,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,16-06-2021 08:30,241.42
+127,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,16-06-2021 17:30,241.45
+128,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,17-06-2021 08:30,241.5
+129,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,17-06-2021 17:30,241.36
+130,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,18-06-2021 08:30,241.6
+131,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,18-06-2021 17:30,241.6
+132,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,19-06-2021 08:30,241.62
+133,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,19-06-2021 17:30,241.64
+134,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,20-06-2021 08:30,241.65
+135,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,20-06-2021 17:30,241.6
+136,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,21-06-2021 08:30,241.6
+137,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,21-06-2021 17:30,241.6
+138,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,22-06-2021 08:30,241.58
+139,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,22-06-2021 17:30,241.54
+140,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,23-06-2021 08:30,241.6
+141,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,23-06-2021 17:30,241.73
+142,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,24-06-2021 08:30,241.78
+143,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,24-06-2021 17:30,241.85
+144,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,25-06-2021 08:30,241.93
+145,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,25-06-2021 17:30,241.91
+146,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,26-06-2021 08:30,241.95
+147,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,26-06-2021 17:30,242.07
+148,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,27-06-2021 08:30,242.16
+149,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,27-06-2021 17:30,242.19
+150,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,28-06-2021 08:30,242.25
+151,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,28-06-2021 17:30,242.28
+152,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,29-06-2021 08:30,242.28
+153,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,29-06-2021 17:30,242.3
+154,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,30-06-2021 08:30,242.28
+155,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,30-06-2021 17:30,242.28
+156,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,01-07-2021 08:30,242.26
+157,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,01-07-2021 17:30,242.26
+158,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,02-07-2021 08:30,242.3
+159,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,02-07-2021 17:30,242.3
+160,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,03-07-2021 08:30,242.27
+161,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,03-07-2021 17:30,242.26
+162,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,04-07-2021 08:30,242.24
+163,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,04-07-2021 17:30,242.24
+164,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,05-07-2021 08:30,242.24
+165,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,05-07-2021 17:30,242.2
+166,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,06-07-2021 08:30,242.2
+167,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,06-07-2021 17:30,242.2
+168,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,07-07-2021 08:30,242.16
+169,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,07-07-2021 17:30,242.14
+170,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,08-07-2021 08:30,242.08
+171,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,08-07-2021 17:30,242.16
+172,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,09-07-2021 08:30,242.34
+173,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,09-07-2021 17:30,242.5
+174,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,10-07-2021 08:30,242.65
+175,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,10-07-2021 17:30,242.72
+176,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,11-07-2021 08:30,242.72
+177,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,11-07-2021 17:30,242.72
+178,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,12-07-2021 08:30,242.63
+179,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,12-07-2021 17:30,242.6
+180,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,13-07-2021 08:30,242.64
+181,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,13-07-2021 17:30,242.64
+182,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,14-07-2021 08:30,242.64
+183,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,14-07-2021 17:30,242.64
+184,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,15-07-2021 08:30,242.63
+185,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,15-07-2021 17:30,242.63
+186,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,16-07-2021 08:30,242.59
+187,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,16-07-2021 17:30,242.57
+188,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,17-07-2021 08:30,242.52
+189,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,17-07-2021 17:30,242.5
+190,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,18-07-2021 08:30,242.44
+191,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,18-07-2021 17:30,242.4
+192,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,19-07-2021 08:30,242.4
+193,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,19-07-2021 17:30,242.4
+194,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,20-07-2021 08:30,242.33
+195,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,20-07-2021 17:30,242.35
+196,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,21-07-2021 08:30,242.26
+197,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,21-07-2021 17:30,242.24
+198,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,22-07-2021 08:30,242.52
+199,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,22-07-2021 17:30,242.58
+200,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,23-07-2021 08:30,243.16
+201,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,23-07-2021 17:30,243.39
+202,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,24-07-2021 08:30,243.13
+203,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,24-07-2021 17:30,243.1
+204,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,25-07-2021 08:30,243.12
+205,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,25-07-2021 17:30,243.19
+206,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,26-07-2021 08:30,243.35
+207,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,26-07-2021 17:30,643.2
+208,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,27-07-2021 08:30,243.05
+209,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,27-07-2021 17:30,243
+210,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,28-07-2021 08:30,243.04
+211,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,28-07-2021 17:30,243.05
+212,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,29-07-2021 08:30,243.24
+213,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,29-07-2021 17:30,243.23
+214,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,30-07-2021 08:30,243.21
+215,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,30-07-2021 17:30,243.1
+216,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,31-07-2021 08:30,643.12
+217,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,31-07-2021 17:30,643.12
+218,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,01-08-2021 08:30,643.13
+219,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,01-08-2021 17:30,643.1
+220,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,02-08-2021 08:30,243.12
+221,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,02-08-2021 17:30,243.1
+222,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,03-08-2021 08:30,243.12
+223,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,04-08-2021 08:30,243.1
+224,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,04-08-2021 17:30,243.07
+225,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,05-08-2021 08:30,243.07
+226,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,05-08-2021 17:30,243.07
+227,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,06-08-2021 08:30,243.06
+228,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,06-08-2021 17:30,243.06
+229,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,07-08-2021 08:30,243.1
+230,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,07-08-2021 17:30,243.13
+231,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,08-08-2021 08:30,243.15
+232,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,08-08-2021 17:30,243.2
+233,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,09-08-2021 08:30,243.23
+234,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,09-08-2021 17:30,243.26
+235,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,10-08-2021 08:30,243.27
+236,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,10-08-2021 17:30,243.29
+237,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,11-08-2021 08:30,243.33
+238,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,11-08-2021 17:30,243.36
+239,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,12-08-2021 08:30,243.36
+240,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,12-08-2021 17:30,243.35
+241,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,13-08-2021 08:30,243.35
+242,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,13-08-2021 17:30,243.35
+243,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,14-08-2021 08:30,243.38
+244,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,14-08-2021 17:30,243.38
+245,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,15-08-2021 08:30,243.36
+246,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,15-08-2021 17:30,243.34
+247,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,16-08-2021 08:30,243.38
+248,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,17-08-2021 08:30,243.44
+249,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,17-08-2021 17:30,243.5
+250,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,18-08-2021 08:30,243.5
+251,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,18-08-2021 17:30,243.51
+252,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,19-08-2021 08:30,243.53
+253,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,19-08-2021 17:30,243.55
+254,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,20-08-2021 08:30,243.62
+255,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,20-08-2021 17:30,243.52
+256,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,21-08-2021 08:30,243.58
+257,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,21-08-2021 17:30,243.62
+258,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,22-08-2021 08:30,243.65
+259,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,22-08-2021 17:30,243.64
+260,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,23-08-2021 08:30,243.62
+261,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,23-08-2021 17:30,243.62
+262,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,24-08-2021 08:30,243.68
+263,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,24-08-2021 17:30,243.71
+264,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,25-08-2021 08:30,243.75
+265,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,25-08-2021 17:30,243.75
+266,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,26-08-2021 08:30,243.75
+267,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,26-08-2021 17:30,243.75
+268,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,27-08-2021 08:30,243.75
+269,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,27-08-2021 17:30,243.75
+270,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,28-08-2021 08:30,243.8
+271,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,28-08-2021 17:30,243.8
+272,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,29-08-2021 08:30,243.8
+273,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,29-08-2021 17:30,243.8
+274,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,30-08-2021 08:30,243.8
+275,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,30-08-2021 17:30,243.8
+276,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,31-08-2021 08:30,243.8
+277,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,01-09-2021 08:30,243.87
+278,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,01-09-2021 17:30,243.88
+279,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,02-09-2021 08:30,243.9
+280,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,02-09-2021 17:30,243.92
+281,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,03-09-2021 08:30,243.97
+282,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,03-09-2021 17:30,244
+283,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,04-09-2021 08:30,244.04
+284,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,04-09-2021 17:30,244.06
+285,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,05-09-2021 08:30,244.06
+286,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,05-09-2021 17:30,244.06
+287,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,06-09-2021 08:30,244.06
+288,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,06-09-2021 17:30,244.06
+289,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,07-09-2021 08:30,244.07
+290,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,07-09-2021 17:30,244.1
+291,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,08-09-2021 08:30,244.16
+292,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,08-09-2021 17:30,244.1
+293,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,09-09-2021 08:30,244.1
+294,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,09-09-2021 17:30,244.12
+295,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,10-09-2021 08:30,244.12
+296,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,10-09-2021 17:30,244.12
+297,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,11-09-2021 08:30,244.12
+298,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,11-09-2021 17:30,244.12
+299,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,12-09-2021 08:30,244.12
+300,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,12-09-2021 17:30,244.12
+301,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,12-09-2021 19:30,244.12
+302,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,12-09-2021 20:30,244.12
+303,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,13-09-2021 08:30,244.14
+304,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,13-09-2021 17:30,244.3
+305,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,14-09-2021 08:30,244.15
+306,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,14-09-2021 17:30,244.26
+307,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,15-09-2021 08:30,244.14
+308,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,15-09-2021 17:30,244.05
+309,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,15-09-2021 18:30,244.06
+310,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,15-09-2021 19:30,244.06
+311,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,15-09-2021 20:30,244.07
+312,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,15-09-2021 21:30,244.08
+313,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,15-09-2021 22:30,244.09
+314,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,15-09-2021 23:30,244.1
+315,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,16-09-2021 00:30,244.11
+316,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,16-09-2021 01:30,244.12
+317,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,16-09-2021 02:30,244.13
+318,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,16-09-2021 03:30,244.14
+319,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,16-09-2021 04:30,244.15
+320,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,16-09-2021 05:30,244.16
+321,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,16-09-2021 06:30,244.18
+322,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,16-09-2021 07:30,244.2
+323,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,16-09-2021 08:30,244.22
+324,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,16-09-2021 17:30,244.22
+325,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,17-09-2021 08:30,244.02
+326,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,17-09-2021 09:30,244.13
+327,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,17-09-2021 17:30,244.02
+328,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,18-09-2021 08:30,244
+329,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,18-09-2021 17:30,244.1
+330,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,19-09-2021 08:30,244.07
+331,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,19-09-2021 17:30,244.05
+332,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,20-09-2021 08:30,244.02
+333,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,20-09-2021 17:30,244.04
+334,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,21-09-2021 08:30,244.1
+335,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,21-09-2021 17:30,244.65
+336,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,22-09-2021 08:30,244.18
+337,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,22-09-2021 17:30,244.06
+338,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,23-09-2021 08:30,244.06
+339,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,23-09-2021 17:30,244.06
+340,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,24-09-2021 08:30,244.06
+341,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,24-09-2021 17:30,244.06
+342,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,25-09-2021 08:30,244.06
+343,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,25-09-2021 17:30,244.08
+344,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,26-09-2021 08:30,244.18
+345,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,26-09-2021 17:30,244.18
+346,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,27-09-2021 08:30,244.07
+347,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,27-09-2021 17:30,244.13
+348,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,28-09-2021 08:30,244.2
+349,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,28-09-2021 17:30,244.12
+350,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,29-09-2021 08:30,244.07
+351,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,29-09-2021 17:30,244.06
+352,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,30-09-2021 08:30,244.06
+353,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,30-09-2021 17:30,244.08
+354,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,30-09-2021 18:30,244.08
+355,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,30-09-2021 19:30,244.08
+356,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,30-09-2021 20:30,244.08
+357,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,30-09-2021 21:30,244.08
+358,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,30-09-2021 22:30,244.08
+359,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,30-09-2021 23:30,244.08
+360,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,01-10-2021 00:30,244.08
+361,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,01-10-2021 01:30,244.08
+362,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,01-10-2021 02:30,244.08
+363,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,01-10-2021 03:30,244.08
+364,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,01-10-2021 04:30,244.08
+365,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,01-10-2021 05:30,244.08
+366,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,01-10-2021 06:30,244.08
+367,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,01-10-2021 07:30,244.08
+368,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,01-10-2021 08:30,244.08
+369,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,01-10-2021 17:30,244.1
+370,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,02-10-2021 08:30,244.13
+371,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,02-10-2021 17:30,244.12
+372,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,03-10-2021 08:30,244.15
+373,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,03-10-2021 17:30,244.17
+374,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,04-10-2021 08:30,244.14
+375,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,04-10-2021 17:30,244.09
+376,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,05-10-2021 08:30,244.1
+377,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,05-10-2021 17:30,244.1
+378,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,06-10-2021 08:30,244.12
+379,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,06-10-2021 17:30,244.1
+380,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,07-10-2021 08:30,244.08
+381,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,07-10-2021 17:30,244.08
+382,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,08-10-2021 08:30,244.08
+383,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,08-10-2021 17:30,244.06
+384,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,09-10-2021 08:30,244.04
+385,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,09-10-2021 17:30,244.04
+386,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,10-10-2021 08:30,244.04
+387,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,10-10-2021 17:30,244.04
+388,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,11-10-2021 08:30,244.07
+389,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,11-10-2021 17:30,244.07
+390,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,12-10-2021 08:30,244.08
+391,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,12-10-2021 17:30,244.08
+392,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,13-10-2021 08:30,244.05
+393,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,13-10-2021 17:30,244.05
+394,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,14-10-2021 08:30,244.05
+395,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,14-10-2021 17:30,244.05
+396,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,15-10-2021 08:30,244.05
+397,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,15-10-2021 17:30,244.05
+398,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,16-10-2021 08:30,244.07
+399,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,16-10-2021 17:30,244.07
+400,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,17-10-2021 08:30,244.07
+401,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,17-10-2021 17:30,244.07
+402,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,18-10-2021 08:30,244.07
+403,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,18-10-2021 17:30,244.07
+404,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,19-10-2021 08:30,244.07
+405,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,19-10-2021 17:30,244.07
+406,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,20-10-2021 08:30,244.09
+407,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,20-10-2021 17:30,244.1
+408,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,21-10-2021 08:30,244.09
+409,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,21-10-2021 17:30,244.09
+410,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,22-10-2021 08:30,244.1
+411,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,22-10-2021 17:30,244.1
+412,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,23-10-2021 08:30,244.11
+413,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,23-10-2021 17:30,244.11
+414,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,24-10-2021 08:30,244.12
+415,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,24-10-2021 17:30,244.12
+416,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,25-10-2021 08:30,244.15
+417,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,25-10-2021 17:30,244.16
+418,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,26-10-2021 08:30,244.19
+419,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,26-10-2021 17:30,244.21
+420,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,27-10-2021 08:30,244.19
+421,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,27-10-2021 17:30,244.19
+422,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,28-10-2021 08:30,244.19
+423,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,28-10-2021 17:30,244.15
+424,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,29-10-2021 08:30,244.15
+425,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,29-10-2021 17:30,244.15
+426,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,30-10-2021 08:30,244.13
+427,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,30-10-2021 17:30,244.13
+428,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,31-10-2021 08:30,244.11
+429,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,31-10-2021 17:30,244.1
+430,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,01-06-2023 08:30,242.4
+431,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,01-06-2023 17:30,242.4
+432,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,02-06-2023 08:30,242.4
+433,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,02-06-2023 17:30,242.4
+434,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,03-06-2023 08:30,242.4
+435,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,03-06-2023 17:30,242.4
+436,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,04-06-2023 08:30,242.38
+437,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,04-06-2023 17:30,242.38
+438,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,05-06-2023 08:30,242.38
+439,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,05-06-2023 17:30,242.38
+440,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,06-06-2023 08:30,242.38
+441,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,06-06-2023 17:30,242.38
+442,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,07-06-2023 08:30,242.38
+443,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,07-06-2023 17:30,242.38
+444,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,08-06-2023 08:30,242.38
+445,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,08-06-2023 17:30,242.38
+446,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,09-06-2023 08:30,242.38
+447,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,09-06-2023 17:30,242.38
+448,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,10-06-2023 08:30,242.38
+449,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,10-06-2023 17:30,242.38
+450,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,11-06-2023 08:30,242.38
+451,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,11-06-2023 17:30,242.38
+452,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,12-06-2023 08:30,242.38
+453,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,12-06-2023 17:30,242.38
+454,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,13-06-2023 08:30,242.36
+455,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,13-06-2023 17:30,242.36
+456,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,14-06-2023 08:30,242.36
+457,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,14-06-2023 17:30,242.36
+458,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,15-06-2023 08:30,242.36
+459,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,15-06-2023 17:30,242.36
+460,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,16-06-2023 08:30,242.36
+461,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,16-06-2023 17:30,242.36
+462,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,17-06-2023 08:30,242.36
+463,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,17-06-2023 17:30,242.36
+464,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,18-06-2023 08:30,242.36
+465,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,18-06-2023 17:30,242.36
+466,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,19-06-2023 08:30,242.36
+467,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,19-06-2023 17:30,242.36
+468,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,20-06-2023 08:30,242.34
+469,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,20-06-2023 17:30,242.34
+470,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,21-06-2023 08:30,242.34
+471,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,21-06-2023 17:30,242.34
+472,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,22-06-2023 08:30,242.34
+473,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,22-06-2023 17:30,242.34
+474,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,23-06-2023 08:30,242.32
+475,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,23-06-2023 17:30,242.32
+476,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,24-06-2023 08:30,242.31
+477,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,24-06-2023 17:30,242.31
+478,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,25-06-2023 08:30,242.28
+479,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,25-06-2023 17:30,242.28
+480,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,26-06-2023 08:30,242.28
+481,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,26-06-2023 17:30,242.28
+482,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,27-06-2023 08:30,242.36
+483,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,27-06-2023 17:30,242.36
+484,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,28-06-2023 08:30,242.38
+485,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,28-06-2023 17:30,242.38
+486,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,29-06-2023 08:30,242.96
+487,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,29-06-2023 17:30,242.96
+488,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,30-06-2023 08:30,243.72
+489,Kardha,Maharashtra SW,27,Maharashtra,471,Bhandara,BHANDARA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.14083333,79.66805556,No,0,246.00,30-06-2023 17:30,243.72
+490,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,17-06-2021 08:30,257.9
+491,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,17-06-2021 17:30,257.9
+492,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,19-06-2021 08:30,258
+493,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,19-06-2021 17:30,258
+494,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,23-06-2021 08:30,258
+495,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,23-06-2021 17:30,258
+496,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,24-06-2021 08:30,258.2
+497,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,24-06-2021 17:30,258.2
+498,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,25-06-2021 08:30,258.7
+499,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,25-06-2021 17:30,258.7
+500,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,26-06-2021 08:30,258.7
+501,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,26-06-2021 17:30,258.7
+502,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,27-06-2021 08:30,258.7
+503,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,27-06-2021 17:30,258.7
+504,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,28-06-2021 08:30,258.2
+505,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,28-06-2021 17:30,258.2
+506,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,29-06-2021 08:30,258.2
+507,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,29-06-2021 17:30,258.2
+508,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,30-06-2021 08:30,258.2
+509,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,30-06-2021 17:30,258.2
+510,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,01-07-2021 08:30,258.2
+511,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,01-07-2021 17:30,258.2
+512,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,02-07-2021 08:30,258.2
+513,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,02-07-2021 17:30,258.2
+514,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,03-07-2021 08:30,258.2
+515,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,09-07-2021 08:30,258.7
+516,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,09-07-2021 17:30,258.7
+517,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,10-07-2021 08:30,258.2
+518,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,10-07-2021 17:30,258.2
+519,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,11-07-2021 08:30,258.2
+520,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,11-07-2021 17:30,258.2
+521,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,12-07-2021 08:30,258.2
+522,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,12-07-2021 17:30,258.2
+523,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,13-07-2021 08:30,258.1
+524,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,13-07-2021 17:30,258.1
+525,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,23-07-2021 08:30,258.7
+526,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,23-07-2021 17:30,258.7
+527,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,24-07-2021 08:30,258.7
+528,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,24-07-2021 17:30,258.7
+529,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,25-07-2021 08:30,258.95
+530,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,25-07-2021 17:30,258.95
+531,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,26-07-2021 08:30,258.7
+532,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,26-07-2021 17:30,258.7
+533,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,27-07-2021 08:30,258.2
+534,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,27-07-2021 17:30,258.2
+535,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,28-07-2021 08:30,258.2
+536,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,28-07-2021 17:30,258.2
+537,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,29-07-2021 08:30,258.95
+538,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,29-07-2021 17:30,258.95
+539,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,30-07-2021 08:30,258.2
+540,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,30-07-2021 17:30,258.2
+541,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,31-07-2021 08:30,258.45
+542,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,31-07-2021 17:30,258.45
+543,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,01-08-2021 08:30,258.2
+544,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,01-08-2021 17:30,258.2
+545,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,02-08-2021 08:30,258.2
+546,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,02-08-2021 17:30,258.2
+547,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,18-08-2021 08:30,258.2
+548,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,18-08-2021 17:30,258.2
+549,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,19-08-2021 08:30,258.2
+550,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,19-08-2021 17:30,258.2
+551,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,20-08-2021 08:30,258
+552,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,20-08-2021 17:30,258
+553,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,08-09-2021 08:30,258.2
+554,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,08-09-2021 17:30,258.2
+555,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,09-09-2021 08:30,258.2
+556,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,09-09-2021 17:30,258.2
+557,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,10-09-2021 08:30,258.7
+558,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,10-09-2021 17:30,258.7
+559,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,11-09-2021 08:30,258.2
+560,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,11-09-2021 17:30,258.2
+561,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,12-09-2021 08:30,258.7
+562,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,12-09-2021 17:30,258.7
+563,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,13-09-2021 08:30,258.7
+564,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,13-09-2021 17:30,258.7
+565,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,14-09-2021 08:30,258.45
+566,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,14-09-2021 17:30,258.45
+567,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,15-09-2021 08:30,258.95
+568,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,15-09-2021 17:30,258.95
+569,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,16-09-2021 08:30,258.7
+570,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,16-09-2021 17:30,258.7
+571,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,18-09-2021 08:30,258.2
+572,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,18-09-2021 17:30,258.2
+573,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,20-09-2021 08:30,258.2
+574,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,20-09-2021 17:30,258.2
+575,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,21-09-2021 08:30,258.2
+576,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,21-09-2021 17:30,258.2
+577,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,22-09-2021 08:30,258.2
+578,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,22-09-2021 17:30,258.2
+579,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,23-09-2021 08:30,258.2
+580,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,23-09-2021 17:30,258.2
+581,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,24-09-2021 08:30,258.2
+582,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,24-09-2021 17:30,258.2
+583,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,25-09-2021 08:30,258.2
+584,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,25-09-2021 17:30,258.2
+585,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,26-09-2021 08:30,258.2
+586,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,26-09-2021 17:30,258.2
+587,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,29-09-2021 08:30,258.2
+588,Mahalgaon,Maharashtra SW,27,Maharashtra,471,Bhandara,TUMSAR,-,-,Godavari,Godavari,Wainganga,-,-,Bawanthadi,21.50916667,79.90611111,Yes,0,263.10,29-09-2021 17:30,258.2
+589,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,12-06-2021 17:30,248.85
+590,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,13-06-2021 08:30,249.07
+591,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,13-06-2021 17:30,249.13
+592,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,14-06-2021 08:30,249.2
+593,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,14-06-2021 17:30,249.2
+594,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,15-06-2021 08:30,249.32
+595,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,15-06-2021 17:30,249.34
+596,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,16-06-2021 08:30,249.24
+597,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,16-06-2021 17:30,249.22
+598,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,17-06-2021 08:30,249.17
+599,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,17-06-2021 17:30,249.13
+600,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,18-06-2021 08:30,249.11
+601,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,18-06-2021 17:30,249.11
+602,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,19-06-2021 08:30,249.1
+603,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,19-06-2021 17:30,249.13
+604,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,20-06-2021 08:30,249.06
+605,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,20-06-2021 17:30,249.07
+606,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,21-06-2021 08:30,249
+607,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,21-06-2021 17:30,249
+608,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,22-06-2021 08:30,248.93
+609,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,22-06-2021 17:30,248.92
+610,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,23-06-2021 08:30,249.08
+611,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,23-06-2021 17:30,249.1
+612,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,24-06-2021 08:30,249.14
+613,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,24-06-2021 17:30,249.17
+614,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,25-06-2021 08:30,249.43
+615,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,25-06-2021 17:30,250.16
+616,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,26-06-2021 08:30,250.6
+617,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,26-06-2021 17:30,250.19
+618,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,27-06-2021 08:30,249.78
+619,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,27-06-2021 17:30,249.7
+620,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,28-06-2021 08:30,249.62
+621,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,28-06-2021 17:30,249.44
+622,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,29-06-2021 08:30,249.38
+623,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,29-06-2021 17:30,249.34
+624,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,30-06-2021 08:30,249.27
+625,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,30-06-2021 17:30,249.2
+626,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,19-09-2021 17:30,251.67
+627,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,20-09-2021 08:30,251.2
+628,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,20-09-2021 17:30,250.73
+629,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,21-09-2021 17:30,254.4
+630,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,23-09-2021 08:30,251.24
+631,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,23-09-2021 17:30,250.89
+632,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,24-09-2021 08:30,251.2
+633,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,24-09-2021 17:30,251.09
+634,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,25-09-2021 08:30,251
+635,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,25-09-2021 17:30,250.9
+636,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,26-09-2021 08:30,251.14
+637,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,26-09-2021 17:30,251.18
+638,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,27-09-2021 08:30,251.19
+639,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,27-09-2021 17:30,251.19
+640,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,28-09-2021 08:30,250.4
+641,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,28-09-2021 17:30,250.27
+642,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,29-09-2021 08:30,250.31
+643,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,29-09-2021 17:30,250.32
+644,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,30-09-2021 08:30,249.6
+645,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,30-09-2021 17:30,249.53
+646,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,01-10-2021 08:30,250.05
+647,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,01-10-2021 17:30,250.5
+648,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,02-10-2021 08:30,249.49
+649,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,03-10-2021 08:30,250.2
+650,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,03-10-2021 17:30,250.26
+651,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,04-10-2021 08:30,249.94
+652,Mandvi Wainganga,Maharashtra SW,27,Maharashtra,476,Gondia,TIRORA,-,-,Godavari,Godavari,Wainganga,-,-,Wainganga,21.41666667,79.87055556,Yes,0,263.50,04-10-2021 17:30,249.94
+653,Nandgur,Maharashtra SW,27,Maharashtra,473,Chandrapur,MUL,-,-,Godavari,Godavari,Wainganga,-,-,Andhari,20.01805556,79.51222222,Yes,0,187.57,24-07-2021 08:30,1.3
+654,Nandgur,Maharashtra SW,27,Maharashtra,473,Chandrapur,MUL,-,-,Godavari,Godavari,Wainganga,-,-,Andhari,20.01805556,79.51222222,Yes,0,187.57,25-07-2021 08:30,1.1
+655,Nandgur,Maharashtra SW,27,Maharashtra,473,Chandrapur,MUL,-,-,Godavari,Godavari,Wainganga,-,-,Andhari,20.01805556,79.51222222,Yes,0,187.57,26-07-2021 08:30,1

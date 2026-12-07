@@ -1,0 +1,17 @@
+filename,action,total_rows,accepted_rows,rejected_or_unmatched_rows,unmatched_districts_sample,year_coverage,notes,timestamp_utc
+2011-IndiaStateDistSbDistTwnWrd-0000 (1).xlsx,REJECTED_DUPLICATE,0,0,0,,N/A,Exact binary duplicate of 2011-IndiaStateDistSbDistTwnWrd-0000.xlsx,2026-12-02T13:40:43.626939+00:00
+maharashtra_flood_prevention_policies_2010_2026 (2).csv,REJECTED_DUPLICATE,0,0,0,,N/A,Exact binary duplicate of maharashtra_flood_prevention_policies_2010_2026 (1).csv,2026-12-02T13:40:43.626939+00:00
+rainfall_manual_hr_maharashtra-sw_mh_1991_2020.csv,SKIPPED_ALREADY_INGESTED,0,0,0,,N/A,Byte-identical to data/real/rainfall_manual_hr_maharashtra-sw_mh_1991_2020.csv,2026-12-02T13:40:43.626939+00:00
+rainfall_tel_hr_maharashtra_sw_mh_2021_2025.csv,SKIPPED_ALREADY_INGESTED,0,0,0,,N/A,Byte-identical to data/real/rainfall_tel_hr_maharashtra_sw_mh_2021_2025.csv,2026-12-02T13:40:43.626939+00:00
+DFSI.csv,REJECTED_UNVERIFIED_KEY,0,0,0,,N/A,"Missing district identifier column (only Unnamed: 0, State_Name, DFSI)",2026-12-02T13:40:43.626939+00:00
+maharashtra_master_panel_2014_2023.csv,REJECTED_COLLAPSED_GEO,0,0,0,,N/A,Derived Colab panel with 35 districts (collapses Mumbai City & Mumbai Suburban),2026-12-02T13:40:43.626939+00:00
+maharashtra_policy_factor_eval_panel.csv,REJECTED_COLLAPSED_GEO,0,0,0,,N/A,Derived Colab panel with 35 districts,2026-12-02T13:40:43.626939+00:00
+maharashtra_cafe_final_results.csv,REJECTED_FORMULAIC_CATE,0,0,0,,N/A,Contains formulaic CATE from code.ipynb Cells 32-33,2026-12-02T13:40:43.626939+00:00
+maharashtra_district_cate_summary.csv,REJECTED_FORMULAIC_CATE,0,0,0,,N/A,Aggregated from formulaic CATE,2026-12-02T13:40:43.626939+00:00
+cafe_model_summary.json,REJECTED_FORMULAIC_CATE,0,0,0,,N/A,Derived from formulaic CATE,2026-12-02T13:40:43.626939+00:00
+India_Flood_Inventory_v3.csv,DEFERRED_HISTORICAL,0,0,0,,N/A,MH events cover 1978-2003 (pre-2006 panel) with free-text damage,2026-12-02T13:40:43.626939+00:00
+parthparkhi21_17960744085916896.csv,INTEGRATED,4284,4284,0,,2011-2021,Aggregated monthly MH rows to 374 district-years; 34 districts.,2026-12-02T13:40:43.745870+00:00
+parthparkhi21_17960744997298014.csv,INTEGRATED,6242,6188,54,Unknown Districts Of India,2007-2022,Aggregated monthly MH groundwater to 544 district-years; 34 districts.,2026-12-02T13:40:43.898544+00:00
+river_discharge_manual_daily_maharashtra_sw_mh_2001_2025.csv,INTEGRATED_TEMPORAL_CORRECTED,94575,94394,181,,2016-2025,Corrected temporal metadata from filename 2001-2025 to actual 2016-2025 observations.,2026-12-02T13:40:44.356138+00:00
+District_FloodedArea.csv,INTEGRATED,732,36,696,,Static,Matched 36/36 MH districts (Mumbai City & Mumbai Suburban separate).,2026-12-02T13:40:44.368282+00:00
+2011-IndiaStateDistSbDistTwnWrd-0000.xlsx,INTEGRATED,35,35,0,,2011,"Extracted 35 MH districts (Palghar formed in 2014, left NaN).",2026-12-02T13:42:21.568015+00:00

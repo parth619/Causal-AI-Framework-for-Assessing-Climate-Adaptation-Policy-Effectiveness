@@ -1,0 +1,156 @@
+{
+    "dataset_info": {
+        "dataset_file": "master_district_year_panel.csv",
+        "dataset_path": "C:\\Users\\parth parkhi\\OneDrive\\Desktop\\PBL FINAL\\PBL 7\\data\\processed\\master_district_year_panel.csv",
+        "rows_count": 720,
+        "total_columns": 43,
+        "feature_covariates_count": 11,
+        "treatment_variable": "policy_treatment",
+        "outcome_variable": "flood_damage_crore",
+        "treated_observations": 394,
+        "control_observations": 326,
+        "evaluation_timestamp": "2026-12-03T07:42:59.954428+00:00"
+    },
+    "predictive_regression_models": {
+        "random_forest_regressor": {
+            "train_r2": 0.9522,
+            "test_r2": 0.8381,
+            "mae": 84.0646,
+            "mse": 53539.7244,
+            "rmse": 231.3865,
+            "train_test_r2_gap": 0.1141,
+            "train_metrics": {
+                "mae": 57.4265,
+                "mse": 20794.7238,
+                "rmse": 144.2038
+            }
+        },
+        "ols_regressor": {
+            "r2": 0.7693,
+            "mae": 151.7554,
+            "mse": 76288.0709,
+            "rmse": 276.203,
+            "train_r2": 0.832,
+            "train_test_r2_gap": 0.0627
+        }
+    },
+    "classification_models": {
+        "logistic_regression": {
+            "task": "Policy Treatment Propensity Classifier P(T=1|X)",
+            "accuracy": 0.6667,
+            "precision": 0.7123,
+            "recall": 0.6582,
+            "f1_score": 0.6842,
+            "roc_auc": 0.7776,
+            "confusion_matrix": {
+                "true_negatives": 44,
+                "false_positives": 21,
+                "false_negatives": 27,
+                "true_positives": 52,
+                "matrix_array": [
+                    [
+                        44,
+                        21
+                    ],
+                    [
+                        27,
+                        52
+                    ]
+                ]
+            }
+        },
+        "random_forest_classifier": {
+            "task": "High Flood Disaster Classifier (Severe Damage >= 268.26 Cr)",
+            "accuracy": 0.9514,
+            "precision": 0.9394,
+            "recall": 0.8611,
+            "f1_score": 0.8986,
+            "roc_auc": 0.9915,
+            "confusion_matrix": {
+                "true_negatives": 106,
+                "false_positives": 2,
+                "false_negatives": 5,
+                "true_positives": 31,
+                "matrix_array": [
+                    [
+                        106,
+                        2
+                    ],
+                    [
+                        5,
+                        31
+                    ]
+                ]
+            }
+        }
+    },
+    "causal_models": {
+        "double_machine_learning": {
+            "ate": -47.2214,
+            "standard_error": 30.371,
+            "ci_95": [
+                -106.7486,
+                12.3057
+            ],
+            "p_value": 0.11999
+        },
+        "difference_in_differences": {
+            "treatment_effect": -166.9848,
+            "standard_error": 90.8349,
+            "ci_95": [
+                -345.0213,
+                11.0517
+            ],
+            "p_value": 0.06601,
+            "parallel_trends_test": {
+                "tested": true,
+                "passed": true,
+                "wald_f_statistic": 1.2145,
+                "p_value": 0.3222
+            }
+        },
+        "causal_forest": {
+            "ate": -51.2838,
+            "mean_cate": -51.2838,
+            "cate_std": 189.6183,
+            "min_cate": -811.9317,
+            "max_cate": 166.0203,
+            "standard_error": 8.7092,
+            "ci_95": [
+                -68.3538,
+                -34.2137
+            ],
+            "p_value": 0.0
+        },
+        "propensity_score_matching": {
+            "att": -98.532,
+            "standard_error": 41.7631,
+            "ci_95": [
+                -180.3877,
+                -16.6762
+            ],
+            "p_value": 0.01831,
+            "matched_pairs": 352,
+            "covariate_balance": {
+                "smd_before": 0.609,
+                "smd_after": 0.2923,
+                "balance_status": "ACCEPTABLE"
+            }
+        },
+        "inverse_probability_weighting": {
+            "ate": -71.5951,
+            "standard_error": 75.2093,
+            "ci_95": [
+                -219.0053,
+                75.8151
+            ],
+            "p_value": 0.34112,
+            "weight_diagnostics": {
+                "trimmed_observations": 16,
+                "smd_before": 0.609,
+                "smd_after": 0.2923,
+                "balance_status": "ACCEPTABLE"
+            }
+        }
+    }
+}

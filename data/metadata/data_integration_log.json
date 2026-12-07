@@ -1,0 +1,178 @@
+[
+  {
+    "filename": "2011-IndiaStateDistSbDistTwnWrd-0000 (1).xlsx",
+    "action": "REJECTED_DUPLICATE",
+    "total_rows": 0,
+    "accepted_rows": 0,
+    "rejected_or_unmatched_rows": 0,
+    "unmatched_districts_sample": "",
+    "year_coverage": "N/A",
+    "notes": "Exact binary duplicate of 2011-IndiaStateDistSbDistTwnWrd-0000.xlsx",
+    "timestamp_utc": "2026-12-02T13:40:43.626939+00:00"
+  },
+  {
+    "filename": "maharashtra_flood_prevention_policies_2010_2026 (2).csv",
+    "action": "REJECTED_DUPLICATE",
+    "total_rows": 0,
+    "accepted_rows": 0,
+    "rejected_or_unmatched_rows": 0,
+    "unmatched_districts_sample": "",
+    "year_coverage": "N/A",
+    "notes": "Exact binary duplicate of maharashtra_flood_prevention_policies_2010_2026 (1).csv",
+    "timestamp_utc": "2026-12-02T13:40:43.626939+00:00"
+  },
+  {
+    "filename": "rainfall_manual_hr_maharashtra-sw_mh_1991_2020.csv",
+    "action": "SKIPPED_ALREADY_INGESTED",
+    "total_rows": 0,
+    "accepted_rows": 0,
+    "rejected_or_unmatched_rows": 0,
+    "unmatched_districts_sample": "",
+    "year_coverage": "N/A",
+    "notes": "Byte-identical to data/real/rainfall_manual_hr_maharashtra-sw_mh_1991_2020.csv",
+    "timestamp_utc": "2026-12-02T13:40:43.626939+00:00"
+  },
+  {
+    "filename": "rainfall_tel_hr_maharashtra_sw_mh_2021_2025.csv",
+    "action": "SKIPPED_ALREADY_INGESTED",
+    "total_rows": 0,
+    "accepted_rows": 0,
+    "rejected_or_unmatched_rows": 0,
+    "unmatched_districts_sample": "",
+    "year_coverage": "N/A",
+    "notes": "Byte-identical to data/real/rainfall_tel_hr_maharashtra_sw_mh_2021_2025.csv",
+    "timestamp_utc": "2026-12-02T13:40:43.626939+00:00"
+  },
+  {
+    "filename": "DFSI.csv",
+    "action": "REJECTED_UNVERIFIED_KEY",
+    "total_rows": 0,
+    "accepted_rows": 0,
+    "rejected_or_unmatched_rows": 0,
+    "unmatched_districts_sample": "",
+    "year_coverage": "N/A",
+    "notes": "Missing district identifier column (only Unnamed: 0, State_Name, DFSI)",
+    "timestamp_utc": "2026-12-02T13:40:43.626939+00:00"
+  },
+  {
+    "filename": "maharashtra_master_panel_2014_2023.csv",
+    "action": "REJECTED_COLLAPSED_GEO",
+    "total_rows": 0,
+    "accepted_rows": 0,
+    "rejected_or_unmatched_rows": 0,
+    "unmatched_districts_sample": "",
+    "year_coverage": "N/A",
+    "notes": "Derived Colab panel with 35 districts (collapses Mumbai City & Mumbai Suburban)",
+    "timestamp_utc": "2026-12-02T13:40:43.626939+00:00"
+  },
+  {
+    "filename": "maharashtra_policy_factor_eval_panel.csv",
+    "action": "REJECTED_COLLAPSED_GEO",
+    "total_rows": 0,
+    "accepted_rows": 0,
+    "rejected_or_unmatched_rows": 0,
+    "unmatched_districts_sample": "",
+    "year_coverage": "N/A",
+    "notes": "Derived Colab panel with 35 districts",
+    "timestamp_utc": "2026-12-02T13:40:43.626939+00:00"
+  },
+  {
+    "filename": "maharashtra_cafe_final_results.csv",
+    "action": "REJECTED_FORMULAIC_CATE",
+    "total_rows": 0,
+    "accepted_rows": 0,
+    "rejected_or_unmatched_rows": 0,
+    "unmatched_districts_sample": "",
+    "year_coverage": "N/A",
+    "notes": "Contains formulaic CATE from code.ipynb Cells 32-33",
+    "timestamp_utc": "2026-12-02T13:40:43.626939+00:00"
+  },
+  {
+    "filename": "maharashtra_district_cate_summary.csv",
+    "action": "REJECTED_FORMULAIC_CATE",
+    "total_rows": 0,
+    "accepted_rows": 0,
+    "rejected_or_unmatched_rows": 0,
+    "unmatched_districts_sample": "",
+    "year_coverage": "N/A",
+    "notes": "Aggregated from formulaic CATE",
+    "timestamp_utc": "2026-12-02T13:40:43.626939+00:00"
+  },
+  {
+    "filename": "cafe_model_summary.json",
+    "action": "REJECTED_FORMULAIC_CATE",
+    "total_rows": 0,
+    "accepted_rows": 0,
+    "rejected_or_unmatched_rows": 0,
+    "unmatched_districts_sample": "",
+    "year_coverage": "N/A",
+    "notes": "Derived from formulaic CATE",
+    "timestamp_utc": "2026-12-02T13:40:43.626939+00:00"
+  },
+  {
+    "filename": "India_Flood_Inventory_v3.csv",
+    "action": "DEFERRED_HISTORICAL",
+    "total_rows": 0,
+    "accepted_rows": 0,
+    "rejected_or_unmatched_rows": 0,
+    "unmatched_districts_sample": "",
+    "year_coverage": "N/A",
+    "notes": "MH events cover 1978-2003 (pre-2006 panel) with free-text damage",
+    "timestamp_utc": "2026-12-02T13:40:43.626939+00:00"
+  },
+  {
+    "filename": "parthparkhi21_17960744085916896.csv",
+    "action": "INTEGRATED",
+    "total_rows": 4284,
+    "accepted_rows": 4284,
+    "rejected_or_unmatched_rows": 0,
+    "unmatched_districts_sample": "",
+    "year_coverage": "2011-2021",
+    "notes": "Aggregated monthly MH rows to 374 district-years; 34 districts.",
+    "timestamp_utc": "2026-12-02T13:40:43.745870+00:00"
+  },
+  {
+    "filename": "parthparkhi21_17960744997298014.csv",
+    "action": "INTEGRATED",
+    "total_rows": 6242,
+    "accepted_rows": 6188,
+    "rejected_or_unmatched_rows": 54,
+    "unmatched_districts_sample": "Unknown Districts Of India",
+    "year_coverage": "2007-2022",
+    "notes": "Aggregated monthly MH groundwater to 544 district-years; 34 districts.",
+    "timestamp_utc": "2026-12-02T13:40:43.898544+00:00"
+  },
+  {
+    "filename": "river_discharge_manual_daily_maharashtra_sw_mh_2001_2025.csv",
+    "action": "INTEGRATED_TEMPORAL_CORRECTED",
+    "total_rows": 94575,
+    "accepted_rows": 94394,
+    "rejected_or_unmatched_rows": 181,
+    "unmatched_districts_sample": "",
+    "year_coverage": "2016-2025",
+    "notes": "Corrected temporal metadata from filename 2001-2025 to actual 2016-2025 observations.",
+    "timestamp_utc": "2026-12-02T13:40:44.356138+00:00"
+  },
+  {
+    "filename": "District_FloodedArea.csv",
+    "action": "INTEGRATED",
+    "total_rows": 732,
+    "accepted_rows": 36,
+    "rejected_or_unmatched_rows": 696,
+    "unmatched_districts_sample": "",
+    "year_coverage": "Static",
+    "notes": "Matched 36/36 MH districts (Mumbai City & Mumbai Suburban separate).",
+    "timestamp_utc": "2026-12-02T13:40:44.368282+00:00"
+  },
+  {
+    "filename": "2011-IndiaStateDistSbDistTwnWrd-0000.xlsx",
+    "action": "INTEGRATED",
+    "total_rows": 35,
+    "accepted_rows": 35,
+    "rejected_or_unmatched_rows": 0,
+    "unmatched_districts_sample": "",
+    "year_coverage": "2011",
+    "notes": "Extracted 35 MH districts (Palghar formed in 2014, left NaN).",
+    "timestamp_utc": "2026-12-02T13:42:21.568015+00:00"
+  }
+]

@@ -1,0 +1,37 @@
+district_id,district_name,division,minor_irrigation_command_ha,gross_cropped_area_ha,electric_pumps_count,watershed_villages_count,area_sq_km,mean_elevation_m,coastal,coastal_distance_km,baseline_rainfall_mm,historical_flood_risk,center_lat,center_lon
+MH_MUM,Mumbai City,Konkan,,,,,157.0,14.0,1,0.0,2422.0,High,18.96,72.82
+MH_MSU,Mumbai Suburban,Konkan,,,,,446.0,22.0,1,0.0,2450.0,High,19.13,72.88
+MH_THA,Thane,Konkan,10995.0,106.0,,,4214.0,35.0,1,5.0,2350.0,High,19.21,72.97
+MH_PAL,Palghar,Konkan,,,,,5344.0,45.0,1,2.0,2300.0,High,19.69,72.76
+MH_RAI,Raigad,Konkan,10234.0,25.0,15250.0,,7152.0,78.0,1,1.0,3100.0,Very High,18.51,73.18
+MH_RAT,Ratnagiri,Konkan,7183.0,,,,8208.0,110.0,1,0.0,3350.0,Very High,16.99,73.3
+MH_SIN,Sindhudurg,Konkan,10720.0,523.0,0.0,,5207.0,145.0,1,0.0,3280.0,High,16.03,73.68
+MH_PUN,Pune,Pune,26046.0,248.0,484.0,,15643.0,560.0,0,95.0,1100.0,High,18.52,73.85
+MH_SAT,Satara,Pune,67061.0,462.0,116658.0,,10480.0,740.0,0,70.0,1420.0,High,17.68,74.0
+MH_SAN,Sangli,Pune,60796.0,120.0,148186.0,508.0,8572.0,550.0,0,130.0,690.0,Very High,16.85,74.58
+MH_KOL,Kolhapur,Pune,14048.0,257.0,93993.0,,7685.0,570.0,0,65.0,1900.0,Very High,16.7,74.24
+MH_SOL,Solapur,Pune,48129.0,,,,14895.0,470.0,0,240.0,560.0,Moderate,17.65,75.9
+MH_NAS,Nashik,Nashik,27453.0,27.0,96209.0,,15530.0,600.0,0,110.0,1050.0,High,19.99,73.78
+MH_DHU,Dhule,Nashik,22154.0,31.0,11100.0,,8063.0,250.0,0,170.0,620.0,Moderate,20.9,74.77
+MH_NDB,Nandurbar,Nashik,529.1,33.0,37443.0,,5035.0,210.0,0,160.0,860.0,Moderate,21.37,74.24
+MH_JAL,Jalgaon,Nashik,1217.5,5.0,173612.0,,11765.0,210.0,0,230.0,720.0,Moderate,21.0,75.56
+MH_AHM,Ahilyanagar,Nashik,44900.0,148.0,3696.0,,17048.0,530.0,0,160.0,510.0,Moderate,19.09,74.74
+MH_CSN,Chhatrapati Sambhajinagar,Chhatrapati Sambhajinagar,6424.0,512.0,0.0,,10107.0,580.0,0,240.0,680.0,Moderate,19.87,75.34
+MH_JLN,Jalna,Chhatrapati Sambhajinagar,4519.0,200.0,3023.0,,7718.0,505.0,0,290.0,690.0,Low-Moderate,19.84,75.88
+MH_PAR,Parbhani,Chhatrapati Sambhajinagar,5537.0,28.0,70684.0,,6511.0,420.0,0,340.0,780.0,Moderate,19.26,76.77
+MH_HIN,Hingoli,Chhatrapati Sambhajinagar,4219.0,233.0,,,4526.0,450.0,0,380.0,890.0,Moderate,19.72,77.15
+MH_NED,Nanded,Chhatrapati Sambhajinagar,16035.0,58.0,89264.0,,10528.0,360.0,0,430.0,910.0,High,19.15,77.3
+MH_BEE,Beed,Chhatrapati Sambhajinagar,32850.0,0.0,214029.0,,10693.0,530.0,0,280.0,660.0,Moderate,18.98,75.76
+MH_LAT,Latur,Chhatrapati Sambhajinagar,19676.5,253.0,1585.0,,7157.0,630.0,0,330.0,770.0,Moderate,18.4,76.58
+MH_DHA,Dharashiv,Chhatrapati Sambhajinagar,13795.0,1015.0,111514.0,,7569.0,650.0,0,280.0,730.0,Low-Moderate,18.18,76.04
+MH_AMR,Amravati,Amravati,15593.0,44.0,35208.0,,12210.0,340.0,0,490.0,880.0,Moderate,20.93,77.75
+MH_AKO,Akola,Amravati,6596.0,65.0,36092.0,,5429.0,280.0,0,410.0,800.0,Moderate,20.7,77.0
+MH_WAS,Washim,Amravati,17922.0,168.0,7231.0,,5155.0,430.0,0,390.0,830.0,Low-Moderate,20.11,77.13
+MH_BUL,Buldhana,Amravati,13659.0,63.0,109470.0,,9661.0,580.0,0,320.0,750.0,Moderate,20.53,76.18
+MH_YAV,Yavatmal,Amravati,30598.0,4.0,6729.0,,13582.0,350.0,0,490.0,990.0,Moderate-High,20.39,78.12
+MH_NAG,Nagpur,Nagpur,9159.0,762.0,40141.0,,9892.0,310.0,0,570.0,1150.0,High,21.14,79.08
+MH_WAR,Wardha,Nagpur,11935.4,237.0,60355.0,,6309.0,270.0,0,530.0,1060.0,High,20.74,78.6
+MH_BHA,Bhandara,Nagpur,39302.0,177.0,15514.0,,3895.0,240.0,0,630.0,1330.0,Very High,21.17,79.65
+MH_GON,Gondia,Nagpur,40024.0,294.0,14808.0,,5431.0,300.0,0,680.0,1400.0,Very High,21.46,80.2
+MH_CHA,Chandrapur,Nagpur,9535.0,21.0,37310.0,,11443.0,190.0,0,580.0,1280.0,Very High,19.95,79.3
+MH_GAD,Gadchiroli,Nagpur,12472.6,427.0,1812.0,,14412.0,220.0,0,620.0,1470.0,Very High,20.18,80.0

@@ -1,0 +1,34 @@
+# CAFE-MH Backend Dockerfile
+FROM python:3.12-slim
+
+WORKDIR /app
+
+# Install system dependencies
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential \
+    curl \
+    graphviz \
+    libpq-dev \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install uv package manager
+COPY --from=ghcr.io/astral-sh/uv:latest /uv /bin/uv
+
+# Copy dependency definition
+COPY pyproject.toml .
+
+# Install dependencies into system environment
+RUN uv pip install --system -e .
+
+# Copy application source code
+COPY backend/ backend/
+COPY causal_engine/ causal_engine/
+COPY data/ data/
+COPY notebooks/ notebooks/
+
+# Generate master dataset if missing
+RUN python data/build_maharashtra_districts.py && python data/generator.py
+
+EXPOSE 8000
+
+CMD ["uvicorn", "backend.app.main:app", "--host", "0.0.0.0", "--port", "8000"]

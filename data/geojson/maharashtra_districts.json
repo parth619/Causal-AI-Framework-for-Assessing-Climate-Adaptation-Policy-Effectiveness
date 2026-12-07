@@ -1,0 +1,1704 @@
+{
+  "type": "FeatureCollection",
+  "name": "Maharashtra_36_Districts",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "MH_MUM",
+      "properties": {
+        "district_id": "MH_MUM",
+        "district_name": "Mumbai City",
+        "division": "Konkan",
+        "lgd_code": 485,
+        "census_code_2011": "519",
+        "area_sq_km": 157.0,
+        "mean_elevation_m": 14.0,
+        "coastal": true,
+        "coastal_distance_km": 0.0,
+        "river_basin": "Mithi / Ulhas coastal",
+        "historical_flood_risk": "High",
+        "baseline_rainfall_mm": 2422.0,
+        "center_lat": 18.96,
+        "center_lon": 72.82
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.5,
+              18.68
+            ],
+            [
+              73.14,
+              18.68
+            ],
+            [
+              73.14,
+              19.24
+            ],
+            [
+              72.5,
+              19.24
+            ],
+            [
+              72.5,
+              18.68
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_MSU",
+      "properties": {
+        "district_id": "MH_MSU",
+        "district_name": "Mumbai Suburban",
+        "division": "Konkan",
+        "lgd_code": 486,
+        "census_code_2011": "518",
+        "area_sq_km": 446.0,
+        "mean_elevation_m": 22.0,
+        "coastal": true,
+        "coastal_distance_km": 0.0,
+        "river_basin": "Mithi / Dahisar / Poisar",
+        "historical_flood_risk": "High",
+        "baseline_rainfall_mm": 2450.0,
+        "center_lat": 19.13,
+        "center_lon": 72.88
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.56,
+              18.85
+            ],
+            [
+              73.2,
+              18.85
+            ],
+            [
+              73.2,
+              19.41
+            ],
+            [
+              72.56,
+              19.41
+            ],
+            [
+              72.56,
+              18.85
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_THA",
+      "properties": {
+        "district_id": "MH_THA",
+        "district_name": "Thane",
+        "division": "Konkan",
+        "lgd_code": 497,
+        "census_code_2011": "517",
+        "area_sq_km": 4214.0,
+        "mean_elevation_m": 35.0,
+        "coastal": true,
+        "coastal_distance_km": 5.0,
+        "river_basin": "Ulhas / Vaitarna",
+        "historical_flood_risk": "High",
+        "baseline_rainfall_mm": 2350.0,
+        "center_lat": 19.21,
+        "center_lon": 72.97
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.65,
+              18.93
+            ],
+            [
+              73.29,
+              18.93
+            ],
+            [
+              73.29,
+              19.49
+            ],
+            [
+              72.65,
+              19.49
+            ],
+            [
+              72.65,
+              18.93
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_PAL",
+      "properties": {
+        "district_id": "MH_PAL",
+        "district_name": "Palghar",
+        "division": "Konkan",
+        "lgd_code": 664,
+        "census_code_2011": "517_P",
+        "area_sq_km": 5344.0,
+        "mean_elevation_m": 45.0,
+        "coastal": true,
+        "coastal_distance_km": 2.0,
+        "river_basin": "Vaitarna / Surya / Pinjal",
+        "historical_flood_risk": "High",
+        "baseline_rainfall_mm": 2300.0,
+        "center_lat": 19.69,
+        "center_lon": 72.76
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.44,
+              19.41
+            ],
+            [
+              73.08,
+              19.41
+            ],
+            [
+              73.08,
+              19.97
+            ],
+            [
+              72.44,
+              19.97
+            ],
+            [
+              72.44,
+              19.41
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_RAI",
+      "properties": {
+        "district_id": "MH_RAI",
+        "district_name": "Raigad",
+        "division": "Konkan",
+        "lgd_code": 490,
+        "census_code_2011": "520",
+        "area_sq_km": 7152.0,
+        "mean_elevation_m": 78.0,
+        "coastal": true,
+        "coastal_distance_km": 1.0,
+        "river_basin": "Amba / Kundalika / Savitri",
+        "historical_flood_risk": "Very High",
+        "baseline_rainfall_mm": 3100.0,
+        "center_lat": 18.51,
+        "center_lon": 73.18
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.86,
+              18.23
+            ],
+            [
+              73.5,
+              18.23
+            ],
+            [
+              73.5,
+              18.79
+            ],
+            [
+              72.86,
+              18.79
+            ],
+            [
+              72.86,
+              18.23
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_RAT",
+      "properties": {
+        "district_id": "MH_RAT",
+        "district_name": "Ratnagiri",
+        "division": "Konkan",
+        "lgd_code": 491,
+        "census_code_2011": "528",
+        "area_sq_km": 8208.0,
+        "mean_elevation_m": 110.0,
+        "coastal": true,
+        "coastal_distance_km": 0.0,
+        "river_basin": "Vashishti / Shastri / Kajali",
+        "historical_flood_risk": "Very High",
+        "baseline_rainfall_mm": 3350.0,
+        "center_lat": 16.99,
+        "center_lon": 73.3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.98,
+              16.71
+            ],
+            [
+              73.62,
+              16.71
+            ],
+            [
+              73.62,
+              17.27
+            ],
+            [
+              72.98,
+              17.27
+            ],
+            [
+              72.98,
+              16.71
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_SIN",
+      "properties": {
+        "district_id": "MH_SIN",
+        "district_name": "Sindhudurg",
+        "division": "Konkan",
+        "lgd_code": 494,
+        "census_code_2011": "529",
+        "area_sq_km": 5207.0,
+        "mean_elevation_m": 145.0,
+        "coastal": true,
+        "coastal_distance_km": 0.0,
+        "river_basin": "Terekhol / Karli / Gad",
+        "historical_flood_risk": "High",
+        "baseline_rainfall_mm": 3280.0,
+        "center_lat": 16.03,
+        "center_lon": 73.68
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.36,
+              15.75
+            ],
+            [
+              74.0,
+              15.75
+            ],
+            [
+              74.0,
+              16.31
+            ],
+            [
+              73.36,
+              16.31
+            ],
+            [
+              73.36,
+              15.75
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_PUN",
+      "properties": {
+        "district_id": "MH_PUN",
+        "district_name": "Pune",
+        "division": "Pune",
+        "lgd_code": 489,
+        "census_code_2011": "521",
+        "area_sq_km": 15643.0,
+        "mean_elevation_m": 560.0,
+        "coastal": false,
+        "coastal_distance_km": 95.0,
+        "river_basin": "Mula-Mutha / Bhima / Nira",
+        "historical_flood_risk": "High",
+        "baseline_rainfall_mm": 1100.0,
+        "center_lat": 18.52,
+        "center_lon": 73.85
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.53,
+              18.24
+            ],
+            [
+              74.17,
+              18.24
+            ],
+            [
+              74.17,
+              18.8
+            ],
+            [
+              73.53,
+              18.8
+            ],
+            [
+              73.53,
+              18.24
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_SAT",
+      "properties": {
+        "district_id": "MH_SAT",
+        "district_name": "Satara",
+        "division": "Pune",
+        "lgd_code": 493,
+        "census_code_2011": "527",
+        "area_sq_km": 10480.0,
+        "mean_elevation_m": 740.0,
+        "coastal": false,
+        "coastal_distance_km": 70.0,
+        "river_basin": "Krishna / Koyna / Venna",
+        "historical_flood_risk": "High",
+        "baseline_rainfall_mm": 1420.0,
+        "center_lat": 17.68,
+        "center_lon": 74.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.68,
+              17.4
+            ],
+            [
+              74.32,
+              17.4
+            ],
+            [
+              74.32,
+              17.96
+            ],
+            [
+              73.68,
+              17.96
+            ],
+            [
+              73.68,
+              17.4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_SAN",
+      "properties": {
+        "district_id": "MH_SAN",
+        "district_name": "Sangli",
+        "division": "Pune",
+        "lgd_code": 492,
+        "census_code_2011": "531",
+        "area_sq_km": 8572.0,
+        "mean_elevation_m": 550.0,
+        "coastal": false,
+        "coastal_distance_km": 130.0,
+        "river_basin": "Krishna / Warna",
+        "historical_flood_risk": "Very High",
+        "baseline_rainfall_mm": 690.0,
+        "center_lat": 16.85,
+        "center_lon": 74.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.26,
+              16.57
+            ],
+            [
+              74.9,
+              16.57
+            ],
+            [
+              74.9,
+              17.13
+            ],
+            [
+              74.26,
+              17.13
+            ],
+            [
+              74.26,
+              16.57
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_KOL",
+      "properties": {
+        "district_id": "MH_KOL",
+        "district_name": "Kolhapur",
+        "division": "Pune",
+        "lgd_code": 483,
+        "census_code_2011": "530",
+        "area_sq_km": 7685.0,
+        "mean_elevation_m": 570.0,
+        "coastal": false,
+        "coastal_distance_km": 65.0,
+        "river_basin": "Panchaganga / Krishna / Dudhganga",
+        "historical_flood_risk": "Very High",
+        "baseline_rainfall_mm": 1900.0,
+        "center_lat": 16.7,
+        "center_lon": 74.24
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.92,
+              16.42
+            ],
+            [
+              74.56,
+              16.42
+            ],
+            [
+              74.56,
+              16.98
+            ],
+            [
+              73.92,
+              16.98
+            ],
+            [
+              73.92,
+              16.42
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_SOL",
+      "properties": {
+        "district_id": "MH_SOL",
+        "district_name": "Solapur",
+        "division": "Pune",
+        "lgd_code": 496,
+        "census_code_2011": "526",
+        "area_sq_km": 14895.0,
+        "mean_elevation_m": 470.0,
+        "coastal": false,
+        "coastal_distance_km": 240.0,
+        "river_basin": "Bhima / Sina",
+        "historical_flood_risk": "Moderate",
+        "baseline_rainfall_mm": 560.0,
+        "center_lat": 17.65,
+        "center_lon": 75.9
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.58,
+              17.37
+            ],
+            [
+              76.22,
+              17.37
+            ],
+            [
+              76.22,
+              17.93
+            ],
+            [
+              75.58,
+              17.93
+            ],
+            [
+              75.58,
+              17.37
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_NAS",
+      "properties": {
+        "district_id": "MH_NAS",
+        "district_name": "Nashik",
+        "division": "Nashik",
+        "lgd_code": 487,
+        "census_code_2011": "516",
+        "area_sq_km": 15530.0,
+        "mean_elevation_m": 600.0,
+        "coastal": false,
+        "coastal_distance_km": 110.0,
+        "river_basin": "Godavari / Girna / Darna",
+        "historical_flood_risk": "High",
+        "baseline_rainfall_mm": 1050.0,
+        "center_lat": 19.99,
+        "center_lon": 73.78
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.46,
+              19.71
+            ],
+            [
+              74.1,
+              19.71
+            ],
+            [
+              74.1,
+              20.27
+            ],
+            [
+              73.46,
+              20.27
+            ],
+            [
+              73.46,
+              19.71
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_DHU",
+      "properties": {
+        "district_id": "MH_DHU",
+        "district_name": "Dhule",
+        "division": "Nashik",
+        "lgd_code": 479,
+        "census_code_2011": "514",
+        "area_sq_km": 8063.0,
+        "mean_elevation_m": 250.0,
+        "coastal": false,
+        "coastal_distance_km": 170.0,
+        "river_basin": "Tapi / Panzara",
+        "historical_flood_risk": "Moderate",
+        "baseline_rainfall_mm": 620.0,
+        "center_lat": 20.9,
+        "center_lon": 74.77
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.45,
+              20.62
+            ],
+            [
+              75.09,
+              20.62
+            ],
+            [
+              75.09,
+              21.18
+            ],
+            [
+              74.45,
+              21.18
+            ],
+            [
+              74.45,
+              20.62
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_NDB",
+      "properties": {
+        "district_id": "MH_NDB",
+        "district_name": "Nandurbar",
+        "division": "Nashik",
+        "lgd_code": 488,
+        "census_code_2011": "513",
+        "area_sq_km": 5035.0,
+        "mean_elevation_m": 210.0,
+        "coastal": false,
+        "coastal_distance_km": 160.0,
+        "river_basin": "Tapi / Narmada",
+        "historical_flood_risk": "Moderate",
+        "baseline_rainfall_mm": 860.0,
+        "center_lat": 21.37,
+        "center_lon": 74.24
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.92,
+              21.09
+            ],
+            [
+              74.56,
+              21.09
+            ],
+            [
+              74.56,
+              21.65
+            ],
+            [
+              73.92,
+              21.65
+            ],
+            [
+              73.92,
+              21.09
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_JAL",
+      "properties": {
+        "district_id": "MH_JAL",
+        "district_name": "Jalgaon",
+        "division": "Nashik",
+        "lgd_code": 481,
+        "census_code_2011": "515",
+        "area_sq_km": 11765.0,
+        "mean_elevation_m": 210.0,
+        "coastal": false,
+        "coastal_distance_km": 230.0,
+        "river_basin": "Tapi / Girna / Waghur",
+        "historical_flood_risk": "Moderate",
+        "baseline_rainfall_mm": 720.0,
+        "center_lat": 21.0,
+        "center_lon": 75.56
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.24,
+              20.72
+            ],
+            [
+              75.88,
+              20.72
+            ],
+            [
+              75.88,
+              21.28
+            ],
+            [
+              75.24,
+              21.28
+            ],
+            [
+              75.24,
+              20.72
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_AHM",
+      "properties": {
+        "district_id": "MH_AHM",
+        "district_name": "Ahilyanagar",
+        "division": "Nashik",
+        "lgd_code": 475,
+        "census_code_2011": "522",
+        "area_sq_km": 17048.0,
+        "mean_elevation_m": 530.0,
+        "coastal": false,
+        "coastal_distance_km": 160.0,
+        "river_basin": "Godavari / Pravara / Mula",
+        "historical_flood_risk": "Moderate",
+        "baseline_rainfall_mm": 510.0,
+        "center_lat": 19.09,
+        "center_lon": 74.74
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.42,
+              18.81
+            ],
+            [
+              75.06,
+              18.81
+            ],
+            [
+              75.06,
+              19.37
+            ],
+            [
+              74.42,
+              19.37
+            ],
+            [
+              74.42,
+              18.81
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_CSN",
+      "properties": {
+        "district_id": "MH_CSN",
+        "district_name": "Chhatrapati Sambhajinagar",
+        "division": "Chhatrapati Sambhajinagar",
+        "lgd_code": 476,
+        "census_code_2011": "523",
+        "area_sq_km": 10107.0,
+        "mean_elevation_m": 580.0,
+        "coastal": false,
+        "coastal_distance_km": 240.0,
+        "river_basin": "Godavari / Shivana / Kham",
+        "historical_flood_risk": "Moderate",
+        "baseline_rainfall_mm": 680.0,
+        "center_lat": 19.87,
+        "center_lon": 75.34
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.02,
+              19.59
+            ],
+            [
+              75.66,
+              19.59
+            ],
+            [
+              75.66,
+              20.15
+            ],
+            [
+              75.02,
+              20.15
+            ],
+            [
+              75.02,
+              19.59
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_JLN",
+      "properties": {
+        "district_id": "MH_JLN",
+        "district_name": "Jalna",
+        "division": "Chhatrapati Sambhajinagar",
+        "lgd_code": 482,
+        "census_code_2011": "524",
+        "area_sq_km": 7718.0,
+        "mean_elevation_m": 505.0,
+        "coastal": false,
+        "coastal_distance_km": 290.0,
+        "river_basin": "Godavari / Kundalika / Dudhana",
+        "historical_flood_risk": "Low-Moderate",
+        "baseline_rainfall_mm": 690.0,
+        "center_lat": 19.84,
+        "center_lon": 75.88
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.56,
+              19.56
+            ],
+            [
+              76.2,
+              19.56
+            ],
+            [
+              76.2,
+              20.12
+            ],
+            [
+              75.56,
+              20.12
+            ],
+            [
+              75.56,
+              19.56
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_PAR",
+      "properties": {
+        "district_id": "MH_PAR",
+        "district_name": "Parbhani",
+        "division": "Chhatrapati Sambhajinagar",
+        "lgd_code": 489,
+        "census_code_2011": "525",
+        "area_sq_km": 6511.0,
+        "mean_elevation_m": 420.0,
+        "coastal": false,
+        "coastal_distance_km": 340.0,
+        "river_basin": "Godavari / Dudhana / Purna",
+        "historical_flood_risk": "Moderate",
+        "baseline_rainfall_mm": 780.0,
+        "center_lat": 19.26,
+        "center_lon": 76.77
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.45,
+              18.98
+            ],
+            [
+              77.09,
+              18.98
+            ],
+            [
+              77.09,
+              19.54
+            ],
+            [
+              76.45,
+              19.54
+            ],
+            [
+              76.45,
+              18.98
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_HIN",
+      "properties": {
+        "district_id": "MH_HIN",
+        "district_name": "Hingoli",
+        "division": "Chhatrapati Sambhajinagar",
+        "lgd_code": 480,
+        "census_code_2011": "512",
+        "area_sq_km": 4526.0,
+        "mean_elevation_m": 450.0,
+        "coastal": false,
+        "coastal_distance_km": 380.0,
+        "river_basin": "Kayadhu / Penganga",
+        "historical_flood_risk": "Moderate",
+        "baseline_rainfall_mm": 890.0,
+        "center_lat": 19.72,
+        "center_lon": 77.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.83,
+              19.44
+            ],
+            [
+              77.47,
+              19.44
+            ],
+            [
+              77.47,
+              20.0
+            ],
+            [
+              76.83,
+              20.0
+            ],
+            [
+              76.83,
+              19.44
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_NED",
+      "properties": {
+        "district_id": "MH_NED",
+        "district_name": "Nanded",
+        "division": "Chhatrapati Sambhajinagar",
+        "lgd_code": 486,
+        "census_code_2011": "511",
+        "area_sq_km": 10528.0,
+        "mean_elevation_m": 360.0,
+        "coastal": false,
+        "coastal_distance_km": 430.0,
+        "river_basin": "Godavari / Manjara / Penganga",
+        "historical_flood_risk": "High",
+        "baseline_rainfall_mm": 910.0,
+        "center_lat": 19.15,
+        "center_lon": 77.3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.98,
+              18.87
+            ],
+            [
+              77.62,
+              18.87
+            ],
+            [
+              77.62,
+              19.43
+            ],
+            [
+              76.98,
+              19.43
+            ],
+            [
+              76.98,
+              18.87
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_BEE",
+      "properties": {
+        "district_id": "MH_BEE",
+        "district_name": "Beed",
+        "division": "Chhatrapati Sambhajinagar",
+        "lgd_code": 477,
+        "census_code_2011": "525",
+        "area_sq_km": 10693.0,
+        "mean_elevation_m": 530.0,
+        "coastal": false,
+        "coastal_distance_km": 280.0,
+        "river_basin": "Godavari / Bindusara / Sina",
+        "historical_flood_risk": "Moderate",
+        "baseline_rainfall_mm": 660.0,
+        "center_lat": 18.98,
+        "center_lon": 75.76
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.44,
+              18.7
+            ],
+            [
+              76.08,
+              18.7
+            ],
+            [
+              76.08,
+              19.26
+            ],
+            [
+              75.44,
+              19.26
+            ],
+            [
+              75.44,
+              18.7
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_LAT",
+      "properties": {
+        "district_id": "MH_LAT",
+        "district_name": "Latur",
+        "division": "Chhatrapati Sambhajinagar",
+        "lgd_code": 484,
+        "census_code_2011": "532",
+        "area_sq_km": 7157.0,
+        "mean_elevation_m": 630.0,
+        "coastal": false,
+        "coastal_distance_km": 330.0,
+        "river_basin": "Manjara / Terna",
+        "historical_flood_risk": "Moderate",
+        "baseline_rainfall_mm": 770.0,
+        "center_lat": 18.4,
+        "center_lon": 76.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.26,
+              18.12
+            ],
+            [
+              76.9,
+              18.12
+            ],
+            [
+              76.9,
+              18.68
+            ],
+            [
+              76.26,
+              18.68
+            ],
+            [
+              76.26,
+              18.12
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_DHA",
+      "properties": {
+        "district_id": "MH_DHA",
+        "district_name": "Dharashiv",
+        "division": "Chhatrapati Sambhajinagar",
+        "lgd_code": 490,
+        "census_code_2011": "533",
+        "area_sq_km": 7569.0,
+        "mean_elevation_m": 650.0,
+        "coastal": false,
+        "coastal_distance_km": 280.0,
+        "river_basin": "Manjara / Sina / Bori",
+        "historical_flood_risk": "Low-Moderate",
+        "baseline_rainfall_mm": 730.0,
+        "center_lat": 18.18,
+        "center_lon": 76.04
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.72,
+              17.9
+            ],
+            [
+              76.36,
+              17.9
+            ],
+            [
+              76.36,
+              18.46
+            ],
+            [
+              75.72,
+              18.46
+            ],
+            [
+              75.72,
+              17.9
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_AMR",
+      "properties": {
+        "district_id": "MH_AMR",
+        "district_name": "Amravati",
+        "division": "Amravati",
+        "lgd_code": 474,
+        "census_code_2011": "503",
+        "area_sq_km": 12210.0,
+        "mean_elevation_m": 340.0,
+        "coastal": false,
+        "coastal_distance_km": 490.0,
+        "river_basin": "Wardha / Purna / Tapi",
+        "historical_flood_risk": "Moderate",
+        "baseline_rainfall_mm": 880.0,
+        "center_lat": 20.93,
+        "center_lon": 77.75
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.43,
+              20.65
+            ],
+            [
+              78.07,
+              20.65
+            ],
+            [
+              78.07,
+              21.21
+            ],
+            [
+              77.43,
+              21.21
+            ],
+            [
+              77.43,
+              20.65
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_AKO",
+      "properties": {
+        "district_id": "MH_AKO",
+        "district_name": "Akola",
+        "division": "Amravati",
+        "lgd_code": 473,
+        "census_code_2011": "501",
+        "area_sq_km": 5429.0,
+        "mean_elevation_m": 280.0,
+        "coastal": false,
+        "coastal_distance_km": 410.0,
+        "river_basin": "Morna / Purna / Katepurna",
+        "historical_flood_risk": "Moderate",
+        "baseline_rainfall_mm": 800.0,
+        "center_lat": 20.7,
+        "center_lon": 77.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.68,
+              20.42
+            ],
+            [
+              77.32,
+              20.42
+            ],
+            [
+              77.32,
+              20.98
+            ],
+            [
+              76.68,
+              20.98
+            ],
+            [
+              76.68,
+              20.42
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_WAS",
+      "properties": {
+        "district_id": "MH_WAS",
+        "district_name": "Washim",
+        "division": "Amravati",
+        "lgd_code": 498,
+        "census_code_2011": "502",
+        "area_sq_km": 5155.0,
+        "mean_elevation_m": 430.0,
+        "coastal": false,
+        "coastal_distance_km": 390.0,
+        "river_basin": "Penganga / Katepurna / Aran",
+        "historical_flood_risk": "Low-Moderate",
+        "baseline_rainfall_mm": 830.0,
+        "center_lat": 20.11,
+        "center_lon": 77.13
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.81,
+              19.83
+            ],
+            [
+              77.45,
+              19.83
+            ],
+            [
+              77.45,
+              20.39
+            ],
+            [
+              76.81,
+              20.39
+            ],
+            [
+              76.81,
+              19.83
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_BUL",
+      "properties": {
+        "district_id": "MH_BUL",
+        "district_name": "Buldhana",
+        "division": "Amravati",
+        "lgd_code": 478,
+        "census_code_2011": "500",
+        "area_sq_km": 9661.0,
+        "mean_elevation_m": 580.0,
+        "coastal": false,
+        "coastal_distance_km": 320.0,
+        "river_basin": "Purna / Penganga",
+        "historical_flood_risk": "Moderate",
+        "baseline_rainfall_mm": 750.0,
+        "center_lat": 20.53,
+        "center_lon": 76.18
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.86,
+              20.25
+            ],
+            [
+              76.5,
+              20.25
+            ],
+            [
+              76.5,
+              20.81
+            ],
+            [
+              75.86,
+              20.81
+            ],
+            [
+              75.86,
+              20.25
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_YAV",
+      "properties": {
+        "district_id": "MH_YAV",
+        "district_name": "Yavatmal",
+        "division": "Amravati",
+        "lgd_code": 499,
+        "census_code_2011": "504",
+        "area_sq_km": 13582.0,
+        "mean_elevation_m": 350.0,
+        "coastal": false,
+        "coastal_distance_km": 490.0,
+        "river_basin": "Wardha / Penganga / Arunavati",
+        "historical_flood_risk": "Moderate-High",
+        "baseline_rainfall_mm": 990.0,
+        "center_lat": 20.39,
+        "center_lon": 78.12
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.8,
+              20.11
+            ],
+            [
+              78.44,
+              20.11
+            ],
+            [
+              78.44,
+              20.67
+            ],
+            [
+              77.8,
+              20.67
+            ],
+            [
+              77.8,
+              20.11
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_NAG",
+      "properties": {
+        "district_id": "MH_NAG",
+        "district_name": "Nagpur",
+        "division": "Nagpur",
+        "lgd_code": 485,
+        "census_code_2011": "505",
+        "area_sq_km": 9892.0,
+        "mean_elevation_m": 310.0,
+        "coastal": false,
+        "coastal_distance_km": 570.0,
+        "river_basin": "Kanhan / Pench / Nag / Wardha",
+        "historical_flood_risk": "High",
+        "baseline_rainfall_mm": 1150.0,
+        "center_lat": 21.14,
+        "center_lon": 79.08
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.76,
+              20.86
+            ],
+            [
+              79.4,
+              20.86
+            ],
+            [
+              79.4,
+              21.42
+            ],
+            [
+              78.76,
+              21.42
+            ],
+            [
+              78.76,
+              20.86
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_WAR",
+      "properties": {
+        "district_id": "MH_WAR",
+        "district_name": "Wardha",
+        "division": "Nagpur",
+        "lgd_code": 500,
+        "census_code_2011": "506",
+        "area_sq_km": 6309.0,
+        "mean_elevation_m": 270.0,
+        "coastal": false,
+        "coastal_distance_km": 530.0,
+        "river_basin": "Wardha / Yashoda / Wunna",
+        "historical_flood_risk": "High",
+        "baseline_rainfall_mm": 1060.0,
+        "center_lat": 20.74,
+        "center_lon": 78.6
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.28,
+              20.46
+            ],
+            [
+              78.92,
+              20.46
+            ],
+            [
+              78.92,
+              21.02
+            ],
+            [
+              78.28,
+              21.02
+            ],
+            [
+              78.28,
+              20.46
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_BHA",
+      "properties": {
+        "district_id": "MH_BHA",
+        "district_name": "Bhandara",
+        "division": "Nagpur",
+        "lgd_code": 476,
+        "census_code_2011": "507",
+        "area_sq_km": 3895.0,
+        "mean_elevation_m": 240.0,
+        "coastal": false,
+        "coastal_distance_km": 630.0,
+        "river_basin": "Wainganga / Bawanthadi",
+        "historical_flood_risk": "Very High",
+        "baseline_rainfall_mm": 1330.0,
+        "center_lat": 21.17,
+        "center_lon": 79.65
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.33,
+              20.89
+            ],
+            [
+              79.97,
+              20.89
+            ],
+            [
+              79.97,
+              21.45
+            ],
+            [
+              79.33,
+              21.45
+            ],
+            [
+              79.33,
+              20.89
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_GON",
+      "properties": {
+        "district_id": "MH_GON",
+        "district_name": "Gondia",
+        "division": "Nagpur",
+        "lgd_code": 479,
+        "census_code_2011": "508",
+        "area_sq_km": 5431.0,
+        "mean_elevation_m": 300.0,
+        "coastal": false,
+        "coastal_distance_km": 680.0,
+        "river_basin": "Wainganga / Bagh / Chulband",
+        "historical_flood_risk": "Very High",
+        "baseline_rainfall_mm": 1400.0,
+        "center_lat": 21.46,
+        "center_lon": 80.2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.88,
+              21.18
+            ],
+            [
+              80.52,
+              21.18
+            ],
+            [
+              80.52,
+              21.74
+            ],
+            [
+              79.88,
+              21.74
+            ],
+            [
+              79.88,
+              21.18
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_CHA",
+      "properties": {
+        "district_id": "MH_CHA",
+        "district_name": "Chandrapur",
+        "division": "Nagpur",
+        "lgd_code": 477,
+        "census_code_2011": "509",
+        "area_sq_km": 11443.0,
+        "mean_elevation_m": 190.0,
+        "coastal": false,
+        "coastal_distance_km": 580.0,
+        "river_basin": "Wardha / Wainganga / Erai",
+        "historical_flood_risk": "Very High",
+        "baseline_rainfall_mm": 1280.0,
+        "center_lat": 19.95,
+        "center_lon": 79.3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.98,
+              19.67
+            ],
+            [
+              79.62,
+              19.67
+            ],
+            [
+              79.62,
+              20.23
+            ],
+            [
+              78.98,
+              20.23
+            ],
+            [
+              78.98,
+              19.67
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_GAD",
+      "properties": {
+        "district_id": "MH_GAD",
+        "district_name": "Gadchiroli",
+        "division": "Nagpur",
+        "lgd_code": 478,
+        "census_code_2011": "510",
+        "area_sq_km": 14412.0,
+        "mean_elevation_m": 220.0,
+        "coastal": false,
+        "coastal_distance_km": 620.0,
+        "river_basin": "Godavari / Pranhita / Wainganga / Indravati",
+        "historical_flood_risk": "Very High",
+        "baseline_rainfall_mm": 1470.0,
+        "center_lat": 20.18,
+        "center_lon": 80.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.68,
+              19.9
+            ],
+            [
+              80.32,
+              19.9
+            ],
+            [
+              80.32,
+              20.46
+            ],
+            [
+              79.68,
+              20.46
+            ],
+            [
+              79.68,
+              19.9
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

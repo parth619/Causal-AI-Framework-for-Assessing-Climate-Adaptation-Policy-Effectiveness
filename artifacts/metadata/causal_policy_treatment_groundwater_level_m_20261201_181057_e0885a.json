@@ -1,0 +1,9 @@
+{
+  "run_id": "causal_policy_treatment_groundwater_level_m_20261201_181057_e0885a",
+  "dataset_version": "2.0.0",
+  "is_synthetic": false,
+  "sample_size": 510,
+  "treated_units": 237,
+  "control_units": 273,
+  "timestamp_utc": "2026-12-01T18:10:57.373512+00:00"
+}

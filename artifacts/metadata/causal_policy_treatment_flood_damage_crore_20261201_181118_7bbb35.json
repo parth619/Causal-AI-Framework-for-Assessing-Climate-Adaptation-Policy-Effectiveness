@@ -1,0 +1,9 @@
+{
+  "run_id": "causal_policy_treatment_flood_damage_crore_20261201_181118_7bbb35",
+  "dataset_version": "synthetic_demo_1.0",
+  "is_synthetic": true,
+  "sample_size": 720,
+  "treated_units": 412,
+  "control_units": 308,
+  "timestamp_utc": "2026-12-01T18:11:18.447118+00:00"
+}

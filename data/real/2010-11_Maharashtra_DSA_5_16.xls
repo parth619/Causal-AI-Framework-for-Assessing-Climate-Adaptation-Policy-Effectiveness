@@ -1,0 +1,663 @@
+
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<style>
+<!--
+.l {text-align: left }
+.c {text-align: center }
+.r {text-align: right }
+.d {text-align: right }
+.j {text-align: justify }
+.t {vertical-align: top }
+.m {vertical-align: middle }
+.b {vertical-align: bottom }
+TD, TH {vertical-align: top }
+.stacked_cell{padding: 0 }
+-->
+</style>
+<meta name="Generator" content="SAS Software Version 9.3, see www.sas.com">
+<meta http-equiv="Content-type" content="charset=iso-8859-1">
+<title>SAS Output</title>
+<style type="text/css">
+<!--
+body {
+  background-color: #FFFFFF;
+  color: #000000;
+}
+h1 {
+  font-family: calibri;
+  font-size: large;
+  font-weight: bold;
+}
+h2, h3, h4, h5, h6 {
+  color: #000000;
+  font-family: 'Thorndale AMT', 'Times Roman';
+  font-size: 12pt;
+  font-style: italic;
+  font-weight: bold;
+}
+table {
+  border: 1px solid #000000;
+  border-spacing: 0px;
+}
+pre {
+  border: 1px solid #000000;
+  border-collapse: separate;
+  border-spacing: 1px;
+  color: #000000;
+  font-family: 'SAS Monospace', 'Cumberland AMT', Courier;
+  font-size: 6.7pt;
+  font-style: normal;
+  font-weight: normal;
+  padding: 7px;
+}
+td {
+  color: #000000;
+  font-family: calibri;
+  font-size: x-small;
+}
+th {
+  background-color: #A9D0F5;
+  color: #000000;
+  font-family: calibri;
+  font-size: medium;
+  font-weight: bold;
+}
+.l {text-align: left }
+.c {text-align: center }
+.r {text-align: right }
+.d {text-align: right }
+.j {text-align: justify }
+.t {vertical-align: top }
+.m {vertical-align: middle }
+.b {vertical-align: bottom }
+TD, TH {vertical-align: top }
+.stacked_cell{padding: 0 }
+-->
+</style>
+<script language="javascript" type="text/javascript">
+<!-- 
+function startup(){
+
+}
+function shutdown(){
+
+}
+
+//-->
+</script>
+
+ <!--[if gte mso 9]><xml>
+ <x:ExcelWorkbook>
+ <x:ExcelWorksheets>
+ <x:ExcelWorksheet>
+ <x:Name>Sheet1</x:Name>
+ <x:WorksheetOptions>
+ <x:Zoom>100</x:Zoom>
+ <x:Selected/>
+ <x:Panes>
+ <x:Pane>
+ <x:Number>3</x:Number>
+ <x:ActiveCol>1</x:ActiveCol>
+ </x:Pane>
+ </x:Panes>
+ <x:ProtectContents>False</x:ProtectContents>
+ <x:ProtectObjects>False</x:ProtectObjects>
+ <x:ProtectScenarios>False</x:ProtectScenarios>
+ </x:WorksheetOptions>
+ </x:ExcelWorksheet> 
+ <x:WindowHeight>8070</x:WindowHeight> 
+ <x:WindowWidth>10380</x:WindowWidth> 
+ <x:WindowTopX>480</x:WindowTopX> 
+ <x:WindowTopY>120</x:WindowTopY> 
+ <x:ProtectStructure>False</x:ProtectStructure> 
+ <x:ProtectWindows>False</x:ProtectWindows>
+ </x:ExcelWorkbook>
+ </xml><![endif]--> 
+</head>
+<body onload="startup()" onunload="shutdown()">
+
+<script language="javascript" type="text/javascript">
+<!-- 
+var _info = navigator.userAgent
+var _ie = (_info.indexOf("MSIE") > 0
+          && _info.indexOf("Win") > 0
+          && _info.indexOf("Windows 3.1") < 0);
+var _ie64 = _info.indexOf("x64") > 0
+
+//-->
+</script>
+
+<div class="branch">
+<a name="IDX"></a>
+<h1 class="c">Irrigation and lift irrigation facilities availables in the district                                                                                                                                    </h1>
+<h1 class="r">Report : Yearly</h1>
+<h1 class="l">State : Maharashtra</h1>
+<h1 class="r">Reporting Year : 2010-11</h1>
+<div>
+<div align="center">
+<table cellspacing="0" cellpadding="5" border="1" bordercolor="#000000" summary="Procedure Report: Detailed andor summarized report">
+<colgroup>
+<col>
+<col>
+<col>
+<col>
+<col>
+<col>
+<col>
+<col>
+<col>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="c">&nbsp;</th>
+<th colspan="9" scope="colgroup" class="c">Irrigation Facilities (No.)</th>
+<th colspan="2" scope="colgroup" class="c">&nbsp;</th>
+</tr>
+<tr>
+<th colspan="3" scope="colgroup" class="c">&nbsp;</th>
+<th colspan="2" scope="colgroup" class="c">Minor Irrigation Projects</th>
+<th colspan="5" scope="colgroup" class="c">&nbsp;</th>
+<th colspan="2" scope="colgroup" class="c">Agriculture Pumps</th>
+</tr>
+<tr>
+<th scope="col" class="c">District</th>
+<th scope="col" class="c">Major Projects</th>
+<th scope="col" class="c">Medium Projects</th>
+<th scope="col" class="c">State</th>
+<th scope="col" class="c">Local</th>
+<th scope="col" class="c">Percolation Tanks</th>
+<th scope="col" class="c">Kolhapur Type Weires</th>
+<th scope="col" class="c">Underground  Storage <br> Tanks</th>
+<th scope="col" class="c">Lift Irrigation Scheme</th>
+<th scope="col" class="c">Wells</th>
+<th scope="col" class="c">Diesel Pumps</th>
+<th scope="col" class="c">Electric Pumps</th>
+</tr>
+<tr>
+<th scope="col" class="c">1</th>
+<th scope="col" class="c">2</th>
+<th scope="col" class="c">3</th>
+<th scope="col" class="c">4</th>
+<th scope="col" class="c">5</th>
+<th scope="col" class="c">6</th>
+<th scope="col" class="c">7</th>
+<th scope="col" class="c">8</th>
+<th scope="col" class="c">8</th>
+<th scope="col" class="c">9</th>
+<th scope="col" class="c">10</th>
+<th scope="col" class="c"> 11 </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="l">Nandurbar</td>
+<td class="r">         0</td>
+<td class="r">         8</td>
+<td class="r">         2</td>
+<td class="r">        40</td>
+<td class="r">         0</td>
+<td class="r">        33</td>
+<td class="r">       106</td>
+<td class="r">         5</td>
+<td class="r">       809</td>
+<td class="r">      2056</td>
+<td class="r">     37443</td>
+</tr>
+<tr>
+<td class="l">Dhule</td>
+<td class="r">         0</td>
+<td class="r">        12</td>
+<td class="r">         7</td>
+<td class="r">         2</td>
+<td class="r">      1230</td>
+<td class="r">        31</td>
+<td class="r">       978</td>
+<td class="r">        44</td>
+<td class="r">     17477</td>
+<td class="r">       725</td>
+<td class="r">     11100</td>
+</tr>
+<tr>
+<td class="l">Jalgaon</td>
+<td class="r">         2</td>
+<td class="r">        14</td>
+<td class="r">        79</td>
+<td class="r">         0</td>
+<td class="r">        38</td>
+<td class="r">         5</td>
+<td class="r">        27</td>
+<td class="r">         2</td>
+<td class="r">     28016</td>
+<td class="r">      1491</td>
+<td class="r">    173612</td>
+</tr>
+<tr>
+<td class="l">Buldana</td>
+<td class="r">         3</td>
+<td class="r">         9</td>
+<td class="r">        75</td>
+<td class="r">        14</td>
+<td class="r">        89</td>
+<td class="r">        63</td>
+<td class="r">         0</td>
+<td class="r">         6</td>
+<td class="r">         0</td>
+<td class="r">         0</td>
+<td class="r">    109470</td>
+</tr>
+<tr>
+<td class="l">Akola</td>
+<td class="r">         2</td>
+<td class="r">         3</td>
+<td class="r">        33</td>
+<td class="r">         7</td>
+<td class="r">        12</td>
+<td class="r">        65</td>
+<td class="r">         3</td>
+<td class="r">         0</td>
+<td class="r">     16084</td>
+<td class="r">       384</td>
+<td class="r">     36092</td>
+</tr>
+<tr>
+<td class="l">Washim</td>
+<td class="r">         0</td>
+<td class="r">         3</td>
+<td class="r">        61</td>
+<td class="r">        95</td>
+<td class="r">       140</td>
+<td class="r">       168</td>
+<td class="r">         0</td>
+<td class="r">         1</td>
+<td class="r">     14206</td>
+<td class="r">       956</td>
+<td class="r">      7231</td>
+</tr>
+<tr>
+<td class="l">Amravati</td>
+<td class="r">         1</td>
+<td class="r">         3</td>
+<td class="r">        49</td>
+<td class="r">        19</td>
+<td class="r">        44</td>
+<td class="r">        44</td>
+<td class="r">         0</td>
+<td class="r">         3</td>
+<td class="r">     63050</td>
+<td class="r">      5627</td>
+<td class="r">     35208</td>
+</tr>
+<tr>
+<td class="l">Wardha</td>
+<td class="r">         2</td>
+<td class="r">         6</td>
+<td class="r">        13</td>
+<td class="r">        30</td>
+<td class="r">        45</td>
+<td class="r">       237</td>
+<td class="r">         1</td>
+<td class="r">         5</td>
+<td class="r">     30426</td>
+<td class="r">      1559</td>
+<td class="r">     60355</td>
+</tr>
+<tr>
+<td class="l">Nagpur</td>
+<td class="r">         2</td>
+<td class="r">        13</td>
+<td class="r">        62</td>
+<td class="r">       126</td>
+<td class="r">        55</td>
+<td class="r">       762</td>
+<td class="r">       846</td>
+<td class="r">        14</td>
+<td class="r">     55448</td>
+<td class="r">       630</td>
+<td class="r">     40141</td>
+</tr>
+<tr>
+<td class="l">Bhandara</td>
+<td class="r">         2</td>
+<td class="r">         4</td>
+<td class="r">        59</td>
+<td class="r">       141</td>
+<td class="r">        14</td>
+<td class="r">       177</td>
+<td class="r">        81</td>
+<td class="r">         1</td>
+<td class="r">     19299</td>
+<td class="r">      2561</td>
+<td class="r">     15514</td>
+</tr>
+<tr>
+<td class="l">Gondiya</td>
+<td class="r">         4</td>
+<td class="r">         7</td>
+<td class="r">        20</td>
+<td class="r">       181</td>
+<td class="r">        26</td>
+<td class="r">       294</td>
+<td class="r">       764</td>
+<td class="r">         9</td>
+<td class="r">      5422</td>
+<td class="r">      2939</td>
+<td class="r">     14808</td>
+</tr>
+<tr>
+<td class="l">Gadchiroli</td>
+<td class="r">         1</td>
+<td class="r">         0</td>
+<td class="r">         4</td>
+<td class="r">        18</td>
+<td class="r">         0</td>
+<td class="r">       427</td>
+<td class="r">         0</td>
+<td class="r">        17</td>
+<td class="r">      8878</td>
+<td class="r">      2934</td>
+<td class="r">      1812</td>
+</tr>
+<tr>
+<td class="l">Chandrapur</td>
+<td class="r">         1</td>
+<td class="r">         7</td>
+<td class="r">         0</td>
+<td class="r">         6</td>
+<td class="r">         2</td>
+<td class="r">        21</td>
+<td class="r">         2</td>
+<td class="r">         3</td>
+<td class="r">     15806</td>
+<td class="r">      3673</td>
+<td class="r">     37310</td>
+</tr>
+<tr>
+<td class="l">Yavatmal</td>
+<td class="r">         5</td>
+<td class="r">         6</td>
+<td class="r">        71</td>
+<td class="r">        41</td>
+<td class="r">         5</td>
+<td class="r">         4</td>
+<td class="r">         3</td>
+<td class="r">         4</td>
+<td class="r">      6729</td>
+<td class="r">         0</td>
+<td class="r">      6729</td>
+</tr>
+<tr>
+<td class="l">Nanded</td>
+<td class="r">         4</td>
+<td class="r">        10</td>
+<td class="r">        63</td>
+<td class="r">       111</td>
+<td class="r">        62</td>
+<td class="r">        58</td>
+<td class="r">         0</td>
+<td class="r">         0</td>
+<td class="r">         0</td>
+<td class="r">         0</td>
+<td class="r">     89264</td>
+</tr>
+<tr>
+<td class="l">Hingoli</td>
+<td class="r">         2</td>
+<td class="r">         0</td>
+<td class="r">        85</td>
+<td class="r">        79</td>
+<td class="r">       110</td>
+<td class="r">       233</td>
+<td class="r">N.A.      </td>
+<td class="r">         7</td>
+<td class="r">     21038</td>
+<td class="r">       822</td>
+<td class="r">N.A.      </td>
+</tr>
+<tr>
+<td class="l">Parbhani</td>
+<td class="r">         1</td>
+<td class="r">         5</td>
+<td class="r">        40</td>
+<td class="r">        31</td>
+<td class="r">        39</td>
+<td class="r">        28</td>
+<td class="r">       158</td>
+<td class="r">      2773</td>
+<td class="r">     23011</td>
+<td class="r">       404</td>
+<td class="r">     70684</td>
+</tr>
+<tr>
+<td class="l">Jalna</td>
+<td class="r">         0</td>
+<td class="r">         7</td>
+<td class="r">        23</td>
+<td class="r">        36</td>
+<td class="r">       517</td>
+<td class="r">       200</td>
+<td class="r">       963</td>
+<td class="r">        10</td>
+<td class="r">      3189</td>
+<td class="r">       166</td>
+<td class="r">      3023</td>
+</tr>
+<tr>
+<td class="l">Aurangabad</td>
+<td class="r">         2</td>
+<td class="r">         3</td>
+<td class="r">         0</td>
+<td class="r">        47</td>
+<td class="r">       510</td>
+<td class="r">       512</td>
+<td class="r">         0</td>
+<td class="r">         0</td>
+<td class="r">       948</td>
+<td class="r">         0</td>
+<td class="r">         0</td>
+</tr>
+<tr>
+<td class="l">Nashik</td>
+<td class="r">        13</td>
+<td class="r">         8</td>
+<td class="r">        34</td>
+<td class="r">         7</td>
+<td class="r">       488</td>
+<td class="r">        27</td>
+<td class="r">       826</td>
+<td class="r">         2</td>
+<td class="r">    153871</td>
+<td class="r">      5359</td>
+<td class="r">     96209</td>
+</tr>
+<tr>
+<td class="l">Thane</td>
+<td class="r">         2</td>
+<td class="r">         1</td>
+<td class="r">        32</td>
+<td class="r">         9</td>
+<td class="r">       111</td>
+<td class="r">       106</td>
+<td class="r">         0</td>
+<td class="r">        90</td>
+<td class="r">     15967</td>
+<td class="r">       566</td>
+<td class="r">N.A.      </td>
+</tr>
+<tr>
+<td class="l">Raigarh</td>
+<td class="r">         1</td>
+<td class="r">         3</td>
+<td class="r">        31</td>
+<td class="r">        34</td>
+<td class="r">        47</td>
+<td class="r">        25</td>
+<td class="r">         5</td>
+<td class="r">         3</td>
+<td class="r">      5314</td>
+<td class="r">       672</td>
+<td class="r">     15250</td>
+</tr>
+<tr>
+<td class="l">Pune</td>
+<td class="r">        16</td>
+<td class="r">         9</td>
+<td class="r">       211</td>
+<td class="r">       824</td>
+<td class="r">         0</td>
+<td class="r">       248</td>
+<td class="r">        46</td>
+<td class="r">         3</td>
+<td class="r">      1225</td>
+<td class="r">       741</td>
+<td class="r">       484</td>
+</tr>
+<tr>
+<td class="l">Ahmadnagar</td>
+<td class="r">        18</td>
+<td class="r">        22</td>
+<td class="r">         6</td>
+<td class="r">       174</td>
+<td class="r">      3168</td>
+<td class="r">       148</td>
+<td class="r">      2102</td>
+<td class="r">         0</td>
+<td class="r">     16240</td>
+<td class="r">      3070</td>
+<td class="r">      3696</td>
+</tr>
+<tr>
+<td class="l">Beed</td>
+<td class="r">         2</td>
+<td class="r">        10</td>
+<td class="r">        69</td>
+<td class="r">        74</td>
+<td class="r">        81</td>
+<td class="r">         0</td>
+<td class="r">         0</td>
+<td class="r">         0</td>
+<td class="r">         0</td>
+<td class="r">      2482</td>
+<td class="r">    214029</td>
+</tr>
+<tr>
+<td class="l">Latur</td>
+<td class="r">         2</td>
+<td class="r">        11</td>
+<td class="r">       116</td>
+<td class="r">        53</td>
+<td class="r">       345</td>
+<td class="r">       253</td>
+<td class="r">         0</td>
+<td class="r">         0</td>
+<td class="r">         0</td>
+<td class="r">      1473</td>
+<td class="r">      1585</td>
+</tr>
+<tr>
+<td class="l">Osmanabad</td>
+<td class="r">         1</td>
+<td class="r">        18</td>
+<td class="r">         8</td>
+<td class="r">        59</td>
+<td class="r">       386</td>
+<td class="r">      1015</td>
+<td class="r">         0</td>
+<td class="r">         0</td>
+<td class="r">      3417</td>
+<td class="r">       942</td>
+<td class="r">    111514</td>
+</tr>
+<tr>
+<td class="l">Satara</td>
+<td class="r">         7</td>
+<td class="r">         9</td>
+<td class="r">        32</td>
+<td class="r">        61</td>
+<td class="r">       734</td>
+<td class="r">       462</td>
+<td class="r">       388</td>
+<td class="r">       152</td>
+<td class="r">     46566</td>
+<td class="r">     14046</td>
+<td class="r">    116658</td>
+</tr>
+<tr>
+<td class="l">Sindhudurg</td>
+<td class="r">         2</td>
+<td class="r">         4</td>
+<td class="r">         6</td>
+<td class="r">        22</td>
+<td class="r">        10</td>
+<td class="r">       523</td>
+<td class="r">        48</td>
+<td class="r">      1573</td>
+<td class="r">     16805</td>
+<td class="r">       893</td>
+<td class="r">         0</td>
+</tr>
+<tr>
+<td class="l">Kolhapur</td>
+<td class="r">         4</td>
+<td class="r">        12</td>
+<td class="r">        52</td>
+<td class="r">        29</td>
+<td class="r">       142</td>
+<td class="r">       257</td>
+<td class="r">N.A.      </td>
+<td class="r">N.A.      </td>
+<td class="r">     28878</td>
+<td class="r">N.A.      </td>
+<td class="r">     93993</td>
+</tr>
+<tr>
+<td class="l">Sangli</td>
+<td class="r">         1</td>
+<td class="r">         6</td>
+<td class="r">        73</td>
+<td class="r">         0</td>
+<td class="r">       959</td>
+<td class="r">       120</td>
+<td class="r">         7</td>
+<td class="r">N.A.      </td>
+<td class="r">     54064</td>
+<td class="r">      4715</td>
+<td class="r">    148186</td>
+</tr>
+<tr>
+<td class="l">Total</td>
+<td class="r">       103</td>
+<td class="r">       233</td>
+<td class="r">      1416</td>
+<td class="r">      2370</td>
+<td class="r">      9409</td>
+<td class="r">      6546</td>
+<td class="r">      7354</td>
+<td class="r">      4727</td>
+<td class="r">    672183</td>
+<td class="r">     61886</td>
+<td class="r">   1551400</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<br>
+<h1 class="l">Source :</h1>
+<h1 class="l">&#39;Block Development Officer,Executive Engineer, Minor Irrigation (State Sector And Local),Executive Engineer, Minor Irrigation (Local), Zilla Parishad,Executive Engineer, MAHADISCOM&#39;</h1>
+<h1 class="c">&nbsp;</h1>
+<h1 class="l">Navigation Path :</h1>
+<h1 class="l">www.mahasdb.maharashtra.gov.in &gt; Home &gt; Maharashtra &gt; Irrigation And Flood Control &gt; Reports</h1>
+<h1 class="c">&nbsp;</h1>
+<h1 class="l">This report should be updated within 2 months after completion of Reporting period</h1>
+<h1 class="l">Data as on March 4, 2014 on SDB</h1>
+<h1 class="r">   </h1>
+</div>
+</body>
+</html>
